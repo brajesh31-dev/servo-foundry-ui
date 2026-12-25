@@ -27,6 +27,9 @@ jobs:
         run: |
           export PLAYWRIGHT_MODULE="$RUNNER_TEMP/servo-browser/node_modules/playwright"
           node tools/test-controls.cjs
+          node tools/test-next-controls.cjs
+      - name: Verify isolated offline package installs
+        run: node tools/verify-pack.cjs
       - name: Assemble and validate gallery
         run: |
           node tools/assemble-pages.cjs
