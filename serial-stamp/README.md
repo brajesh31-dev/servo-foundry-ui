@@ -1,6 +1,6 @@
 # Serial Stamp · RF-24
 
-[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/serial-stamp/) · [Catalogue](../README.md)
+[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/serial-stamp/) · [Catalogue](../README.md) · [Making of](MAKING-OF.md) · [Typed contract](types.d.ts) · [Consumer example](examples/consumer.html) · [Verification notes](TESTING.md)
 
 Serial Stamp is a bounded native one-line text input. The engraved plate shows the exact retained fictional string; punctuation and HTML-looking text are rendered literally, not parsed as markup. The input provides real value, count, and form validity rather than presenting an immutable decorative serial number.
 
