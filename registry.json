@@ -1,7 +1,7 @@
 {
   "name": "Servo Foundry UI",
   "targetComponents": 50,
-  "status": "verified-development-preview",
+  "status": "development-preview-mixed-verification",
   "components": [
     {
       "slug": "iris-coupler",
@@ -211,6 +211,39 @@
       "demo": "torque-limit/index.html",
       "docs": "torque-limit/README.md",
       "verification": "verified-in-sixth-source-preview"
+    },
+    {
+      "slug": "reset-coil",
+      "tag": "rf-reset-coil",
+      "name": "Reset Coil",
+      "function": "momentary local command request",
+      "description": "Activate a return spring to emit a real reset request; the sample consumer actually restores its own independent slider.",
+      "entry": "reset-coil/reset-coil.js",
+      "demo": "reset-coil/index.html",
+      "docs": "reset-coil/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "repair-history",
+      "tag": "rf-repair-history",
+      "name": "Repair History",
+      "function": "local linear undo and redo",
+      "description": "Two mechanical reels rewind or advance actual fictional snapshots; a new record after undo replaces the old future branch.",
+      "entry": "repair-history/repair-history.js",
+      "demo": "repair-history/index.html",
+      "docs": "repair-history/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "job-docket",
+      "tag": "rf-job-docket",
+      "name": "Job Docket",
+      "function": "canonical form-associated task checklist",
+      "description": "Check actual fictional task rows; the selected plates rotate and display a stamp while native progress follows the completed count.",
+      "entry": "job-docket/job-docket.js",
+      "demo": "job-docket/index.html",
+      "docs": "job-docket/README.md",
+      "verification": "pending-hosted-browser"
     }
   ],
   "verifiedPreviewCount": 19,
