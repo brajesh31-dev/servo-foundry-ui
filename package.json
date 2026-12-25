@@ -36,7 +36,10 @@
     "job-docket",
     "paint-cartridge",
     "serial-stamp",
-    "tool-tagger"
+    "tool-tagger",
+    "shift-drum",
+    "maintenance-clock",
+    "inspection-timer"
   ],
   "exports": {
     "./iris-coupler": "./iris-coupler/iris-coupler.js",
@@ -63,7 +66,10 @@
     "./job-docket": "./job-docket/job-docket.js",
     "./paint-cartridge": "./paint-cartridge/paint-cartridge.js",
     "./serial-stamp": "./serial-stamp/serial-stamp.js",
-    "./tool-tagger": "./tool-tagger/tool-tagger.js"
+    "./tool-tagger": "./tool-tagger/tool-tagger.js",
+    "./shift-drum": "./shift-drum/shift-drum.js",
+    "./maintenance-clock": "./maintenance-clock/maintenance-clock.js",
+    "./inspection-timer": "./inspection-timer/inspection-timer.js"
   },
   "scripts": {
     "test": "node tools/test-controls.cjs",
