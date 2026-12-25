@@ -41,9 +41,9 @@ The fixed target is 50 real independent controls. Twenty-five have verified sour
 | 35 | Work Log | Multiline text editor | A reusable industrial note plate expands to accept multiple lines and retains literal text. | Verified preview |
 | 36 | Code Wheels | Sample OTP input | Six original numbered wheel positions collect a fictional demonstration code, never real secrets. | Verified preview |
 | 37 | Privacy Shield | Toggle visibility | Slide a metal shield across a local sample text field; actual masked/revealed state. | Verified preview |
-| 38 | Tool Rack Gauge | Rating | Five physical tool sockets lock through selected count; keyboard radio semantics. | Proposed |
-| 39 | Inspection Queue | Bounded pagination | Turn a carousel of inspection tray pages; one page at a time, correct first/last limits. | Proposed |
-| 40 | Calibration Comparator | Numeric comparison | Adjust a sample under matched optical heads; actual two sample values and delta. | Proposed |
+| 38 | Tool Rack Gauge | Rating | Five physical tool sockets lock through selected count; keyboard radio semantics. | Verified preview |
+| 39 | Inspection Queue | Bounded pagination | Turn a carousel of inspection tray pages; one page at a time, correct first/last limits. | Verified preview |
+| 40 | Calibration Comparator | Numeric comparison | Adjust a sample under matched optical heads; actual two sample values and delta. | Verified preview |
 | 41 | Precision Split | Allocation | Move a sliding separator between two reservoirs of fictional resources; complementary ratio values. | Proposed |
 | 42 | Axis Mode Selector | Select menu | A physical keyed selector rotates to the chosen option, supporting native keyboard and unavailable options. | Proposed |
 | 43 | Workbench Zoom | Magnification | Drag a modeled lens over a fictional printed circuit and set magnification with native keys; no network. | Proposed |
