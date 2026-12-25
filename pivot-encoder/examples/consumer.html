@@ -7,5 +7,5 @@ const f=document.querySelector('#encoder-form'),encoder=document.querySelector('
 f.addEventListener('submit',event=>event.preventDefault());
 encoder.addEventListener('change',event=>{eventOut.textContent='Committed index: '+event.detail.value;});
 document.querySelector('#read').addEventListener('click',()=>{out.textContent='Effective bounds '+encoder.min+'…'+encoder.max+'; step '+encoder.step+'; FormData index '+new FormData(f).get('index');});
-f.addEventListener('reset',()=>queueMicrotask(()=>{out.textContent='Restored index: '+encoder.value;}));
+f.addEventListener('reset',()=>setTimeout(()=>{out.textContent='Restored index: '+encoder.value;},0));
 </script></main></body></html>
