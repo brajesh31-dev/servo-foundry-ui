@@ -20,6 +20,9 @@
     "service-folio/types.d.ts",
     "workcell-selector/types.d.ts",
     "torque-limit/types.d.ts",
+    "reset-coil/types.d.ts",
+    "repair-history/types.d.ts",
+    "job-docket/types.d.ts",
     "tools/types-consumer.ts"
   ]
 }
