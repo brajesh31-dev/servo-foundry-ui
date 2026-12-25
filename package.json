@@ -54,7 +54,10 @@
     "calibration-comparator",
     "precision-split",
     "axis-mode-selector",
-    "workbench-zoom"
+    "workbench-zoom",
+    "sensor-wake",
+    "tray-transfer",
+    "blueprint-navigator"
   ],
   "exports": {
     "./iris-coupler": "./iris-coupler/iris-coupler.js",
