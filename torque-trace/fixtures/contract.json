@@ -1,0 +1,63 @@
+{
+  "tag": "rf-torque-trace",
+  "purpose": "Actual finite sample array, bounded index and fallback values not fictional telemetry",
+  "attributes": {
+    "samples": "[0,10,20]",
+    "index": "1"
+  },
+  "initial": {
+    "samples": [
+      0,
+      10,
+      20
+    ],
+    "index": 1,
+    "value": 10
+  },
+  "steps": [
+    {
+      "set": {
+        "samples": [
+          -8,
+          5,
+          12,
+          -4
+        ],
+        "index": 99
+      },
+      "expect": {
+        "index": 3,
+        "value": -4
+      }
+    },
+    {
+      "set": {
+        "samples": [
+          7
+        ]
+      },
+      "expect": {
+        "samples": [
+          7
+        ],
+        "index": 0,
+        "value": 7
+      }
+    },
+    {
+      "set": {
+        "samples": [
+          0,
+          10,
+          20
+        ]
+      },
+      "reset": true,
+      "expect": {
+        "index": 1,
+        "value": 10
+      }
+    }
+  ],
+  "programmaticEvents": 0
+}
