@@ -159,3 +159,19 @@ sampleTrace.samples = ["0"];
 commandCassette.commands = [{id:"x"}];
 // @ts-expect-error disclosure state is boolean
 disclosureHood.open = "yes";
+
+const workNotes = document.createElement("rf-work-log");
+workNotes.value = "First\nSecond"; workNotes.rows = 4; workNotes.required = true;
+workNotes.addEventListener("change", e => { const notes: string = e.detail.value; void notes; });
+const fictionalDigits = document.createElement("rf-code-wheels");
+fictionalDigits.length = 4; fictionalDigits.value = "0127";
+fictionalDigits.addEventListener("input", e => { const label: string = e.detail.value; void label; });
+const displayMask = document.createElement("rf-privacy-shield");
+displayMask.value = "Invented sample"; displayMask.revealed = false;
+displayMask.addEventListener("reveal-change", e => { const shown: boolean = e.detail.revealed; void shown; });
+// @ts-expect-error multiline value is a string
+workNotes.value = 123;
+// @ts-expect-error leading zeros require string labels
+fictionalDigits.value = 127;
+// @ts-expect-error revealed is boolean only
+displayMask.revealed = "yes";
