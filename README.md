@@ -28,9 +28,9 @@
 | --- | --- |
 | Repository | Public GitHub repository under `brajesh31-dev`, default branch `main` |
 | Scope | **50 independently useful controls**, fixed once from requested 30–300 range |
-| Current verified live preview | **16 of 50**, all original and individually functional |
-| Additional draft concepts | Service Folio, Workcell Selector, Torque Limit are new candidates; not counted as verified |
-| Hosted browser and deployment | Exact sixteen-control revision [3383f19](https://github.com/brajesh31-dev/servo-foundry-ui/commit/3383f19b9391ddb4578045237e2841ade2d36936) passed [GitHub Actions run 51823929052](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51823929052) at 1280/390/320px, seventeen local code-archive installations and Pages deployment; live notice and cradle spot checks followed. |
+| Current verified live preview | **19 of 50**, all original and individually functional |
+| Additional draft concepts | Reset Coil, Repair History, Job Docket are new candidates; not counted as verified |
+| Hosted browser and deployment | Exact nineteen-control revision [aceb94a](https://github.com/brajesh31-dev/servo-foundry-ui/commit/aceb94acd465bc5bc8fcd43669266f4be72ac6c2) passed [GitHub Actions run 51825336121](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51825336121) at 1280/390/320px, twenty local code-archive installations, Pages deployment, and both CodeQL job languages. |
 | Current package release status | Development manifests are private; no public package or production release is asserted |
 
 The current gallery is a **verified functional development preview**, not a completed production release, full 50-control library, or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
@@ -61,6 +61,9 @@ This does not mean a normal form control is removed. Native semantic controls li
 | [Fault Flag](fault-flag/index.html) | `rf-fault-flag` | Dismissible notice | Raised flag stows only when supplied notice closes or the user dismisses it. | [Guide](fault-flag/README.md) · [Script](fault-flag/fault-flag.js) |
 | [Optical Tray](optical-tray/index.html) | `rf-optical-tray` | Local file selection | Carrier seats on actual file selection without reading or transmitting its bytes. | [Guide](optical-tray/README.md) · [Script](optical-tray/optical-tray.js) |
 | [Precision Cradle](precision-cradle/index.html) | `rf-precision-cradle` | Matching drop-target transfer | A chosen fictional part seats only in its matching socket and can return. | [Guide](precision-cradle/README.md) · [Script](precision-cradle/precision-cradle.js) |
+| [Service Folio](service-folio/index.html) | `rf-service-folio` | Slotted single-open accordion | Mechanical case lids disclose actual consumer panels and preserve supplied controls. | [Guide](service-folio/README.md) · [Script](service-folio/service-folio.js) |
+| [Workcell Selector](workcell-selector/index.html) | `rf-workcell-selector` | Manual tabs | Indexed workbench rotates to selected station and exposes its actual matching panel. | [Guide](workcell-selector/README.md) · [Script](workcell-selector/workcell-selector.js) |
+| [Torque Limit](torque-limit/index.html) | `rf-torque-limit` | Numeric comparator | Editable mechanical stop and independent application reading share a fictional scale. | [Guide](torque-limit/README.md) · [Script](torque-limit/torque-limit.js) |
 
 ### Interaction examples
 
@@ -81,6 +84,9 @@ This does not mean a normal form control is removed. Native semantic controls li
 - **Fault Flag**: choose a local sample notice severity and dismiss the visible flag. This does not claim an underlying problem has been repaired.
 - **Optical Tray**: choose or drop one harmless local file, observing the actual metadata and removing the File reference. No content is read or uploaded.
 - **Precision Cradle**: activate a fictional sample part and its matching socket; mismatch or cancellation never commits a transfer.
+- **Service Folio**: toggle actual slotted regions with header buttons; hidden input state stays intact and focus is restored if the host closes an active panel.
+- **Workcell Selector**: use arrow keys to move between tabs, then activate a station. The selected carousel index and its only visible tabpanel follow the actual committed ID.
+- **Torque Limit**: adjust the native threshold while a separately supplied fictional reading is shown unmodified. Equality is within the sample limit; strictly above is shown as above.
 
 The [50-control roadmap](docs/ROADMAP.md) defines the remaining functional mechanisms, including capacity meters, dual range controls, searchable pickers, native form controls, timers, graph connections and state indicators. Proposed components are deliberately not installed, emitted from the registry or counted until implemented and verified.
 
@@ -133,6 +139,9 @@ Each current component has an actual local npm package manifest. The manifests a
 | Fault Flag | `@brajesh31-dev/servo-foundry-fault-flag` | `npm pack ./fault-flag --offline --ignore-scripts` |
 | Optical Tray | `@brajesh31-dev/servo-foundry-optical-tray` | `npm pack ./optical-tray --offline --ignore-scripts` |
 | Precision Cradle | `@brajesh31-dev/servo-foundry-precision-cradle` | `npm pack ./precision-cradle --offline --ignore-scripts` |
+| Service Folio | `@brajesh31-dev/servo-foundry-service-folio` | `npm pack ./service-folio --offline --ignore-scripts` |
+| Workcell Selector | `@brajesh31-dev/servo-foundry-workcell-selector` | `npm pack ./workcell-selector --offline --ignore-scripts` |
+| Torque Limit | `@brajesh31-dev/servo-foundry-torque-limit` | `npm pack ./torque-limit --offline --ignore-scripts` |
 | Umbrella | `@brajesh31-dev/servo-foundry-ui` | `npm pack . --offline --ignore-scripts` |
 
 A packed tarball can be installed into a disposable offline consumer project with `npm install --offline --ignore-scripts /absolute/path/to/archive.tgz`. Check the actual archived paths and the browser entry point for the exact revision. The future publication target is code-only GitHub Packages and a GitHub release with checksums after quality gates. Public npm is not in scope; no `npm install` from an unverified registry URL is advertised. Code packages exclude the standalone hero illustration. Art and other media require separate provenance and license review even when original.
@@ -180,10 +189,14 @@ node tools/test-third-controls.cjs
 node tools/test-fourth-controls.cjs
 node tools/test-fourth-consumers.cjs
 node tools/test-fifth-controls.cjs
+node tools/test-sixth-controls.cjs
+node tools/test-fifth-consumers.cjs
 node tools/verify-pack.cjs
 node tools/assemble-pages.cjs
 node tools/verify-site.cjs _site
 ```
+
+The declaration-contract compiler check is run separately with the pinned TypeScript test runtime, using `tsconfig.types.json` and `tools/types-consumer.ts`. It checks actual tag property types, event details and invalid assignments without emitting JS. A declaration file itself is not proof of type compatibility.
 
 The CI workflow supplies `PLAYWRIGHT_MODULE` for its pinned installation. No local browser pass was claimed before the initial hosted run. Repeat meaningful tests when behavior changes; do not remove a failed assertion merely to make a workflow pass. This is a functional regression gate, not a comprehensive cross-browser, full assistive technology or security audit. Confirm the exact head and deployed page before announcing each batch.
 
