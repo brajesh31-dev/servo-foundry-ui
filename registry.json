@@ -1,7 +1,7 @@
 {
   "name": "Servo Foundry UI",
   "targetComponents": 50,
-  "status": "verified-development-preview",
+  "status": "development-preview-mixed-verification",
   "components": [
     {
       "slug": "iris-coupler",
@@ -244,6 +244,39 @@
       "demo": "job-docket/index.html",
       "docs": "job-docket/README.md",
       "verification": "verified-in-seventh-source-preview"
+    },
+    {
+      "slug": "paint-cartridge",
+      "tag": "rf-paint-cartridge",
+      "name": "Paint Cartridge",
+      "function": "native color input",
+      "description": "The pigment drum is a real native color picker. The selected hexadecimal value, material sample and pigment fill update together.",
+      "entry": "paint-cartridge/paint-cartridge.js",
+      "demo": "paint-cartridge/index.html",
+      "docs": "paint-cartridge/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "serial-stamp",
+      "tag": "rf-serial-stamp",
+      "name": "Serial Stamp",
+      "function": "bounded form-associated text input",
+      "description": "A native one-line text editor engraves the exact retained string on a local plate; length and validity reflect the actual input.",
+      "entry": "serial-stamp/serial-stamp.js",
+      "demo": "serial-stamp/index.html",
+      "docs": "serial-stamp/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "tool-tagger",
+      "tag": "rf-tool-tagger",
+      "name": "Tool Tagger",
+      "function": "unique removable tag input",
+      "description": "Real user-entered labels seat in a physical rack. Duplicates, empty values and full racks cannot commit; removal updates the actual selected list.",
+      "entry": "tool-tagger/tool-tagger.js",
+      "demo": "tool-tagger/index.html",
+      "docs": "tool-tagger/README.md",
+      "verification": "pending-hosted-browser"
     }
   ],
   "verifiedPreviewCount": 22,
