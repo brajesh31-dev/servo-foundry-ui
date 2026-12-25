@@ -13,3 +13,11 @@ Request/cancel keeps exact list and no data events, confirm without pending fail
 ## Standalone and package preview
 
 Open the [standalone demo](index.html) from a static server. Build the private code-only preview with `npm pack ./sample-purge --offline --ignore-scripts`. The proposed GitHub Packages name `@brajesh31-dev/servo-foundry-sample-purge` is not a publication claim.
+
+## Detailed developer resources
+
+- [API reference](API.md): precise public properties, normalized state and event contracts.
+- [Making of](MAKING-OF.md): source-specific visual mechanics and native semantic state.
+- [Testing](TESTING.md): actual behavior, boundaries and regression plan.
+- [Standalone consumer](examples/consumer.html): independently usable local integration.
+- [TypeScript declaration](types.d.ts): strict public custom element interface and event detail.
