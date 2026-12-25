@@ -13,3 +13,11 @@ Toggle host busy, assert rotor animation only when true, native progress visible
 ## Standalone and package preview
 
 Open the [standalone demo](index.html) from a static server. Build the private code-only source with `npm pack ./sensor-wake --offline --ignore-scripts`. The proposed GitHub Packages name `@brajesh31-dev/servo-foundry-sensor-wake` is not a publication claim.
+
+## Detailed developer resources
+
+- [API reference](API.md): precise public properties, normalized state and event contracts.
+- [Making of](MAKING-OF.md): source-specific visual mechanics and native semantic state.
+- [Testing](TESTING.md): actual behavior, boundaries and regression plan.
+- [Standalone consumer](examples/consumer.html): independently usable local integration.
+- [TypeScript declaration](types.d.ts): strict public custom element interface and event detail.
