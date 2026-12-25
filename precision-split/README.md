@@ -13,3 +13,11 @@ Set A/B independently, assert exact complementary invariant, divider and chamber
 ## Standalone and package preview
 
 Open the [standalone demo](index.html) from a static server. Build the private code-only preview with `npm pack ./precision-split --offline --ignore-scripts`. The proposed GitHub Packages name `@brajesh31-dev/servo-foundry-precision-split` is not a publication claim.
+
+## Detailed developer resources
+
+- [API reference](API.md): exact property/attribute, normalization and event contract.
+- [Making of](MAKING-OF.md): actual geometry, material and native semantics.
+- [Testing](TESTING.md): component-specific regressions and historical evidence.
+- [Standalone consumer](examples/consumer.html): real local integration with app-owned state.
+- [TypeScript declaration](types.d.ts): actual native custom element interface and event details.
