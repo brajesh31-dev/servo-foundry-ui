@@ -41,6 +41,7 @@ jobs:
           node tools/test-sixth-consumers.cjs
           node tools/test-seventh-consumers.cjs
           node tools/test-eighth-consumers.cjs
+          node tools/test-ninth-consumers.cjs
       - name: Verify original TypeScript declaration contracts
         run: |
           npm install --prefix "$RUNNER_TEMP/servo-types" --ignore-scripts --no-audit --no-fund typescript@5.9.3
