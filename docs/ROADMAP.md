@@ -1,6 +1,6 @@
 # Servo Foundry UI — 50-control implementation roadmap
 
-The fixed target is 50 real independent controls. Twenty-two have verified source previews; the other twenty-eight remain proposed or under development. Do not count a proposal, theme variant, test fixture or illustration as a shipped control. Names may be refined to preserve originality, but the target stays 50.
+The fixed target is 50 real independent controls. Twenty-five have verified source previews; the other twenty-five remain proposed or under development. Do not count a proposal, theme variant, test fixture or illustration as a shipped control. Names may be refined to preserve originality, but the target stays 50.
 
 | # | Control | Actual UI function | Mechanical interaction | State |
 |--:|---|---|---|---|
@@ -26,9 +26,9 @@ The fixed target is 50 real independent controls. Twenty-two have verified sourc
 | 20 | Reset Coil | Reset command | A spring-loaded recoil key returns the related local state only when activated. | Verified preview |
 | 21 | Repair History | Undo/redo pair | Separate return/forward ratchets restore committed local history, boundaries disabled. | Verified preview |
 | 22 | Job Docket | Task checklist | Robot work orders are represented by paperless mechanical completion tabs; select/unselect. | Verified preview |
-| 23 | Paint Cartridge | Color input | Swivel a paint swatch drum, chosen color appears on a real sample plate. | Proposed |
-| 24 | Serial Stamp | Text input | Type a fictional serial into an engraved nameplate, with live character limit. | Proposed |
-| 25 | Tool Tagger | Tag input | Label tiles slide into individual rack slots; add unique tags/remove selected. | Proposed |
+| 23 | Paint Cartridge | Color input | Swivel a paint swatch drum, chosen color appears on a real sample plate. | Verified preview |
+| 24 | Serial Stamp | Text input | Type a fictional serial into an engraved nameplate, with live character limit. | Verified preview |
+| 25 | Tool Tagger | Tag input | Label tiles slide into individual rack slots; add unique tags/remove selected. | Verified preview |
 | 26 | Shift Drum | Date picker | Rotate separate date drums, select an actual date with unavailable days marked. | Proposed |
 | 27 | Maintenance Clock | Time picker | A servo clock has linked hour/minute discs, selecting real time on the clock face. | Proposed |
 | 28 | Inspection Timer | Timer | Set marked mechanical countdown; actual elapsed/remaining time moves hand, pause/reset. | Proposed |
