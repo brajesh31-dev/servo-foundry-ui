@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-blueprint-navigator",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Actual native coordinates and pointer pan move an original clipped abstract print at the selected zoom.",
+  "license": "MIT",
+  "main": "blueprint-navigator.js",
+  "files": [
+    "blueprint-navigator.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
