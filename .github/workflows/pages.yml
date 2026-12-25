@@ -33,6 +33,7 @@ jobs:
           node tools/test-fourth-consumers.cjs
           node tools/test-fifth-controls.cjs
           node tools/test-sixth-controls.cjs
+          node tools/test-seventh-controls.cjs
           node tools/test-fifth-consumers.cjs
       - name: Verify original TypeScript declaration contracts
         run: |
