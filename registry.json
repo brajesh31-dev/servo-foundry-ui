@@ -1,7 +1,7 @@
 {
   "name": "Servo Foundry UI",
   "targetComponents": 50,
-  "status": "verified-development-preview",
+  "status": "development-preview-mixed-verification",
   "components": [
     {
       "slug": "iris-coupler",
@@ -145,6 +145,39 @@
       "demo": "diagnostic-rack/index.html",
       "docs": "diagnostic-rack/README.md",
       "verification": "verified-in-fourth-source-preview"
+    },
+    {
+      "slug": "fault-flag",
+      "tag": "rf-fault-flag",
+      "name": "Fault Flag",
+      "function": "application-supplied dismissible notice",
+      "description": "A physical-looking flag rises from the actual supplied notice state. Dismissing it retracts the flag without declaring any fault resolved.",
+      "entry": "fault-flag/fault-flag.js",
+      "demo": "fault-flag/index.html",
+      "docs": "fault-flag/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "optical-tray",
+      "tag": "rf-optical-tray",
+      "name": "Optical Tray",
+      "function": "local single-file selection",
+      "description": "Select one actual local file in an illustrated carrier; its name, byte count and MIME hint appear without reading or uploading contents.",
+      "entry": "optical-tray/optical-tray.js",
+      "demo": "optical-tray/index.html",
+      "docs": "optical-tray/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "precision-cradle",
+      "tag": "rf-precision-cradle",
+      "name": "Precision Cradle",
+      "function": "matching drop-target transfer",
+      "description": "Seat fictional ring, hex or pin samples into matching inspection cradles. Mismatched profiles cannot commit; seated parts can return to their source.",
+      "entry": "precision-cradle/precision-cradle.js",
+      "demo": "precision-cradle/index.html",
+      "docs": "precision-cradle/README.md",
+      "verification": "pending-hosted-browser"
     }
   ],
   "verifiedPreviewCount": 13,
