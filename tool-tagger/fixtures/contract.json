@@ -1,0 +1,59 @@
+{
+  "tag": "rf-tool-tagger",
+  "purpose": "Canonical unique normalized labels and actual ordered repeated FormData",
+  "attributes": {
+    "value": "[\"Caliper\",\"Brush\"]",
+    "limit": "8",
+    "name": "labels"
+  },
+  "initial": {
+    "value": [
+      "Caliper",
+      "Brush"
+    ]
+  },
+  "steps": [
+    {
+      "set": {
+        "value": [
+          " Étalon ",
+          "étalon",
+          "Another"
+        ]
+      },
+      "expect": {
+        "value": [
+          "Étalon",
+          "Another"
+        ]
+      },
+      "formAll": [
+        "Étalon",
+        "Another"
+      ]
+    },
+    {
+      "set": {
+        "value": []
+      },
+      "expect": {
+        "value": []
+      },
+      "formAll": []
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": [
+          "Caliper",
+          "Brush"
+        ]
+      },
+      "formAll": [
+        "Caliper",
+        "Brush"
+      ]
+    }
+  ],
+  "programmaticEvents": 0
+}
