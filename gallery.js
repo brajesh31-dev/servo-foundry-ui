@@ -1,0 +1,7 @@
+'use strict';
+const coupler=document.querySelector('rf-coupler'),optic=document.querySelector('rf-optic'),dock=document.querySelector('rf-dock'),assembly=document.querySelector('rf-assembly');
+const read=(name,text)=>{document.querySelector(`[data-read="${name}"]`).textContent=text};
+const refresh=()=>{read('coupler',String(coupler.value));read('optic',String(optic.value));read('dock',JSON.stringify(dock.value));read('assembly',String(assembly.value))};
+for(const el of [coupler,optic,dock])el.addEventListener('input',refresh);let timer=0;const run=document.querySelector('#run'),step=document.querySelector('#step');function stop(){clearInterval(timer);timer=0;run.textContent=assembly.value===100?'Replay sample build':'Run sample build';run.setAttribute('aria-pressed','false');step.disabled=assembly.value===100}
+function setProgress(v){assembly.value=v;refresh();if(assembly.value===100)stop()}
+run.addEventListener('click',()=>{if(timer){stop();return}if(assembly.value===100)setProgress(0);run.textContent='Pause sample build';run.setAttribute('aria-pressed','true');timer=setInterval(()=>setProgress(assembly.value+1),55)});step.addEventListener('click',()=>{stop();setProgress(Math.min(100,(Math.floor(assembly.value/25)+1)*25))});document.querySelector('#reset-progress').addEventListener('click',()=>{stop();setProgress(0);stop()});document.querySelector('#reset-all').addEventListener('click',()=>{stop();coupler.reset();optic.reset();dock.reset();assembly.reset();stop();refresh()});window.addEventListener('pagehide',stop);stop();refresh();
