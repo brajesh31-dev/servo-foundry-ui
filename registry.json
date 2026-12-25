@@ -1,7 +1,7 @@
 {
   "name": "Servo Foundry UI",
   "targetComponents": 50,
-  "status": "development-preview-verified",
+  "status": "development-preview-mixed-verification",
   "components": [
     {
       "slug": "iris-coupler",
@@ -310,6 +310,39 @@
       "demo": "inspection-timer/index.html",
       "docs": "inspection-timer/README.md",
       "verification": "verified-in-ninth-source-preview"
+    },
+    {
+      "slug": "lens-calibration",
+      "tag": "rf-lens-calibration",
+      "name": "Lens Calibration",
+      "function": "image comparison",
+      "description": "Move a lens carriage across two original registered specimens; the actual split reveals the aligned sample.",
+      "entry": "lens-calibration/lens-calibration.js",
+      "demo": "lens-calibration/index.html",
+      "docs": "lens-calibration/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "joint-envelope",
+      "tag": "rf-joint-envelope",
+      "name": "Joint Envelope",
+      "function": "ordered angular interval",
+      "description": "Two radial handles and native range inputs represent an actual ordered abstract angular interval.",
+      "entry": "joint-envelope/joint-envelope.js",
+      "demo": "joint-envelope/index.html",
+      "docs": "joint-envelope/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "routing-matrix",
+      "tag": "rf-routing-matrix",
+      "name": "Routing Matrix",
+      "function": "bipartite graph editor",
+      "description": "Choose a named source and destination, toggle actual local graph edges, and remove committed links.",
+      "entry": "routing-matrix/routing-matrix.js",
+      "demo": "routing-matrix/index.html",
+      "docs": "routing-matrix/README.md",
+      "verification": "pending-hosted-browser"
     }
   ],
   "verifiedPreviewCount": 28,
