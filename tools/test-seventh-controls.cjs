@@ -1,0 +1,38 @@
+'use strict';
+const assert=require('node:assert/strict'),path=require('node:path'),{pathToFileURL}=require('node:url'),{chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');const entry=pathToFileURL(path.resolve(__dirname,'../index.html')).href;
+(async()=>{const browser=await chromium.launch({headless:true});try{for(const width of [1280,390,320]){
+ const page=await browser.newPage({viewport:{width,height:900},reducedMotion:width===320?'reduce':'no-preference'}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ try{
+  await page.goto(entry);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+  await page.evaluate(()=>{window.events7=[];const coil=document.querySelector('rf-reset-coil');coil.addEventListener('reset-request',e=>window.events7.push({tag:'coil',type:e.type,detail:e.detail}));for(const [tag,short] of [['rf-repair-history','history'],['rf-job-docket','docket']])for(const type of ['input','change'])document.querySelector(tag).addEventListener(type,e=>window.events7.push({tag:short,type,detail:e.detail}))});
+  const coil=page.locator('rf-reset-coil'),button=coil.getByRole('button',{name:'Reset local sample'}),sample=page.locator('#coil-sample');
+  assert.equal(await coil.evaluate(e=>e.requestCount),0);await sample.press('End');assert.equal(await sample.inputValue(),'100');await button.click();assert.equal(await coil.evaluate(e=>e.requestCount),1);assert.equal(await sample.inputValue(),'25');
+  if(width===320)assert.equal(await coil.evaluate(e=>e.shadowRoot.querySelector('.coil').getAnimations().length),0);
+  await sample.press('End');await button.press('Space');assert.equal(await sample.inputValue(),'25');assert.equal(await coil.evaluate(e=>e.requestCount),2);
+  await coil.evaluate(e=>e.disabled=true);assert.equal(await button.isDisabled(),true);assert.equal(await coil.evaluate(e=>e.shadowRoot.querySelector('.coil').getAnimations().length),0);
+  await coil.evaluate(e=>{e.disabled=false;e.label='<reset sample>'});assert.equal(await coil.getByRole('button',{name:'<reset sample>'}).count(),1);assert.equal(await coil.locator('.label').textContent(),'<reset sample>');await coil.evaluate(e=>{e.label='Reset local sample';e.reset()});assert.equal(await coil.evaluate(e=>e.requestCount),0);
+  assert.deepEqual(await page.evaluate(()=>window.events7.filter(e=>e.tag==='coil').map(e=>e.detail)),[{requestCount:1,command:'reset'},{requestCount:2,command:'reset'}]);
+
+  const h=page.locator('rf-repair-history'),undo=h.getByRole('button',{name:'Undo history'}),redo=h.getByRole('button',{name:'Redo history'});
+  assert.equal(await h.evaluate(e=>e.value),'Record filed');assert.equal(await redo.isDisabled(),true);
+  await undo.click();assert.equal(await h.evaluate(e=>e.value),'Panel label drafted');await undo.press('Space');assert.equal(await h.evaluate(e=>e.value),'Inspection opened');assert.equal(await undo.isDisabled(),true);assert.equal(await h.evaluate(e=>e.shadowRoot.activeElement?.classList.contains('redo')),true);
+  await redo.press('Enter');assert.equal(await h.evaluate(e=>e.value),'Panel label drafted');
+  await page.locator('#history-draft').fill('New local branch');await page.locator('#history-record').click();assert.deepEqual(await h.evaluate(e=>e.snapshots),['Inspection opened','Panel label drafted','New local branch']);assert.equal(await redo.isDisabled(),true);
+  assert.deepEqual(await page.evaluate(()=>window.events7.filter(e=>e.tag==='history').map(e=>[e.type,e.detail.direction,e.detail.value])),[['input','undo','Panel label drafted'],['change','undo','Panel label drafted'],['input','undo','Inspection opened'],['change','undo','Inspection opened'],['input','redo','Panel label drafted'],['change','redo','Panel label drafted']]);
+  await h.evaluate(e=>{const copy=e.snapshots;copy.push('not committed');e.record('<img src=x>')});assert.equal(await h.locator('.snapshot').textContent(),'<img src=x>');assert.equal(await h.locator('.snapshot img').count(),0);assert.ok(!(await h.evaluate(e=>e.snapshots)).includes('not committed'));
+  await h.evaluate(e=>{for(let i=0;i<40;i++)e.record('Sample '+i)});assert.equal(await h.evaluate(e=>e.snapshots.length),32);assert.equal(await h.evaluate(e=>e.value),'Sample 39');
+  await h.evaluate(e=>e.disabled=true);assert.equal(await undo.isDisabled(),true);assert.equal(await redo.isDisabled(),true);await h.evaluate(e=>{e.disabled=false;e.reset()});assert.equal(await h.evaluate(e=>e.value),'Record filed');
+
+  const docket=page.locator('rf-job-docket'),inspect=docket.getByRole('checkbox',{name:'Inspect sample'}),review=docket.getByRole('checkbox',{name:'Review draft'}),mark=docket.getByRole('button',{name:'Mark all'}),clear=docket.getByRole('button',{name:'Clear all'});
+  assert.deepEqual(await docket.evaluate(e=>e.value),['inspect']);assert.equal(await inspect.isChecked(),true);await review.press('Space');assert.deepEqual(await docket.evaluate(e=>e.value),['inspect','proof']);assert.equal(await docket.getByRole('progressbar').getAttribute('value'),'2');
+  await mark.click();assert.deepEqual(await docket.evaluate(e=>e.value),['inspect','label','proof','file']);assert.equal(await mark.isDisabled(),true);assert.equal(await docket.evaluate(e=>e.shadowRoot.activeElement?.className),'clear');
+  await clear.press('Enter');assert.deepEqual(await docket.evaluate(e=>e.value),[]);assert.equal(await clear.isDisabled(),true);assert.equal(await docket.evaluate(e=>e.shadowRoot.activeElement?.className),'all');await inspect.click();assert.deepEqual(await docket.evaluate(e=>e.value),['inspect']);
+  const events=await page.evaluate(()=>window.events7.filter(e=>e.tag==='docket'));
+  assert.deepEqual(events.map(e=>[e.type,e.detail.action,e.detail.completed]),[['input','toggle',2],['change','toggle',2],['input','all',4],['change','all',4],['input','clear',0],['change','clear',0],['input','toggle',1],['change','toggle',1]]);
+  await docket.evaluate(e=>{e.value=['file','inspect','bad','inspect']});assert.deepEqual(await docket.evaluate(e=>e.value),['inspect','file']);await docket.evaluate(e=>e.disabled=true);assert.equal(await inspect.isDisabled(),true);await docket.evaluate(e=>{e.disabled=false;e.reset()});assert.deepEqual(await docket.evaluate(e=>e.value),['inspect']);
+  const nativeForm=await page.evaluate(()=>{const f=document.createElement('form'),fs=document.createElement('fieldset'),e=document.createElement('rf-job-docket');e.setAttribute('name','jobs');e.setAttribute('value','file,inspect,inspect,unknown');fs.append(e);f.append(fs);document.body.append(f);const initial=new FormData(f).getAll('jobs');e.value=['proof','label'];const changed=new FormData(f).getAll('jobs');e.name='next';const renamed=new FormData(f).getAll('next');f.reset();const reset=new FormData(f).getAll('next');fs.disabled=true;const disabled=new FormData(f).getAll('next');const disabledState=e.disabled;f.remove();return{initial,changed,renamed,reset,disabled,disabledState}});
+  assert.deepEqual(nativeForm,{initial:['inspect','file'],changed:['label','proof'],renamed:['label','proof'],reset:['inspect','file'],disabled:[],disabledState:true});
+  await page.getByRole('button',{name:'Reset all controls'}).click();assert.equal(await coil.evaluate(e=>e.requestCount),0);assert.equal(await h.evaluate(e=>e.value),'Record filed');assert.deepEqual(await docket.evaluate(e=>e.value),['inspect']);assert.deepEqual(errors,[]);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+  console.log('PASS coil, history, docket: real command, history branches, canonical form values and keyboard',width);
+ }finally{await page.close()}
+}}finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
