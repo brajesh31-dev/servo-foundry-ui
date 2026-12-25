@@ -1,0 +1,43 @@
+{
+  "tag": "rf-core-relay",
+  "purpose": "Explicit app-owned status and literal message normalization, no implicit completion",
+  "attributes": {
+    "status": "working",
+    "message": "Local draft"
+  },
+  "initial": {
+    "status": "working",
+    "value": "working",
+    "message": "Local draft"
+  },
+  "steps": [
+    {
+      "set": {
+        "status": "ready",
+        "message": "Reviewed local sample"
+      },
+      "expect": {
+        "status": "ready",
+        "message": "Reviewed local sample"
+      }
+    },
+    {
+      "set": {
+        "status": "unknown",
+        "message": "<img src=x>"
+      },
+      "expect": {
+        "status": "idle",
+        "message": "<img src=x>"
+      }
+    },
+    {
+      "reset": true,
+      "expect": {
+        "status": "working",
+        "message": "Local draft"
+      }
+    }
+  ],
+  "programmaticEvents": 0
+}
