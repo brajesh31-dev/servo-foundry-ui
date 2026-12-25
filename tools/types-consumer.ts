@@ -126,3 +126,20 @@ gearChoice.value = "unavailable";
 gimbal.value = {y: "15"};
 // @ts-expect-error rotor value is numeric
 rotor.value = "12";
+
+const comparison = document.createElement("rf-lens-calibration");
+comparison.value = 45; comparison.step = 5;
+comparison.addEventListener("change", e => { const v: number = e.detail.value; void v; });
+const anglePair = document.createElement("rf-joint-envelope");
+anglePair.value = {lower: -30}; anglePair.upper = 90;
+anglePair.addEventListener("change", e => { const upper: number = e.detail.value.upper; void upper; });
+const localGraph = document.createElement("rf-routing-matrix");
+localGraph.sources = [{id:"blue",label:"Blue token"}]; localGraph.destinations = [{id:"tray-a",label:"Tray A"}];
+localGraph.value = [{from:"blue",to:"tray-a"}];
+localGraph.addEventListener("input", e => { const edge: ServoFoundryRoutingEdge = e.detail.value[0]; void edge; });
+// @ts-expect-error comparison is numeric
+comparison.value = "45";
+// @ts-expect-error endpoint values are numeric
+anglePair.value = {lower:"-30"};
+// @ts-expect-error committed logical edge requires both endpoint IDs
+localGraph.value = [{from:"blue"}];
