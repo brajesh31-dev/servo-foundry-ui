@@ -1,0 +1,5 @@
+# Knurled stop and independent reading marker
+
+This is a fictional numeric comparator, not an equipment protection interface. The SVG contains a stationary rail, a copper adjustment stop, and a separate reading marker. Input geometry maps native range endpoints to the SVG rail using the available travel after accounting for the thumb. The range overlay sits above the illustration, preserving actual pointer and keyboard behavior rather than treating art as a second input.
+
+The threshold's normalized value defines the band width. A supplied reading independently locates a marker; if the reading is beyond the scale, its marker is clipped to a visible endpoint but its numeric value remains truthful. The comparison is strictly reading greater than selected threshold, with equality within. The result is always reported in text and by the native range's accessible value text, not just light color. The form example demonstrates that actual FormData contains only the selected threshold, and a form reset does not change the app reading. No code connects to real sensors or actuators.
