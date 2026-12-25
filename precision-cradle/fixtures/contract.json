@@ -1,0 +1,47 @@
+{
+  "tag": "rf-precision-cradle",
+  "purpose": "Canonical set of matched fictional parts, no duplicate or unsupported item, reset restores original set",
+  "attributes": {
+    "value": "hex"
+  },
+  "initial": {
+    "value": [
+      "hex"
+    ]
+  },
+  "steps": [
+    {
+      "set": {
+        "value": [
+          "pin",
+          "ring",
+          "ring",
+          "unknown"
+        ]
+      },
+      "expect": {
+        "value": [
+          "ring",
+          "pin"
+        ]
+      }
+    },
+    {
+      "set": {
+        "value": []
+      },
+      "expect": {
+        "value": []
+      }
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": [
+          "hex"
+        ]
+      }
+    }
+  ],
+  "programmaticEvents": 0
+}
