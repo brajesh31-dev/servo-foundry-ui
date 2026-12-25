@@ -1,0 +1,52 @@
+{
+  "tag": "rf-workbench-zoom",
+  "purpose": "Real numeric zoom lattice, clamping and named reset of original print",
+  "attributes": {
+    "name": "zoom",
+    "min": "100",
+    "max": "300",
+    "step": "25",
+    "value": "100"
+  },
+  "initial": {
+    "value": 100,
+    "max": 300
+  },
+  "steps": [
+    {
+      "set": {
+        "value": 200
+      },
+      "expect": {
+        "value": 200
+      },
+      "form": "200"
+    },
+    {
+      "set": {
+        "min": 50,
+        "max": 500,
+        "step": 40,
+        "value": 200
+      },
+      "expect": {
+        "value": 210,
+        "max": 490
+      },
+      "form": "210"
+    },
+    {
+      "set": {
+        "min": 100,
+        "max": 300,
+        "step": 25
+      },
+      "reset": true,
+      "expect": {
+        "value": 100
+      },
+      "form": "100"
+    }
+  ],
+  "programmaticEvents": 0
+}
