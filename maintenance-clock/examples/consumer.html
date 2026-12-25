@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maintenance Clock: local time constraints</title><link rel="stylesheet" href="../demo.css"><script src="../maintenance-clock.js" defer></script></head>
+<body><main><a href="../">Maintenance Clock demo</a><h1>Local overnight interval</h1><p>This is an abstract wall-clock input, not a scheduled task. Enter a time; the browser determines its validity against the configured overnight bounds and selected step.</p>
+<form id="time-form"><section><rf-maintenance-clock id="clock" name="time" value="23:30" min="22:00" max="02:00" step="900" required></rf-maintenance-clock></section>
+<label for="step">Step in seconds</label> <select id="step"><option value="900">900 (15 minutes)</option><option value="60">60 (1 minute)</option><option value="any">Any native supported time</option></select>
+<div class="actions"><button id="check" type="button">Check local form</button><button type="reset">Restore time</button></div></form><output id="result" aria-live="polite">No local check yet.</output>
+<script>
+const form=document.querySelector('#time-form'),clock=document.querySelector('#clock'),step=document.querySelector('#step'),out=document.querySelector('#result');
+form.addEventListener('submit',event=>event.preventDefault());
+step.addEventListener('change',()=>{clock.step=step.value;out.textContent='Step changed to '+clock.step+'; check actual validity.';});
+form.addEventListener('reset',()=>{queueMicrotask(()=>{step.value=clock.step;out.textContent='Initial time restored. Step configuration remains '+clock.step+'.';});});
+document.querySelector('#check').addEventListener('click',()=>{out.textContent=form.checkValidity()?'Valid local time: '+new FormData(form).get('time'):'Invalid local time: '+clock.validationMessage;});
+</script></main></body></html>
