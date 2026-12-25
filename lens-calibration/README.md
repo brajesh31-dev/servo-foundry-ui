@@ -11,3 +11,10 @@ Verify 0/50/100 clip widths 0/220/440, complementary text, pointer/keys, step fa
 ## Local package and demo
 
 Open the [standalone demo](index.html) from a static server. Build the private source preview with `npm pack ./lens-calibration --offline --ignore-scripts`. The proposed package name is `@brajesh31-dev/servo-foundry-lens-calibration`; public registry publication has not yet been verified.
+
+## Detailed developer resources
+
+- [Making of](MAKING-OF.md): actual geometry, native interaction, state and lifecycle.
+- [Testing](TESTING.md): component-specific regression matrix and dated source evidence.
+- [Standalone consumer](examples/consumer.html): real local application or named form.
+- [TypeScript declaration](types.d.ts): actual custom element contract and typed input/change events.
