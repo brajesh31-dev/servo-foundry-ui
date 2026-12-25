@@ -1,0 +1,54 @@
+{
+  "tag": "rf-precision-split",
+  "purpose": "Complementary sample pair, inverse assignment and exact sum under total changes",
+  "attributes": {
+    "total": "100",
+    "step": "5",
+    "a": "35",
+    "name": "allocation"
+  },
+  "initial": {
+    "value": {
+      "a": 35,
+      "b": 65
+    },
+    "total": 100
+  },
+  "steps": [
+    {
+      "set": {
+        "b": 20
+      },
+      "expect": {
+        "value": {
+          "a": 80,
+          "b": 20
+        }
+      },
+      "form": "{\"a\":80,\"b\":20}"
+    },
+    {
+      "set": {
+        "total": 60
+      },
+      "expect": {
+        "value": {
+          "a": 60,
+          "b": 0
+        }
+      },
+      "form": "{\"a\":60,\"b\":0}"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": {
+          "a": 35,
+          "b": 25
+        }
+      },
+      "form": "{\"a\":35,\"b\":25}"
+    }
+  ],
+  "programmaticEvents": 0
+}
