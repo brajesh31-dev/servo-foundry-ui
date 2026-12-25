@@ -57,7 +57,11 @@
     "workbench-zoom",
     "sensor-wake",
     "tray-transfer",
-    "blueprint-navigator"
+    "blueprint-navigator",
+    "rack-position",
+    "mode-memory",
+    "workcell-banner",
+    "sample-purge"
   ],
   "exports": {
     "./iris-coupler": "./iris-coupler/iris-coupler.js",
