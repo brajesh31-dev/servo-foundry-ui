@@ -1,0 +1,65 @@
+{
+  "tag": "rf-control-tray",
+  "purpose": "Programmatic drawer availability follows actual enabled command set and never executes a command",
+  "attributes": {
+    "commands": "[{\"id\":\"draft\",\"label\":\"Draft\"},{\"id\":\"off\",\"label\":\"Off\",\"disabled\":true}]"
+  },
+  "initial": {
+    "open": false,
+    "commands": [
+      {
+        "id": "draft",
+        "label": "Draft",
+        "disabled": false
+      },
+      {
+        "id": "off",
+        "label": "Off",
+        "disabled": true
+      }
+    ]
+  },
+  "eventTypes": [
+    "command"
+  ],
+  "steps": [
+    {
+      "set": {
+        "open": true
+      },
+      "expect": {
+        "open": true
+      }
+    },
+    {
+      "set": {
+        "commands": []
+      },
+      "expect": {
+        "open": false,
+        "commands": []
+      }
+    },
+    {
+      "set": {
+        "commands": [
+          {
+            "id": "x",
+            "label": "Local"
+          }
+        ],
+        "open": true
+      },
+      "expect": {
+        "open": true
+      }
+    },
+    {
+      "reset": true,
+      "expect": {
+        "open": false
+      }
+    }
+  ],
+  "programmaticEvents": 0
+}
