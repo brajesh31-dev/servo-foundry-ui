@@ -28,10 +28,12 @@
 | --- | --- |
 | Repository | Public GitHub repository under `brajesh31-dev`, default branch `main` |
 | Scope | **50 independently useful controls**, fixed once from requested 30–300 range |
-| Current verified live preview | **28 of 50**, all original and individually functional |
-| Additional draft concepts | Lens Calibration, Joint Envelope and Routing Matrix are planned candidates; not counted as verified |
-| Hosted browser and deployment | Exact twenty-eight-control revision [f21494a](https://github.com/brajesh31-dev/servo-foundry-ui/commit/f21494aad3a3b8c9495285d85534925b30ab8e26) passed [GitHub Actions run 51830418413](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51830418413) at 1280/390/320px, twenty-nine local code-archive installations, strict declaration checks, Pages deployment, and both CodeQL job languages. |
+| Current verified live preview | **31 of 50**, all original and individually functional |
+| Additional draft concepts | Torque Trace, Control Tray and Vent Hood are planned candidates; not counted as verified |
+| Hosted browser and deployment | Exact thirty-one-control revision [b39746f](https://github.com/brajesh31-dev/servo-foundry-ui/commit/b39746f5f5422e61beb7c7277d9e64954c80fa51) passed [GitHub Actions run 51832250198](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51832250198) at 1280/390/320px, thirty-two local code-archive installations, strict declaration checks, Pages deployment, and both CodeQL job languages. |
 | Current package release status | Development manifests are private; no public package or production release is asserted |
+
+The exact Pages run above already verifies 31 controls; the registry verification metadata may temporarily lag while its independent update is pending. Use the recorded run for historical verification, and do not use the registry until metadata and its exact source evidence agree for a release.
 
 The current gallery is a **verified functional development preview**, not a completed production release, full 50-control library, or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
 
@@ -75,6 +77,10 @@ This does not mean a normal form control is removed. Native semantic controls li
 | [Maintenance Clock](maintenance-clock/index.html) | `rf-maintenance-clock` | Native local wall-clock time | Hour and minute discs follow the chosen time, with constraint validity. | [Guide](maintenance-clock/README.md) · [Script](maintenance-clock/maintenance-clock.js) |
 | [Inspection Timer](inspection-timer/index.html) | `rf-inspection-timer` | Monotonic countdown | Cam and marked ring track the local deadline; pause and resume preserve remaining time. | [Guide](inspection-timer/README.md) · [Script](inspection-timer/inspection-timer.js) |
 
+| [Lens Calibration](lens-calibration/index.html) | `rf-lens-calibration` | Image comparison | Real clip width reveals one of two original registered samples. | [Guide](lens-calibration/README.md) · [Script](lens-calibration/lens-calibration.js) |
+| [Joint Envelope](joint-envelope/index.html) | `rf-joint-envelope` | Ordered angular interval | Two radial endpoints and native ranges share one abstract ordered pair. | [Guide](joint-envelope/README.md) · [Script](joint-envelope/joint-envelope.js) |
+| [Routing Matrix](routing-matrix/index.html) | `rf-routing-matrix` | Local graph editor | Actual logical edges connect named source and destination ports. | [Guide](routing-matrix/README.md) · [Script](routing-matrix/routing-matrix.js) |
+
 ### Interaction examples
 
 - **Iris Coupler**: press or keyboard-activate the exposed rotor. Watch the actual state become engaged. Press again to reverse. The switch's accessible checked state and `value` agree with the label and artwork.
@@ -106,6 +112,9 @@ This does not mean a normal form control is removed. Native semantic controls li
 - **Shift Drum**: choose a real local calendar date; the three linked drums reflect year, month and day without an invented timezone. Native date constraints remain authoritative.
 - **Maintenance Clock**: choose local time through native input; the hour and minute discs and seconds readout reflect the valid value, not a simulated running clock.
 - **Inspection Timer**: set a local duration, start and pause the actual monotonic countdown, resume without adding paused time, or reset explicitly.
+- **Lens Calibration**: move the native range, revealing precisely the selected percentage of the aligned specimen while the complementary region remains unaligned.
+- **Joint Envelope**: rotate either radial handle or edit its native range. Ordered endpoints, actual arc and form JSON change together; fictional local values are not equipment settings.
+- **Routing Matrix**: arm a source without modifying data, then toggle actual named connections. The SVG cable and removable committed list mirror the same graph.
 
 The [50-control roadmap](docs/ROADMAP.md) defines the remaining functional mechanisms, including capacity meters, dual range controls, searchable pickers, native form controls, timers, graph connections and state indicators. Proposed components are deliberately not installed, emitted from the registry or counted until implemented and verified.
 
@@ -170,6 +179,9 @@ Each current component has an actual local npm package manifest. The manifests a
 | Shift Drum | `@brajesh31-dev/servo-foundry-shift-drum` | `npm pack ./shift-drum --offline --ignore-scripts` |
 | Maintenance Clock | `@brajesh31-dev/servo-foundry-maintenance-clock` | `npm pack ./maintenance-clock --offline --ignore-scripts` |
 | Inspection Timer | `@brajesh31-dev/servo-foundry-inspection-timer` | `npm pack ./inspection-timer --offline --ignore-scripts` |
+| Lens Calibration | `@brajesh31-dev/servo-foundry-lens-calibration` | `npm pack ./lens-calibration --offline --ignore-scripts` |
+| Joint Envelope | `@brajesh31-dev/servo-foundry-joint-envelope` | `npm pack ./joint-envelope --offline --ignore-scripts` |
+| Routing Matrix | `@brajesh31-dev/servo-foundry-routing-matrix` | `npm pack ./routing-matrix --offline --ignore-scripts` |
 | Umbrella | `@brajesh31-dev/servo-foundry-ui` | `npm pack . --offline --ignore-scripts` |
 
 A packed tarball can be installed into a disposable offline consumer project with `npm install --offline --ignore-scripts /absolute/path/to/archive.tgz`. Check the actual archived paths and the browser entry point for the exact revision. The future publication target is code-only GitHub Packages and a GitHub release with checksums after quality gates. Public npm is not in scope; no `npm install` from an unverified registry URL is advertised. Code packages exclude the standalone hero illustration. Art and other media require separate provenance and license review even when original.
@@ -222,10 +234,12 @@ node tools/test-sixth-controls.cjs
 node tools/test-seventh-controls.cjs
 node tools/test-eighth-controls.cjs
 node tools/test-ninth-controls.cjs
+node tools/test-tenth-controls.cjs
 node tools/test-fifth-consumers.cjs
 node tools/test-sixth-consumers.cjs
 node tools/test-seventh-consumers.cjs
 node tools/test-eighth-consumers.cjs
+node tools/test-ninth-consumers.cjs
 node tools/verify-pack.cjs
 node tools/assemble-pages.cjs
 node tools/verify-site.cjs _site
