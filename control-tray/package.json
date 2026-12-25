@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-control-tray",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Open the physical cassette and choose an actual app-owned command, with keyboard focus restitution.",
+  "license": "MIT",
+  "main": "control-tray.js",
+  "files": [
+    "control-tray.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
