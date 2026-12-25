@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Servo Trim: preview and commitment</title><link rel="stylesheet" href="../demo.css"><script src="../servo-trim.js" defer></script><style>output{display:block;overflow-wrap:anywhere;margin:6px 0}</style></head>
+<body><main><a href="../">Servo Trim demo</a><h1>Local vector preview and commitment</h1><p>Drag the gimbal, press Escape before releasing, then use a native slider or arrow keys to commit another value. The two displays distinguish preview from commitment.</p>
+<form id="trim-form"><section><rf-servo-trim id="trim" name="trim" x="15" y="-10" limit="100" step="5"></rf-servo-trim></section><div class="actions"><button type="button" id="read">Read form vector</button><button type="reset">Restore initial vector</button></div></form>
+<output id="preview">Preview: none yet.</output><output id="committed" aria-live="polite">Committed event: none yet.</output><output id="form-data" aria-live="polite">FormData not read.</output>
+<script>
+const f=document.querySelector('#trim-form'),trim=document.querySelector('#trim'),preview=document.querySelector('#preview'),committed=document.querySelector('#committed'),data=document.querySelector('#form-data');
+f.addEventListener('submit',event=>event.preventDefault());
+trim.addEventListener('input',event=>{preview.textContent='Preview: '+JSON.stringify(event.detail.value);});
+trim.addEventListener('change',event=>{committed.textContent='Committed event: '+JSON.stringify(event.detail.value);});
+document.querySelector('#read').addEventListener('click',()=>{data.textContent='FormData: '+new FormData(f).get('trim');});
+f.addEventListener('reset',()=>queueMicrotask(()=>{preview.textContent='Reset value: '+JSON.stringify(trim.value);committed.textContent='Reset was programmatic, not a user change event.';}));
+</script></main></body></html>
