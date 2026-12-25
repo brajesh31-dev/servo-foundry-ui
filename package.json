@@ -39,7 +39,10 @@
     "tool-tagger",
     "shift-drum",
     "maintenance-clock",
-    "inspection-timer"
+    "inspection-timer",
+    "lens-calibration",
+    "joint-envelope",
+    "routing-matrix"
   ],
   "exports": {
     "./iris-coupler": "./iris-coupler/iris-coupler.js",
