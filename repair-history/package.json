@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-repair-history",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Two mechanical reels rewind or advance actual fictional snapshots; a new record after undo replaces the old future branch.",
+  "license": "MIT",
+  "main": "repair-history.js",
+  "files": [
+    "repair-history.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
