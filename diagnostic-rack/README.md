@@ -1,6 +1,6 @@
 # Diagnostic Rack · RF-13
 
-[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/diagnostic-rack/) · [Catalogue](../README.md)
+[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/diagnostic-rack/) · [Catalogue](../README.md) · [Making of](MAKING-OF.md) · [Typed contract](types.d.ts) · [Consumer example](examples/consumer.html)
 
 Diagnostic Rack is an original searchable selection control. A fictional inspection scanner looks up finite records presented as removable physical plates. The selected plate is seated in a separate committed slot, with a stable text ID. Typing filters possible plates without replacing the committed record. Explicit Enter or pointer activation commits a new one. No diagnostics or device operations take place.
 
