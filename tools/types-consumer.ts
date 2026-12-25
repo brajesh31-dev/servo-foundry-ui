@@ -53,3 +53,17 @@ flag.severity = 'invalid';
 cradle.value = ['invalid'];
 void low;
 void chosen;
+
+const folio = document.createElement("rf-service-folio");
+folio.value = "notes";
+folio.addEventListener("change", event => { const panel: ServoFoundryFolioPanel = event.detail.value; void panel; });
+const workcell = document.createElement("rf-workcell-selector");
+workcell.value = "inspection";
+workcell.addEventListener("change", event => { const station: ServoFoundryStation = event.detail.value; void station; });
+const torque = document.createElement("rf-torque-limit");
+torque.value = 60; torque.reading = 42;
+torque.addEventListener("change", event => { const limit: number = event.detail.value; void limit; });
+// @ts-expect-error not one of the supported panel identifiers
+folio.value = "unknown";
+// @ts-expect-error threshold must be numeric
+torque.value = "not a number";
