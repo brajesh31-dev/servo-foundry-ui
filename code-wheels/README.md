@@ -15,3 +15,11 @@ Check initial 0127, previous/next wrap, native select keyboard choice, no carry 
 ## Standalone and package preview
 
 Open the [standalone demo](index.html) from a static server. Build the private code-only source preview with `npm pack ./code-wheels --offline --ignore-scripts`. The proposed GitHub Packages name `@brajesh31-dev/servo-foundry-code-wheels` is not a publication claim.
+
+## Detailed developer resources
+
+- [Making of](MAKING-OF.md): actual native interaction, retained state and boundaries.
+- [Testing](TESTING.md): component-specific regression plan and historical evidence.
+- [Standalone consumer](examples/consumer.html): independent local sample fields and real form state.
+- [API reference](API.md): exact public properties, normalized state and event contract.
+- [TypeScript declaration](types.d.ts): native custom element API and typed event detail.
