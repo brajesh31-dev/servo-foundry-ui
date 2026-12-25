@@ -1,7 +1,7 @@
 {
   "name": "Servo Foundry UI",
   "targetComponents": 50,
-  "status": "development-preview-verified",
+  "status": "development-preview-mixed-verification",
   "components": [
     {
       "slug": "iris-coupler",
@@ -442,6 +442,39 @@
       "demo": "calibration-comparator/index.html",
       "docs": "calibration-comparator/README.md",
       "verification": "verified-in-thirteenth-source-preview"
+    },
+    {
+      "slug": "precision-split",
+      "tag": "rf-precision-split",
+      "name": "Precision Split",
+      "function": "complementary allocation",
+      "description": "Actual linked local sample allocations share one total; two chamber fill widths and divider follow the pair.",
+      "entry": "precision-split/precision-split.js",
+      "demo": "precision-split/index.html",
+      "docs": "precision-split/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "axis-mode-selector",
+      "tag": "rf-axis-mode-selector",
+      "name": "Axis Mode Selector",
+      "function": "finite native select",
+      "description": "A physical rotary selector reflects the actual selected available local view option.",
+      "entry": "axis-mode-selector/axis-mode-selector.js",
+      "demo": "axis-mode-selector/index.html",
+      "docs": "axis-mode-selector/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "workbench-zoom",
+      "tag": "rf-workbench-zoom",
+      "name": "Workbench Zoom",
+      "function": "magnification range",
+      "description": "Actual scaling magnifies one original clipped fictional printed illustration while the housing remains fixed.",
+      "entry": "workbench-zoom/workbench-zoom.js",
+      "demo": "workbench-zoom/index.html",
+      "docs": "workbench-zoom/README.md",
+      "verification": "pending-hosted-browser"
     }
   ],
   "verifiedPreviewCount": 40,
