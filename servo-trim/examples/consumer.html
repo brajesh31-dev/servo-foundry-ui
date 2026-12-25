@@ -9,5 +9,5 @@ f.addEventListener('submit',event=>event.preventDefault());
 trim.addEventListener('input',event=>{preview.textContent='Preview: '+JSON.stringify(event.detail.value);});
 trim.addEventListener('change',event=>{committed.textContent='Committed event: '+JSON.stringify(event.detail.value);});
 document.querySelector('#read').addEventListener('click',()=>{data.textContent='FormData: '+new FormData(f).get('trim');});
-f.addEventListener('reset',()=>queueMicrotask(()=>{preview.textContent='Reset value: '+JSON.stringify(trim.value);committed.textContent='Reset was programmatic, not a user change event.';}));
+f.addEventListener('reset',()=>setTimeout(()=>{preview.textContent='Reset value: '+JSON.stringify(trim.value);committed.textContent='Reset was programmatic, not a user change event.';},0));
 </script></main></body></html>
