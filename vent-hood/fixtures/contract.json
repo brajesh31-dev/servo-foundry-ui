@@ -1,0 +1,44 @@
+{
+  "tag": "rf-vent-hood",
+  "purpose": "Programmatic disclosure retains open state when disabled and reset restores initial open; no fake toggle",
+  "attributes": {
+    "label": "Local note",
+    "open": ""
+  },
+  "initial": {
+    "open": true,
+    "disabled": false,
+    "label": "Local note"
+  },
+  "eventTypes": [
+    "toggle"
+  ],
+  "steps": [
+    {
+      "set": {
+        "disabled": true
+      },
+      "expect": {
+        "open": true,
+        "disabled": true
+      }
+    },
+    {
+      "set": {
+        "open": false,
+        "disabled": false
+      },
+      "expect": {
+        "open": false,
+        "disabled": false
+      }
+    },
+    {
+      "reset": true,
+      "expect": {
+        "open": true
+      }
+    }
+  ],
+  "programmaticEvents": 0
+}
