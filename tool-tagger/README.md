@@ -1,6 +1,6 @@
 # Tool Tagger · RF-25
 
-[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/tool-tagger/) · [Catalogue](../README.md)
+[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/tool-tagger/) · [Catalogue](../README.md) · [Making of](MAKING-OF.md) · [Typed contract](types.d.ts) · [Consumer example](examples/consumer.html) · [Verification notes](TESTING.md)
 
 Tool Tagger is a real unique, removable tag input represented by a physical label rack. Type a fictional tool label then Enter or Add; the tag becomes a seated tile. Every tile has an actual accessible native remove button. Backspace on an empty draft removes the last committed tag. Empty, duplicate and over-limit additions never commit a value.
 
