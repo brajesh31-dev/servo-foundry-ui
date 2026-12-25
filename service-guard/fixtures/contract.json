@@ -1,0 +1,53 @@
+{
+  "tag": "rf-service-guard",
+  "purpose": "Local fictional deliberate-confirmation bounds and safe reset; no external operation",
+  "attributes": {
+    "hold-ms": "1300"
+  },
+  "initial": {
+    "value": false,
+    "armed": false,
+    "holdMs": 1300
+  },
+  "steps": [
+    {
+      "set": {
+        "holdMs": 200
+      },
+      "expect": {
+        "holdMs": 500,
+        "value": false
+      }
+    },
+    {
+      "set": {
+        "holdMs": 9000
+      },
+      "expect": {
+        "holdMs": 5000,
+        "value": false
+      }
+    },
+    {
+      "set": {
+        "disabled": true
+      },
+      "expect": {
+        "disabled": true,
+        "value": false
+      }
+    },
+    {
+      "set": {
+        "disabled": false
+      },
+      "reset": true,
+      "expect": {
+        "value": false,
+        "armed": false,
+        "disabled": false
+      }
+    }
+  ],
+  "programmaticEvents": 0
+}
