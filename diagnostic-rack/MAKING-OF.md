@@ -1,0 +1,7 @@
+# Building the inspection plate rack
+
+The committed slot and search drawer have different semantic jobs. The dark scanner port is a real labelled textbox, not a graphic search field; plate search edits are drafts. Query matches the normalized id, label and detail strings from a bounded list of app records. A second visual region shows the committed value; it remains unchanged while filtering. The active result is highlighted and translated a few pixels forward like a removable inspection plate. The selected indicator represents committed identity, not merely which item keyboard focus is examining.
+
+The listbox is rebuilt from safe DOM-created list items and textContent. There is no arbitrary HTML rendering path for labels supplied by the app. Generated option IDs are scoped within the component shadow root and referenced by the textbox. At zero results the status text replaces any false selection. Escape closes without choosing and returns the committed label. Once Enter or a click chooses a different item, the committed ID and matching slot update before composed input and change events.
+
+The screw heads and scanner lens are decorative, and the slot is not an independent button. The native textbox and accessible option list are the control. The [app-options example](examples/consumer.html) illustrates how a real app sets finite records, reads actual FormData and clears an invalid committed selection when the record set changes. Tests distinguish the rendered string from markup and preserve real query and selection behavior.
