@@ -1,6 +1,6 @@
 # Reset Coil · RF-20
 
-[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/reset-coil/) · [Catalogue](../README.md)
+[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/reset-coil/) · [Catalogue](../README.md) · [Making of](MAKING-OF.md) · [Typed contract](types.d.ts) · [Consumer example](examples/consumer.html) · [Verification notes](TESTING.md)
 
 A native momentary button presents an original coiled spring and a moving plunger. Activation compresses and releases the spring as a tactile visual metaphor while emitting an actual local reset request. The consuming application decides whether and what to reset. The component does not claim that a remote reset succeeded or control hardware.
 
