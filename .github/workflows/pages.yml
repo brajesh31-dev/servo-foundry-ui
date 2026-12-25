@@ -38,6 +38,7 @@ jobs:
           node tools/test-ninth-controls.cjs
           node tools/test-tenth-controls.cjs
           node tools/test-eleventh-controls.cjs
+          node tools/test-twelfth-controls.cjs
           node tools/test-fifth-consumers.cjs
           node tools/test-sixth-consumers.cjs
           node tools/test-seventh-consumers.cjs
