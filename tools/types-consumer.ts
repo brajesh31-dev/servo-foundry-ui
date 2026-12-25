@@ -93,3 +93,20 @@ tagger.addEventListener("change", event => { const labels: string[] = event.deta
 paint.value = 123;
 // @ts-expect-error tag values are strings
 tagger.value = [12];
+
+const shiftDate = document.createElement("rf-shift-drum");
+shiftDate.value = "2028-02-29"; shiftDate.required = true;
+shiftDate.addEventListener("input", e => { const date: string = e.detail.value; const valid: boolean = e.detail.valid; void date; void valid; });
+const localClock = document.createElement("rf-maintenance-clock");
+localClock.step = 900; localClock.step = "any"; localClock.value = "23:30";
+const normalizedStep: string = localClock.step; void normalizedStep;
+localClock.addEventListener("change", e => { const valid: boolean = e.detail.valid; void valid; });
+const localTimer = document.createElement("rf-inspection-timer");
+localTimer.duration = 4;
+const started: boolean = localTimer.start(); void started;
+localTimer.addEventListener("complete", e => { const status: "finished" = e.detail.status; const zero: 0 = e.detail.remainingMs; void status; void zero; });
+localTimer.addEventListener("change", e => { if (e.detail.action === "complete") { const zero: 0 = e.detail.value; void zero; } });
+// @ts-expect-error date must remain a literal string
+shiftDate.value = new Date();
+// @ts-expect-error actual elapsed timer status cannot be set
+localTimer.status = "running";
