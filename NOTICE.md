@@ -1,0 +1,3 @@
+# Original source and media boundary
+
+Servo Foundry UI is original authored browser-native software and procedural vector rendering. MIT applies to original software. The four reference libraries are design and engineering benchmarks only; no source, scenes, artwork, fonts or audio from them are included. No third-party runtime dependencies, artwork, recorded sound, character IP, network service or analytics are included in the preview. Browser system fonts are used. Future media requires individual provenance and rights review; public GitHub Packages must exclude unapproved media. The source previews are silent, usable without sound, and do not control real machines.
