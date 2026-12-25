@@ -29,9 +29,9 @@ The fixed target is 50 real independent controls. Twenty-five have verified sour
 | 23 | Paint Cartridge | Color input | Swivel a paint swatch drum, chosen color appears on a real sample plate. | Verified preview |
 | 24 | Serial Stamp | Text input | Type a fictional serial into an engraved nameplate, with live character limit. | Verified preview |
 | 25 | Tool Tagger | Tag input | Label tiles slide into individual rack slots; add unique tags/remove selected. | Verified preview |
-| 26 | Shift Drum | Date picker | Rotate separate date drums, select an actual date with unavailable days marked. | Proposed |
-| 27 | Maintenance Clock | Time picker | A servo clock has linked hour/minute discs, selecting real time on the clock face. | Proposed |
-| 28 | Inspection Timer | Timer | Set marked mechanical countdown; actual elapsed/remaining time moves hand, pause/reset. | Proposed |
+| 26 | Shift Drum | Date picker | Rotate separate date drums, select an actual date with unavailable days marked. | Verified preview |
+| 27 | Maintenance Clock | Time picker | A servo clock has linked hour/minute discs, selecting real time on the clock face. | Verified preview |
+| 28 | Inspection Timer | Timer | Set marked mechanical countdown; actual elapsed/remaining time moves hand, pause/reset. | Verified preview |
 | 29 | Lens Calibration | Image comparison | Move physical lens carriage across same registered original sample pair, actual coverage split. | Proposed |
 | 30 | Joint Envelope | Two-axis range bounds | Set shoulder and wrist limits with two independent labelled angular stops; actual values. | Proposed |
 | 31 | Routing Matrix | Connection editor | Join a named source port to a destination; committed graph edges and explicit disconnect. | Proposed |
