@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-calibration-comparator",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Two original mechanical columns represent independent fictional values and the exact signed difference.",
+  "license": "MIT",
+  "main": "calibration-comparator.js",
+  "files": [
+    "calibration-comparator.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
