@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-tool-dock",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Seat and remove independent tools inside a four-slot modular robot dock.",
+  "license": "MIT",
+  "main": "tool-dock.js",
+  "files": [
+    "tool-dock.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
