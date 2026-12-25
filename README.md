@@ -28,9 +28,9 @@
 | --- | --- |
 | Repository | Public GitHub repository under `brajesh31-dev`, default branch `main` |
 | Scope | **50 independently useful controls**, fixed once from requested 30–300 range |
-| Current verified live preview | **19 of 50**, all original and individually functional |
-| Additional draft concepts | Reset Coil, Repair History, Job Docket are new candidates; not counted as verified |
-| Hosted browser and deployment | Exact nineteen-control revision [aceb94a](https://github.com/brajesh31-dev/servo-foundry-ui/commit/aceb94acd465bc5bc8fcd43669266f4be72ac6c2) passed [GitHub Actions run 51825336121](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51825336121) at 1280/390/320px, twenty local code-archive installations, Pages deployment, and both CodeQL job languages. |
+| Current verified live preview | **22 of 50**, all original and individually functional |
+| Additional draft concepts | Paint Cartridge, Serial Stamp, Tool Tagger are new candidates; not counted as verified |
+| Hosted browser and deployment | Exact twenty-two-control revision [b9560a0](https://github.com/brajesh31-dev/servo-foundry-ui/commit/b9560a02acf51f975f9bf20d63e7925b30ad582b) passed [GitHub Actions run 51826988217](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51826988217) at 1280/390/320px, twenty-three local code-archive installations, strict declaration checks, Pages deployment, and both CodeQL job languages. |
 | Current package release status | Development manifests are private; no public package or production release is asserted |
 
 The current gallery is a **verified functional development preview**, not a completed production release, full 50-control library, or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
@@ -64,6 +64,9 @@ This does not mean a normal form control is removed. Native semantic controls li
 | [Service Folio](service-folio/index.html) | `rf-service-folio` | Slotted single-open accordion | Mechanical case lids disclose actual consumer panels and preserve supplied controls. | [Guide](service-folio/README.md) · [Script](service-folio/service-folio.js) |
 | [Workcell Selector](workcell-selector/index.html) | `rf-workcell-selector` | Manual tabs | Indexed workbench rotates to selected station and exposes its actual matching panel. | [Guide](workcell-selector/README.md) · [Script](workcell-selector/workcell-selector.js) |
 | [Torque Limit](torque-limit/index.html) | `rf-torque-limit` | Numeric comparator | Editable mechanical stop and independent application reading share a fictional scale. | [Guide](torque-limit/README.md) · [Script](torque-limit/torque-limit.js) |
+| [Reset Coil](reset-coil/index.html) | `rf-reset-coil` | Momentary command | A real native command compresses and returns the spring; the application receives a reset request. | [Guide](reset-coil/README.md) · [Script](reset-coil/reset-coil.js) |
+| [Repair History](repair-history/index.html) | `rf-repair-history` | Linear undo/redo | Rewind and advance wheels move through actual local snapshots, and a new record replaces an undone branch. | [Guide](repair-history/README.md) · [Script](repair-history/repair-history.js) |
+| [Job Docket](job-docket/index.html) | `rf-job-docket` | Form-associated checklist | Native row checkboxes drive stamp state, progress and repeated canonical submitted IDs. | [Guide](job-docket/README.md) · [Script](job-docket/job-docket.js) |
 
 ### Interaction examples
 
@@ -87,6 +90,9 @@ This does not mean a normal form control is removed. Native semantic controls li
 - **Service Folio**: toggle actual slotted regions with header buttons; hidden input state stays intact and focus is restored if the host closes an active panel.
 - **Workcell Selector**: use arrow keys to move between tabs, then activate a station. The selected carousel index and its only visible tabpanel follow the actual committed ID.
 - **Torque Limit**: adjust the native threshold while a separately supplied fictional reading is shown unmodified. Equality is within the sample limit; strictly above is shown as above.
+- **Reset Coil**: move the independent local sample slider, then request reset. The consuming example restores 25; the command itself does not claim success.
+- **Repair History**: move backwards and forwards through exact fictional notes. Record a new note after undo and verify the discarded future branch is no longer reachable.
+- **Job Docket**: toggle native task checkboxes or mark/clear all. Selected IDs, progress and native repeated local FormData remain synchronized.
 
 The [50-control roadmap](docs/ROADMAP.md) defines the remaining functional mechanisms, including capacity meters, dual range controls, searchable pickers, native form controls, timers, graph connections and state indicators. Proposed components are deliberately not installed, emitted from the registry or counted until implemented and verified.
 
@@ -142,6 +148,9 @@ Each current component has an actual local npm package manifest. The manifests a
 | Service Folio | `@brajesh31-dev/servo-foundry-service-folio` | `npm pack ./service-folio --offline --ignore-scripts` |
 | Workcell Selector | `@brajesh31-dev/servo-foundry-workcell-selector` | `npm pack ./workcell-selector --offline --ignore-scripts` |
 | Torque Limit | `@brajesh31-dev/servo-foundry-torque-limit` | `npm pack ./torque-limit --offline --ignore-scripts` |
+| Reset Coil | `@brajesh31-dev/servo-foundry-reset-coil` | `npm pack ./reset-coil --offline --ignore-scripts` |
+| Repair History | `@brajesh31-dev/servo-foundry-repair-history` | `npm pack ./repair-history --offline --ignore-scripts` |
+| Job Docket | `@brajesh31-dev/servo-foundry-job-docket` | `npm pack ./job-docket --offline --ignore-scripts` |
 | Umbrella | `@brajesh31-dev/servo-foundry-ui` | `npm pack . --offline --ignore-scripts` |
 
 A packed tarball can be installed into a disposable offline consumer project with `npm install --offline --ignore-scripts /absolute/path/to/archive.tgz`. Check the actual archived paths and the browser entry point for the exact revision. The future publication target is code-only GitHub Packages and a GitHub release with checksums after quality gates. Public npm is not in scope; no `npm install` from an unverified registry URL is advertised. Code packages exclude the standalone hero illustration. Art and other media require separate provenance and license review even when original.
@@ -190,7 +199,9 @@ node tools/test-fourth-controls.cjs
 node tools/test-fourth-consumers.cjs
 node tools/test-fifth-controls.cjs
 node tools/test-sixth-controls.cjs
+node tools/test-seventh-controls.cjs
 node tools/test-fifth-consumers.cjs
+node tools/test-sixth-consumers.cjs
 node tools/verify-pack.cjs
 node tools/assemble-pages.cjs
 node tools/verify-site.cjs _site
