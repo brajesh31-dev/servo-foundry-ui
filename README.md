@@ -28,12 +28,10 @@
 | --- | --- |
 | Repository | Public GitHub repository under `brajesh31-dev`, default branch `main` |
 | Scope | **50 independently useful controls**, fixed once from requested 30–300 range |
-| Current verified live preview | **31 of 50**, all original and individually functional |
-| Additional draft concepts | Torque Trace, Control Tray and Vent Hood are planned candidates; not counted as verified |
-| Hosted browser and deployment | Exact thirty-one-control revision [b39746f](https://github.com/brajesh31-dev/servo-foundry-ui/commit/b39746f5f5422e61beb7c7277d9e64954c80fa51) passed [GitHub Actions run 51832250198](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51832250198) at 1280/390/320px, thirty-two local code-archive installations, strict declaration checks, Pages deployment, and both CodeQL job languages. |
+| Current verified live preview | **34 of 50**, all original and individually functional |
+| Additional draft concepts | Work Log, Code Wheels and Privacy Shield are planned candidates; not counted as verified |
+| Hosted browser and deployment | Exact thirty-four-control revision [6dc2228](https://github.com/brajesh31-dev/servo-foundry-ui/commit/6dc222816c688dffc14d80db5a5f397376e1f65c) passed [GitHub Actions run 51834226986](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51834226986) at 1280/390/320px, thirty-five local code-archive installations, strict declaration checks, Pages deployment, and both CodeQL job languages. |
 | Current package release status | Development manifests are private; no public package or production release is asserted |
-
-The exact Pages run above already verifies 31 controls; the registry verification metadata may temporarily lag while its independent update is pending. Use the recorded run for historical verification, and do not use the registry until metadata and its exact source evidence agree for a release.
 
 The current gallery is a **verified functional development preview**, not a completed production release, full 50-control library, or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
 
@@ -81,6 +79,10 @@ This does not mean a normal form control is removed. Native semantic controls li
 | [Joint Envelope](joint-envelope/index.html) | `rf-joint-envelope` | Ordered angular interval | Two radial endpoints and native ranges share one abstract ordered pair. | [Guide](joint-envelope/README.md) · [Script](joint-envelope/joint-envelope.js) |
 | [Routing Matrix](routing-matrix/index.html) | `rf-routing-matrix` | Local graph editor | Actual logical edges connect named source and destination ports. | [Guide](routing-matrix/README.md) · [Script](routing-matrix/routing-matrix.js) |
 
+| [Torque Trace](torque-trace/index.html) | `rf-torque-trace` | Data series cursor | The trace and probe derive from the actual supplied numeric series. | [Guide](torque-trace/README.md) · [Script](torque-trace/torque-trace.js) |
+| [Control Tray](control-tray/index.html) | `rf-control-tray` | Local command menu | Mechanical cassette opens a real accessible command list and returns focus. | [Guide](control-tray/README.md) · [Script](control-tray/control-tray.js) |
+| [Vent Hood](vent-hood/index.html) | `rf-vent-hood` | Slotted disclosure | Lift the cover to reveal the same actual caller nodes without replacing them. | [Guide](vent-hood/README.md) · [Script](vent-hood/vent-hood.js) |
+
 ### Interaction examples
 
 - **Iris Coupler**: press or keyboard-activate the exposed rotor. Watch the actual state become engaged. Press again to reverse. The switch's accessible checked state and `value` agree with the label and artwork.
@@ -115,6 +117,9 @@ This does not mean a normal form control is removed. Native semantic controls li
 - **Lens Calibration**: move the native range, revealing precisely the selected percentage of the aligned specimen while the complementary region remains unaligned.
 - **Joint Envelope**: rotate either radial handle or edit its native range. Ordered endpoints, actual arc and form JSON change together; fictional local values are not equipment settings.
 - **Routing Matrix**: arm a source without modifying data, then toggle actual named connections. The SVG cable and removable committed list mirror the same graph.
+- **Torque Trace**: supply numeric data and move the native cursor between actual samples. The chart scales against the real bounded range and never claims live telemetry.
+- **Control Tray**: open by keyboard or pointer, navigate enabled commands, choose a real app-owned ID and restore focus. The element emits intent without executing a remote action.
+- **Vent Hood**: open the true slotted panel, edit an actual local field, close and reopen. The same node and value remain; programmatic closing restores focus when appropriate.
 
 The [50-control roadmap](docs/ROADMAP.md) defines the remaining functional mechanisms, including capacity meters, dual range controls, searchable pickers, native form controls, timers, graph connections and state indicators. Proposed components are deliberately not installed, emitted from the registry or counted until implemented and verified.
 
@@ -182,6 +187,9 @@ Each current component has an actual local npm package manifest. The manifests a
 | Lens Calibration | `@brajesh31-dev/servo-foundry-lens-calibration` | `npm pack ./lens-calibration --offline --ignore-scripts` |
 | Joint Envelope | `@brajesh31-dev/servo-foundry-joint-envelope` | `npm pack ./joint-envelope --offline --ignore-scripts` |
 | Routing Matrix | `@brajesh31-dev/servo-foundry-routing-matrix` | `npm pack ./routing-matrix --offline --ignore-scripts` |
+| Torque Trace | `@brajesh31-dev/servo-foundry-torque-trace` | `npm pack ./torque-trace --offline --ignore-scripts` |
+| Control Tray | `@brajesh31-dev/servo-foundry-control-tray` | `npm pack ./control-tray --offline --ignore-scripts` |
+| Vent Hood | `@brajesh31-dev/servo-foundry-vent-hood` | `npm pack ./vent-hood --offline --ignore-scripts` |
 | Umbrella | `@brajesh31-dev/servo-foundry-ui` | `npm pack . --offline --ignore-scripts` |
 
 A packed tarball can be installed into a disposable offline consumer project with `npm install --offline --ignore-scripts /absolute/path/to/archive.tgz`. Check the actual archived paths and the browser entry point for the exact revision. The future publication target is code-only GitHub Packages and a GitHub release with checksums after quality gates. Public npm is not in scope; no `npm install` from an unverified registry URL is advertised. Code packages exclude the standalone hero illustration. Art and other media require separate provenance and license review even when original.
@@ -235,11 +243,13 @@ node tools/test-seventh-controls.cjs
 node tools/test-eighth-controls.cjs
 node tools/test-ninth-controls.cjs
 node tools/test-tenth-controls.cjs
+node tools/test-eleventh-controls.cjs
 node tools/test-fifth-consumers.cjs
 node tools/test-sixth-consumers.cjs
 node tools/test-seventh-consumers.cjs
 node tools/test-eighth-consumers.cjs
 node tools/test-ninth-consumers.cjs
+node tools/test-early-consumers.cjs
 node tools/verify-pack.cjs
 node tools/assemble-pages.cjs
 node tools/verify-site.cjs _site
