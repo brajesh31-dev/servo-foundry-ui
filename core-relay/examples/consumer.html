@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Core Relay consumer | Servo Foundry UI</title><link rel="stylesheet" href="../demo.css"><script defer src="../core-relay.js"></script><style>output{display:block;overflow-wrap:anywhere;margin:6px 0}fieldset{min-width:0;padding:8px;border:1px solid #93a09a}.actions button{max-width:100%;overflow-wrap:anywhere}h1{overflow-wrap:anywhere;max-width:100%}output{display:block;max-width:100%;overflow-wrap:anywhere;white-space:normal}button{max-width:100%;overflow-wrap:anywhere;white-space:normal}fieldset{min-width:0}</style></head><body><main><p class="kicker">SERVO FOUNDRY / CONSUMER EXAMPLE</p><h1>Core Relay</h1><p>Assign a fictional state from the application. Acknowledging an error never changes that state.</p>
+<section><rf-core-relay id="relay" status="idle" message="Local sample waiting."></rf-core-relay></section>
+<div class="actions"><button data-status="idle">Idle</button><button data-status="working">Working</button><button data-status="error">Error</button><button data-status="ready">Ready</button><button id="revise">Revise message</button><button id="disable">Toggle disabled</button><button id="reset">Reset display</button></div><output id="out" aria-live="polite"></output><p><a href="../index.html">Standalone demonstration</a></p></main><script>
+document.addEventListener('DOMContentLoaded',()=>{
+const r=document.querySelector('#relay'),out=document.querySelector('#out');let log=[],revision=0;
+function show(){out.textContent=JSON.stringify({status:r.status,message:r.message,disabled:r.disabled,acknowledgements:log});}
+document.querySelectorAll('[data-status]').forEach(b=>b.onclick=()=>{r.status=b.dataset.status;r.message=r.status==='error'?'Local specimen <missing>':'Application reports '+r.status;show()});
+document.querySelector('#revise').onclick=()=>{r.message='Local revised specimen '+(++revision);show()};
+document.querySelector('#disable').onclick=()=>{r.disabled=!r.disabled;show()};
+document.querySelector('#reset').onclick=()=>{r.reset();log=[];show()};
+r.addEventListener('acknowledge',e=>{log=[...log.slice(-4),e.detail];show()});
+show();
+});
+</script></body></html>
