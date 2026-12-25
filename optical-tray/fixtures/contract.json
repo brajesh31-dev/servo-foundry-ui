@@ -1,0 +1,42 @@
+{
+  "tag": "rf-optical-tray",
+  "purpose": "Empty local attachment state, normalized byte constraint and accept filter; no file contents read",
+  "attributes": {
+    "max-bytes": "300",
+    "accept": ".txt"
+  },
+  "initial": {
+    "value": null,
+    "maxBytes": 300,
+    "accept": ".txt"
+  },
+  "steps": [
+    {
+      "set": {
+        "maxBytes": -5
+      },
+      "expect": {
+        "maxBytes": 0,
+        "value": null
+      }
+    },
+    {
+      "set": {
+        "maxBytes": 2000000000,
+        "accept": ".json"
+      },
+      "expect": {
+        "maxBytes": 1000000000,
+        "accept": ".json"
+      }
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": null,
+        "maxBytes": 1000000000
+      }
+    }
+  ],
+  "programmaticEvents": 0
+}
