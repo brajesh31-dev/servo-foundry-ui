@@ -38,3 +38,10 @@ Two circular plates show the active hour using a full 24-hour rotation and the m
 Exercise midnight, latest valid time with seconds, malformed 24:00, optional fractions, native step mismatch and min/max bounds, required, disabled fieldset/reset and actual native FormData. Test picker values through the documented native input, exact dial transforms, independent instances, 320px layout and reduced motion. The exact source/host run is recorded in the registry; this is local time selection, not a real schedule.
 
 Original MIT software, silent local code-rendered mechanism.
+
+## Detailed developer resources
+
+- [Making of](MAKING-OF.md): original mechanical design, actual geometry, lifecycle, state/event semantics and implementation tradeoffs.
+- [Testing](TESTING.md): component-specific regression matrix and exact historical hosted evidence.
+- [Standalone consumer example](examples/consumer.html): real local application integration and boundaries.
+- [TypeScript declaration](types.d.ts): strict native custom element contract and event data; compiler verification is required for changed source.
