@@ -1,0 +1,56 @@
+{
+  "tag": "rf-joint-envelope",
+  "purpose": "Abstract ordered angle endpoints, sort whole pair, single bound clamps and form reset",
+  "attributes": {
+    "lower": "-30",
+    "upper": "30",
+    "step": "5",
+    "name": "angles"
+  },
+  "initial": {
+    "value": {
+      "lower": -30,
+      "upper": 30
+    }
+  },
+  "steps": [
+    {
+      "set": {
+        "lower": 90
+      },
+      "expect": {
+        "value": {
+          "lower": 30,
+          "upper": 30
+        }
+      },
+      "form": "{\"lower\":30,\"upper\":30}"
+    },
+    {
+      "set": {
+        "value": {
+          "lower": 90,
+          "upper": -90
+        }
+      },
+      "expect": {
+        "value": {
+          "lower": -90,
+          "upper": 90
+        }
+      },
+      "form": "{\"lower\":-90,\"upper\":90}"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": {
+          "lower": -30,
+          "upper": 30
+        }
+      },
+      "form": "{\"lower\":-30,\"upper\":30}"
+    }
+  ],
+  "programmaticEvents": 0
+}
