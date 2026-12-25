@@ -26,6 +26,9 @@
     "paint-cartridge/types.d.ts",
     "serial-stamp/types.d.ts",
     "tool-tagger/types.d.ts",
+    "shift-drum/types.d.ts",
+    "maintenance-clock/types.d.ts",
+    "inspection-timer/types.d.ts",
     "tools/types-consumer.ts"
   ]
 }
