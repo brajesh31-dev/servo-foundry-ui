@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-twin-tolerances",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Two real caliper jaws move along separate rails and highlight the accepted interval without allowing endpoints to cross.",
+  "license": "MIT",
+  "main": "twin-tolerances.js",
+  "files": [
+    "twin-tolerances.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
