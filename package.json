@@ -27,7 +27,10 @@
     "diagnostic-rack",
     "fault-flag",
     "optical-tray",
-    "precision-cradle"
+    "precision-cradle",
+    "service-folio",
+    "workcell-selector",
+    "torque-limit"
   ],
   "exports": {
     "./iris-coupler": "./iris-coupler/iris-coupler.js",
@@ -45,7 +48,10 @@
     "./diagnostic-rack": "./diagnostic-rack/diagnostic-rack.js",
     "./fault-flag": "./fault-flag/fault-flag.js",
     "./optical-tray": "./optical-tray/optical-tray.js",
-    "./precision-cradle": "./precision-cradle/precision-cradle.js"
+    "./precision-cradle": "./precision-cradle/precision-cradle.js",
+    "./service-folio": "./service-folio/service-folio.js",
+    "./workcell-selector": "./workcell-selector/workcell-selector.js",
+    "./torque-limit": "./torque-limit/torque-limit.js"
   },
   "scripts": {
     "test": "node tools/test-controls.cjs",
