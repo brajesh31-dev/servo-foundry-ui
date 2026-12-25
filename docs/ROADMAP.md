@@ -32,9 +32,9 @@ The fixed target is 50 real independent controls. Twenty-five have verified sour
 | 26 | Shift Drum | Date picker | Rotate separate date drums, select an actual date with unavailable days marked. | Verified preview |
 | 27 | Maintenance Clock | Time picker | A servo clock has linked hour/minute discs, selecting real time on the clock face. | Verified preview |
 | 28 | Inspection Timer | Timer | Set marked mechanical countdown; actual elapsed/remaining time moves hand, pause/reset. | Verified preview |
-| 29 | Lens Calibration | Image comparison | Move physical lens carriage across same registered original sample pair, actual coverage split. | Proposed |
-| 30 | Joint Envelope | Two-axis range bounds | Set shoulder and wrist limits with two independent labelled angular stops; actual values. | Proposed |
-| 31 | Routing Matrix | Connection editor | Join a named source port to a destination; committed graph edges and explicit disconnect. | Proposed |
+| 29 | Lens Calibration | Image comparison | Move physical lens carriage across same registered original sample pair, actual coverage split. | Verified preview |
+| 30 | Joint Envelope | Two-axis range bounds | Set shoulder and wrist limits with two independent labelled angular stops; actual values. | Verified preview |
+| 31 | Routing Matrix | Connection editor | Join a named source port to a destination; committed graph edges and explicit disconnect. | Verified preview |
 | 32 | Torque Trace | Chart cursor | Move a carriage along actual data points and reveal values using labels, not only color. | Proposed |
 | 33 | Control Tray | Command menu | Pull a physical drawer holding real selectable application actions; closing restores focus. | Proposed |
 | 34 | Vent Hood | Disclosure | Lift the instrument's inspection panel to expose actual content; close returns focus. | Proposed |
