@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Calibration Comparator: local independent samples</title><link rel="stylesheet" href="../demo.css"><script src="../calibration-comparator.js" defer></script><style>output{display:block;overflow-wrap:anywhere;margin:6px 0}</style></head>
+<body><main><a href="../">Calibration Comparator demo</a><h1>Fictional local numeric comparison</h1><p>Enter independent sample A and B values; the actual signed difference is B minus A. This is a UI arithmetic demonstration, not equipment calibration.</p>
+<form id="sample-form"><section><rf-calibration-comparator id="comparator" name="samples" min="-20" max="120" step="5" a="35" b="60"></rf-calibration-comparator></section><div class="actions"><button type="button" id="read">Read form pair</button><button type="button" id="swap">Swap sample values</button><button type="reset">Restore samples</button></div></form><output id="preview">No input preview yet.</output><output id="commit" aria-live="polite">No committed event yet.</output><output id="result">No form read yet.</output>
+<script>
+const form=document.querySelector('#sample-form'),comp=document.querySelector('#comparator'),preview=document.querySelector('#preview'),commit=document.querySelector('#commit'),out=document.querySelector('#result');
+form.addEventListener('submit',e=>e.preventDefault());
+function show(prefix){out.textContent=prefix+' FormData: '+new FormData(form).get('samples')+'; delta '+comp.delta;}
+comp.addEventListener('input',e=>{preview.textContent='Preview '+JSON.stringify(e.detail.value)+'; delta '+e.detail.delta;});comp.addEventListener('change',e=>{commit.textContent='Committed '+JSON.stringify(e.detail.value)+'; delta '+e.detail.delta;});
+document.querySelector('#read').addEventListener('click',()=>show('Local read:'));
+document.querySelector('#swap').addEventListener('click',()=>{const {a,b}=comp.value;comp.value={a:b,b:a};show('Silent application swap:');});
+form.addEventListener('reset',()=>setTimeout(()=>{show('Restored pair:');commit.textContent='Native reset was not a user edit.';},0));
+</script></main></body></html>
