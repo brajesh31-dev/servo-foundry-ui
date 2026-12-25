@@ -1,0 +1,5 @@
+# A momentary command made mechanical
+
+The reset button's housing anchors the coiled spring. The two independently authored moving groups are animated on genuine accepted activation: the spring scales along its anchored axis while the plunger translates back and then returns with a small settling motion. Both animation handles are cancelled before replay and when the component disables or disconnects. The request counter advances only for an accepted native button activation. There is no timer that generates requests.
+
+Animation is intentionally separate from downstream result. The app may act on reset-request or do nothing. The independent consumer example shows two coils: only the one wired to the app changes a local sample slider. The other increases its own count but cannot claim that the slider or any remote state reset. Reduced motion disables Web Animations without suppressing the event. This is the distinction between an accessible momentary control and a fabricated confirmation.
