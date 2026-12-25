@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tray Transfer consumer | Servo Foundry UI</title><link rel="stylesheet" href="../demo.css"><script defer src="../tray-transfer.js"></script><style>output{display:block;overflow-wrap:anywhere;margin:6px 0}fieldset{min-width:0;padding:8px;border:1px solid #93a09a}.actions button{max-width:100%;overflow-wrap:anywhere}h1{overflow-wrap:anywhere;max-width:100%}output{display:block;max-width:100%;overflow-wrap:anywhere;white-space:normal}button{max-width:100%;overflow-wrap:anywhere;white-space:normal}fieldset{min-width:0}</style></head><body><main><p class="kicker">SERVO FOUNDRY / CONSUMER EXAMPLE</p><h1>Tray Transfer</h1><p>Hold a local retained set from the six fictional default items. Candidate highlight alone does not transfer them.</p><form id="form"><fieldset id="fields"><legend>Local parts tray</legend><section><rf-tray-transfer name="parts" id="control" limit="3" value='["caliper"]'></rf-tray-transfer></section></fieldset><div class="actions"><button type="button" id="read">Read form</button><button type="button" id="preset">Assign preset</button><button type="button" id="toggle">Toggle fieldset</button><button type="reset">Reset form</button></div></form><output id="out" aria-live="polite"></output><p><a href="../index.html">Standalone demonstration</a></p></main><script>
+document.addEventListener('DOMContentLoaded',()=>{
+const c=document.querySelector('#control'),out=document.querySelector('#out'),f=document.querySelector('#form'),fs=document.querySelector('#fields');let events=[];
+function show(){out.textContent=JSON.stringify({retained:c.value,available:c.available,form:new FormData(f).get('parts'),events});}
+for(const type of ['input','change'])c.addEventListener(type,e=>{events=[...events.slice(-3),{type,...e.detail}];show()});
+document.querySelector('#read').onclick=show;
+document.querySelector('#preset').onclick=()=>{c.value=['swatch','brush'];show()};
+document.querySelector('#toggle').onclick=()=>{fs.disabled=!fs.disabled;show()};
+f.addEventListener('reset',()=>setTimeout(()=>{events=[];show()},0));
+show();
+});
+</script></body></html>
