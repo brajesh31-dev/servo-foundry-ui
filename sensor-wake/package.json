@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-sensor-wake",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Application-owned busy state moves the wake ring and exposes native indeterminate progress only while active.",
+  "license": "MIT",
+  "main": "sensor-wake.js",
+  "files": [
+    "sensor-wake.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
