@@ -10,6 +10,12 @@
     "README.md",
     "LICENSE",
     "index.html",
-    "demo.css"
-  ]
+    "demo.css",
+    "types.d.ts",
+    "MAKING-OF.md",
+    "TESTING.md",
+    "API.md",
+    "examples/consumer.html"
+  ],
+  "types": "types.d.ts"
 }
