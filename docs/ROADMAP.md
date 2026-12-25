@@ -1,6 +1,6 @@
 # Servo Foundry UI — 50-control implementation roadmap
 
-The fixed target is 50 real independent controls. Nineteen have verified source previews; the other thirty-one remain proposed or under development. Do not count a proposal, theme variant, test fixture or illustration as a shipped control. Names may be refined to preserve originality, but the target stays 50.
+The fixed target is 50 real independent controls. Twenty-two have verified source previews; the other twenty-eight remain proposed or under development. Do not count a proposal, theme variant, test fixture or illustration as a shipped control. Names may be refined to preserve originality, but the target stays 50.
 
 | # | Control | Actual UI function | Mechanical interaction | State |
 |--:|---|---|---|---|
@@ -23,9 +23,9 @@ The fixed target is 50 real independent controls. Nineteen have verified source 
 | 17 | Service Folio | Accordion | A robot tool case unfolds real slotted content panels through independent hinges. | Verified preview |
 | 18 | Workcell Selector | Tabs | A rotating workbench presents one station and corresponding panel, focus remains correct. | Verified preview |
 | 19 | Torque Limit | Threshold control | Knurled safety stop moves alongside an engraved target; app reads actual value. | Verified preview |
-| 20 | Reset Coil | Reset command | A spring-loaded recoil key returns the related local state only when activated. | Proposed |
-| 21 | Repair History | Undo/redo pair | Separate return/forward ratchets restore committed local history, boundaries disabled. | Proposed |
-| 22 | Job Docket | Task checklist | Robot work orders are represented by paperless mechanical completion tabs; select/unselect. | Proposed |
+| 20 | Reset Coil | Reset command | A spring-loaded recoil key returns the related local state only when activated. | Verified preview |
+| 21 | Repair History | Undo/redo pair | Separate return/forward ratchets restore committed local history, boundaries disabled. | Verified preview |
+| 22 | Job Docket | Task checklist | Robot work orders are represented by paperless mechanical completion tabs; select/unselect. | Verified preview |
 | 23 | Paint Cartridge | Color input | Swivel a paint swatch drum, chosen color appears on a real sample plate. | Proposed |
 | 24 | Serial Stamp | Text input | Type a fictional serial into an engraved nameplate, with live character limit. | Proposed |
 | 25 | Tool Tagger | Tag input | Label tiles slide into individual rack slots; add unique tags/remove selected. | Proposed |
