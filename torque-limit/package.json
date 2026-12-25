@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-torque-limit",
+  "version": "0.0.1",
+  "private": true,
+  "description": "A knurled stop moves along an engraved rail; the application-supplied fictional reading stays independent of the actual numeric threshold.",
+  "license": "MIT",
+  "main": "torque-limit.js",
+  "files": [
+    "torque-limit.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
