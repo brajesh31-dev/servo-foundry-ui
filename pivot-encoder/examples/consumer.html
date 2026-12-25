@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pivot Encoder: reachable detent bounds</title><link rel="stylesheet" href="../demo.css"><script src="../pivot-encoder.js" defer></script><style>output{display:block;overflow-wrap:anywhere;margin:6px 0}</style></head>
+<body><main><a href="../">Pivot Encoder demo</a><h1>Reachable local detents</h1><p>Minimum 3, requested maximum 18, step 4. The last reachable index is 15, not 18. Try typing 17, then commit the native number field. The stored index must remain on the anchored lattice.</p>
+<form id="encoder-form"><section><rf-pivot-encoder id="encoder" name="index" min="3" max="18" step="4" value="7"></rf-pivot-encoder></section><div class="actions"><button type="button" id="read">Read effective bounds and form</button><button type="reset">Restore initial index</button></div></form><output id="result" aria-live="polite">No read yet.</output><output id="event" aria-live="polite">No commit event yet.</output>
+<script>
+const f=document.querySelector('#encoder-form'),encoder=document.querySelector('#encoder'),out=document.querySelector('#result'),eventOut=document.querySelector('#event');
+f.addEventListener('submit',event=>event.preventDefault());
+encoder.addEventListener('change',event=>{eventOut.textContent='Committed index: '+event.detail.value;});
+document.querySelector('#read').addEventListener('click',()=>{out.textContent='Effective bounds '+encoder.min+'…'+encoder.max+'; step '+encoder.step+'; FormData index '+new FormData(f).get('index');});
+f.addEventListener('reset',()=>queueMicrotask(()=>{out.textContent='Restored index: '+encoder.value;}));
+</script></main></body></html>
