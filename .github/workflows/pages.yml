@@ -33,6 +33,11 @@ jobs:
           node tools/test-fourth-consumers.cjs
           node tools/test-fifth-controls.cjs
           node tools/test-sixth-controls.cjs
+          node tools/test-fifth-consumers.cjs
+      - name: Verify original TypeScript declaration contracts
+        run: |
+          npm install --prefix "$RUNNER_TEMP/servo-types" --ignore-scripts --no-audit --no-fund typescript@5.9.3
+          "$RUNNER_TEMP/servo-types/node_modules/.bin/tsc" --project tsconfig.types.json
       - name: Verify isolated offline package installs
         run: node tools/verify-pack.cjs
       - name: Assemble and validate gallery
