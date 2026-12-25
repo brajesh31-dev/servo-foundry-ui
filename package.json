@@ -30,7 +30,10 @@
     "precision-cradle",
     "service-folio",
     "workcell-selector",
-    "torque-limit"
+    "torque-limit",
+    "reset-coil",
+    "repair-history",
+    "job-docket"
   ],
   "exports": {
     "./iris-coupler": "./iris-coupler/iris-coupler.js",
@@ -51,7 +54,10 @@
     "./precision-cradle": "./precision-cradle/precision-cradle.js",
     "./service-folio": "./service-folio/service-folio.js",
     "./workcell-selector": "./workcell-selector/workcell-selector.js",
-    "./torque-limit": "./torque-limit/torque-limit.js"
+    "./torque-limit": "./torque-limit/torque-limit.js",
+    "./reset-coil": "./reset-coil/reset-coil.js",
+    "./repair-history": "./repair-history/repair-history.js",
+    "./job-docket": "./job-docket/job-docket.js"
   },
   "scripts": {
     "test": "node tools/test-controls.cjs",
