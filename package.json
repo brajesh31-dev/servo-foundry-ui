@@ -48,7 +48,10 @@
     "vent-hood",
     "work-log",
     "code-wheels",
-    "privacy-shield"
+    "privacy-shield",
+    "tool-rack-gauge",
+    "inspection-queue",
+    "calibration-comparator"
   ],
   "exports": {
     "./iris-coupler": "./iris-coupler/iris-coupler.js",
