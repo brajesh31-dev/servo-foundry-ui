@@ -1,7 +1,7 @@
 {
   "name": "Servo Foundry UI",
   "targetComponents": 50,
-  "status": "verified-development-preview",
+  "status": "development-preview-mixed-verification",
   "components": [
     {
       "slug": "iris-coupler",
@@ -112,6 +112,39 @@
       "demo": "core-relay/index.html",
       "docs": "core-relay/README.md",
       "verification": "verified-in-third-source-preview"
+    },
+    {
+      "slug": "battery-stack",
+      "tag": "rf-battery-stack",
+      "name": "Battery Stack",
+      "function": "application-supplied capacity meter",
+      "description": "Ten independent physical cells fill fractionally from the actual supplied reading, with readable low and full states.",
+      "entry": "battery-stack/battery-stack.js",
+      "demo": "battery-stack/index.html",
+      "docs": "battery-stack/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "twin-tolerances",
+      "tag": "rf-twin-tolerances",
+      "name": "Twin Tolerances",
+      "function": "ordered dual numeric interval",
+      "description": "Two real caliper jaws move along separate rails and highlight the accepted interval without allowing endpoints to cross.",
+      "entry": "twin-tolerances/twin-tolerances.js",
+      "demo": "twin-tolerances/index.html",
+      "docs": "twin-tolerances/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "diagnostic-rack",
+      "tag": "rf-diagnostic-rack",
+      "name": "Diagnostic Rack",
+      "function": "searchable finite combobox",
+      "description": "Search fictional inspection plates by ID, label or detail, then explicitly seat the selected plate in the slot.",
+      "entry": "diagnostic-rack/diagnostic-rack.js",
+      "demo": "diagnostic-rack/index.html",
+      "docs": "diagnostic-rack/README.md",
+      "verification": "pending-hosted-browser"
     }
   ],
   "verifiedPreviewCount": 10,
