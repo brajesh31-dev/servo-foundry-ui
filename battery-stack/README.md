@@ -1,6 +1,6 @@
 # Battery Stack · RF-11
 
-[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/battery-stack/) · [Catalogue](../README.md)
+[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/battery-stack/) · [Catalogue](../README.md) · [Making of](MAKING-OF.md) · [Typed contract](types.d.ts) · [Consumer example](examples/consumer.html)
 
 Battery Stack is a browser-native, application-driven capacity meter. Ten mechanical cells in an original vector workbench bank represent the exact numeric reading fractionally. At 65 of 100, six cells fill completely, the seventh fills halfway, and the remaining three remain empty. This is not a charger or real battery monitor. The integrating application owns the measurement.
 
