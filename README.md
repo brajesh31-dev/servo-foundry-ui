@@ -4,7 +4,7 @@
 
 **The machine is the control.** Original, reusable browser-native interactive UI mechanisms by Brajesh Kumar. This collection treats an actuated physical object as the underlying usable control rather than artwork beside a normal button.
 
-[Try the live gallery](https://brajesh31-dev.github.io/servo-foundry-ui/) · [Design and architecture](DESIGN.md) · [50-control roadmap](docs/ROADMAP.md) · [Making of](making-of/README.md) · [Testing](docs/TESTING.md) · [GitHub](https://github.com/brajesh31-dev/servo-foundry-ui)
+[Try the live gallery](https://brajesh31-dev.github.io/servo-foundry-ui/) · [Design and architecture](DESIGN.md) · [50-control roadmap](docs/ROADMAP.md) · [Making of](making-of/README.md) · [Testing](docs/TESTING.md) · [Release process](docs/PACKAGE-RELEASE.md) · [GitHub](https://github.com/brajesh31-dev/servo-foundry-ui)
 
 ## Contents
 
@@ -28,9 +28,9 @@
 | --- | --- |
 | Repository | Public GitHub repository under `brajesh31-dev`, default branch `main` |
 | Scope | **50 independently useful controls**, fixed once from requested 30–300 range |
-| Current verified live preview | **22 of 50**, all original and individually functional |
-| Additional draft concepts | Paint Cartridge, Serial Stamp, Tool Tagger are new candidates; not counted as verified |
-| Hosted browser and deployment | Exact twenty-two-control revision [b9560a0](https://github.com/brajesh31-dev/servo-foundry-ui/commit/b9560a02acf51f975f9bf20d63e7925b30ad582b) passed [GitHub Actions run 51826988217](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51826988217) at 1280/390/320px, twenty-three local code-archive installations, strict declaration checks, Pages deployment, and both CodeQL job languages. |
+| Current verified live preview | **25 of 50**, all original and individually functional |
+| Additional draft concepts | Shift Drum, Maintenance Clock, Inspection Timer are new candidates; not counted as verified |
+| Hosted browser and deployment | Exact twenty-five-control revision [8ec23aa](https://github.com/brajesh31-dev/servo-foundry-ui/commit/8ec23aa9b3c661e4ded2acbd50c0f66907f776a2) passed [GitHub Actions run 51828565010](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51828565010) at 1280/390/320px, twenty-six local code-archive installations, strict declaration checks, Pages deployment, and both CodeQL job languages. |
 | Current package release status | Development manifests are private; no public package or production release is asserted |
 
 The current gallery is a **verified functional development preview**, not a completed production release, full 50-control library, or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
@@ -67,6 +67,9 @@ This does not mean a normal form control is removed. Native semantic controls li
 | [Reset Coil](reset-coil/index.html) | `rf-reset-coil` | Momentary command | A real native command compresses and returns the spring; the application receives a reset request. | [Guide](reset-coil/README.md) · [Script](reset-coil/reset-coil.js) |
 | [Repair History](repair-history/index.html) | `rf-repair-history` | Linear undo/redo | Rewind and advance wheels move through actual local snapshots, and a new record replaces an undone branch. | [Guide](repair-history/README.md) · [Script](repair-history/repair-history.js) |
 | [Job Docket](job-docket/index.html) | `rf-job-docket` | Form-associated checklist | Native row checkboxes drive stamp state, progress and repeated canonical submitted IDs. | [Guide](job-docket/README.md) · [Script](job-docket/job-docket.js) |
+| [Paint Cartridge](paint-cartridge/index.html) | `rf-paint-cartridge` | Native color input | The actual pigment value fills the mechanical drum and visible material swatch. | [Guide](paint-cartridge/README.md) · [Script](paint-cartridge/paint-cartridge.js) |
+| [Serial Stamp](serial-stamp/index.html) | `rf-serial-stamp` | Bounded, validated text | The local engraving plate displays the exact text, native constraints and count. | [Guide](serial-stamp/README.md) · [Script](serial-stamp/serial-stamp.js) |
+| [Tool Tagger](tool-tagger/index.html) | `rf-tool-tagger` | Unique tag input | Label tiles seat/remove with actual normalized selected values and repeated form entries. | [Guide](tool-tagger/README.md) · [Script](tool-tagger/tool-tagger.js) |
 
 ### Interaction examples
 
@@ -93,6 +96,9 @@ This does not mean a normal form control is removed. Native semantic controls li
 - **Reset Coil**: move the independent local sample slider, then request reset. The consuming example restores 25; the command itself does not claim success.
 - **Repair History**: move backwards and forwards through exact fictional notes. Record a new note after undo and verify the discarded future branch is no longer reachable.
 - **Job Docket**: toggle native task checkboxes or mark/clear all. Selected IDs, progress and native repeated local FormData remain synchronized.
+- **Paint Cartridge**: activate the physical pigment drum to open the actual browser-native color picker. Both the material sample and readable hex value follow the chosen color.
+- **Serial Stamp**: write a bounded fictional serial string. The engraving shows literal value and actual length/validity; no arbitrary markup or hardware stamp is generated.
+- **Tool Tagger**: enter unique local label text, seat it with Enter or Add, and remove by its native button or Backspace on an empty draft. FormData captures repeated real selected labels.
 
 The [50-control roadmap](docs/ROADMAP.md) defines the remaining functional mechanisms, including capacity meters, dual range controls, searchable pickers, native form controls, timers, graph connections and state indicators. Proposed components are deliberately not installed, emitted from the registry or counted until implemented and verified.
 
@@ -151,6 +157,9 @@ Each current component has an actual local npm package manifest. The manifests a
 | Reset Coil | `@brajesh31-dev/servo-foundry-reset-coil` | `npm pack ./reset-coil --offline --ignore-scripts` |
 | Repair History | `@brajesh31-dev/servo-foundry-repair-history` | `npm pack ./repair-history --offline --ignore-scripts` |
 | Job Docket | `@brajesh31-dev/servo-foundry-job-docket` | `npm pack ./job-docket --offline --ignore-scripts` |
+| Paint Cartridge | `@brajesh31-dev/servo-foundry-paint-cartridge` | `npm pack ./paint-cartridge --offline --ignore-scripts` |
+| Serial Stamp | `@brajesh31-dev/servo-foundry-serial-stamp` | `npm pack ./serial-stamp --offline --ignore-scripts` |
+| Tool Tagger | `@brajesh31-dev/servo-foundry-tool-tagger` | `npm pack ./tool-tagger --offline --ignore-scripts` |
 | Umbrella | `@brajesh31-dev/servo-foundry-ui` | `npm pack . --offline --ignore-scripts` |
 
 A packed tarball can be installed into a disposable offline consumer project with `npm install --offline --ignore-scripts /absolute/path/to/archive.tgz`. Check the actual archived paths and the browser entry point for the exact revision. The future publication target is code-only GitHub Packages and a GitHub release with checksums after quality gates. Public npm is not in scope; no `npm install` from an unverified registry URL is advertised. Code packages exclude the standalone hero illustration. Art and other media require separate provenance and license review even when original.
@@ -192,6 +201,7 @@ To evaluate a new revision locally where the test browser is already available:
 
 ```sh
 node tools/verify-site.cjs
+node tools/verify-doc-links.cjs
 node tools/test-controls.cjs
 node tools/test-next-controls.cjs
 node tools/test-third-controls.cjs
@@ -200,8 +210,10 @@ node tools/test-fourth-consumers.cjs
 node tools/test-fifth-controls.cjs
 node tools/test-sixth-controls.cjs
 node tools/test-seventh-controls.cjs
+node tools/test-eighth-controls.cjs
 node tools/test-fifth-consumers.cjs
 node tools/test-sixth-consumers.cjs
+node tools/test-seventh-consumers.cjs
 node tools/verify-pack.cjs
 node tools/assemble-pages.cjs
 node tools/verify-site.cjs _site
