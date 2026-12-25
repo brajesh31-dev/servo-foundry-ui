@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gear Ratio: independent named choices</title><link rel="stylesheet" href="../demo.css"><script src="../gear-ratio.js" defer></script><style>fieldset{min-width:0;margin:0 0 12px;padding:6px}output{display:block;overflow-wrap:anywhere;margin:6px 0}</style></head>
+<body><main><a href="../">Gear Ratio demo</a><h1>Two independent local ratio choices</h1><p>Choose a fictional ratio on either physical radio group. The second gearbox's state does not depend on the first. This form only displays local data.</p>
+<form id="ratios"><fieldset><legend>Station A</legend><rf-gear-ratio name="stationA" value="low"></rf-gear-ratio></fieldset><fieldset id="station-b"><legend>Station B</legend><rf-gear-ratio name="stationB" value="direct"></rf-gear-ratio></fieldset><div class="actions"><button type="button" id="read">Read ratios</button><button type="reset">Restore choices</button><button type="button" id="disable">Disable station B</button></div></form>
+<output id="result" aria-live="polite">No read yet.</output>
+<script>
+const form=document.querySelector('#ratios'),out=document.querySelector('#result'),stationB=document.querySelector('#station-b'),disable=document.querySelector('#disable');
+form.addEventListener('submit',event=>event.preventDefault());
+document.querySelector('#read').addEventListener('click',()=>{out.textContent=JSON.stringify(Object.fromEntries(new FormData(form)));});
+disable.addEventListener('click',()=>{stationB.disabled=!stationB.disabled;disable.textContent=stationB.disabled?'Enable station B':'Disable station B';});
+</script></main></body></html>
