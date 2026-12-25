@@ -1,0 +1,40 @@
+{
+  "tag": "rf-diagnostic-rack",
+  "purpose": "Finite caller-owned option IDs, unrecognized value rejected, named selection omitted when empty",
+  "attributes": {
+    "options": "[{\"id\":\"alpha\",\"label\":\"Alpha sample\"},{\"id\":\"beta\",\"label\":\"Beta sample\"}]",
+    "value": "alpha",
+    "name": "plate"
+  },
+  "initial": {
+    "value": "alpha"
+  },
+  "steps": [
+    {
+      "set": {
+        "value": "beta"
+      },
+      "expect": {
+        "value": "beta"
+      },
+      "form": "beta"
+    },
+    {
+      "set": {
+        "value": "unknown"
+      },
+      "expect": {
+        "value": ""
+      },
+      "form": null
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": "alpha"
+      },
+      "form": "alpha"
+    }
+  ],
+  "programmaticEvents": 0
+}
