@@ -1,7 +1,7 @@
 {
   "name": "Servo Foundry UI",
   "targetComponents": 50,
-  "status": "development-preview-verified",
+  "status": "development-preview-mixed-verification",
   "components": [
     {
       "slug": "iris-coupler",
@@ -508,6 +508,50 @@
       "demo": "blueprint-navigator/index.html",
       "docs": "blueprint-navigator/README.md",
       "verification": "verified-in-fifteenth-source-preview"
+    },
+    {
+      "slug": "rack-position",
+      "tag": "rf-rack-position",
+      "name": "Rack Position",
+      "function": "row-column grid selection",
+      "description": "Native radio rack bays represent one actual selected row and column.",
+      "entry": "rack-position/rack-position.js",
+      "demo": "rack-position/index.html",
+      "docs": "rack-position/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "mode-memory",
+      "tag": "rf-mode-memory",
+      "name": "Mode Memory",
+      "function": "local preset and memory",
+      "description": "Native preset buttons select the actual active view and an explicit remembered slot.",
+      "entry": "mode-memory/mode-memory.js",
+      "demo": "mode-memory/index.html",
+      "docs": "mode-memory/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "workcell-banner",
+      "tag": "rf-workcell-banner",
+      "name": "Workcell Banner",
+      "function": "nonmodal local notice",
+      "description": "An app-owned tactile flag displays literal message and closes through actual explicit dismissal.",
+      "entry": "workcell-banner/workcell-banner.js",
+      "demo": "workcell-banner/index.html",
+      "docs": "workcell-banner/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "sample-purge",
+      "tag": "rf-sample-purge",
+      "name": "Sample Purge",
+      "function": "reversible local clear",
+      "description": "An explicit local confirmation clears only the fictional list, and Undo restores the exact previous list.",
+      "entry": "sample-purge/sample-purge.js",
+      "demo": "sample-purge/index.html",
+      "docs": "sample-purge/README.md",
+      "verification": "pending-hosted-browser"
     }
   ],
   "verifiedPreviewCount": 46,
