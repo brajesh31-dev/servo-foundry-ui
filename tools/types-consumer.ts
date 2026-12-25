@@ -196,3 +196,26 @@ comparatorPair.delta=12;
 allotment.value={a:"35"};
 // @ts-expect-error options need a label
 axisChoice.options=[{id:"bad"}];
+
+const confirmGuard = document.createElement("rf-service-guard");
+confirmGuard.holdMs = 600; confirmGuard.addEventListener("confirm", e=>{ const method:"hold"|"review"=e.detail.method;void method; });
+const conveyorOrder = document.createElement("rf-module-conveyor");
+conveyorOrder.value=["logic","optics","servo","coupler"];
+conveyorOrder.addEventListener("change",e=>{const order:ServoFoundryModuleId[]=e.detail.value;void order;});
+const localRelay = document.createElement("rf-core-relay");
+localRelay.status="working";localRelay.message="Local sample";localRelay.addEventListener("acknowledge",e=>{const state:"error"=e.detail.status;void state;});
+const wakeStatus = document.createElement("rf-sensor-wake");wakeStatus.busy=true;
+const dualTray = document.createElement("rf-tray-transfer");dualTray.value=["caliper"];
+const printView = document.createElement("rf-blueprint-navigator");printView.value={x:15,zoom:150};
+const bay = document.createElement("rf-rack-position");bay.value={row:2};bay.column=3;
+const presetMemory = document.createElement("rf-mode-memory");presetMemory.value="paper";presetMemory.remembered="outline";
+const localBanner = document.createElement("rf-workcell-banner");localBanner.kind="info";localBanner.message="Local sample";localBanner.open=true;
+const clearSamples = document.createElement("rf-sample-purge");clearSamples.value=[{id:"a",label:"Paper A"}];
+// @ts-expect-error guard confirmation value is read-only
+confirmGuard.value=true;
+// @ts-expect-error local relay status is finite
+localRelay.status="complete";
+// @ts-expect-error blueprint coordinates are numeric
+printView.value={x:"15"};
+// @ts-expect-error sample item label is required
+clearSamples.value=[{id:"a"}];
