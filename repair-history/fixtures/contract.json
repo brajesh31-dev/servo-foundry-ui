@@ -1,0 +1,58 @@
+{
+  "tag": "rf-repair-history",
+  "purpose": "Snapshot replacement clamps actual local index; reset restores initial sequence and index",
+  "attributes": {
+    "snapshots": "[\"Draft A\",\"Draft B\",\"Draft C\"]",
+    "index": "2"
+  },
+  "initial": {
+    "snapshots": [
+      "Draft A",
+      "Draft B",
+      "Draft C"
+    ],
+    "index": 2,
+    "value": "Draft C"
+  },
+  "steps": [
+    {
+      "set": {
+        "index": 0
+      },
+      "expect": {
+        "index": 0,
+        "value": "Draft A"
+      }
+    },
+    {
+      "set": {
+        "snapshots": [
+          "Other A",
+          "Other B"
+        ],
+        "index": 99
+      },
+      "expect": {
+        "snapshots": [
+          "Other A",
+          "Other B"
+        ],
+        "index": 1,
+        "value": "Other B"
+      }
+    },
+    {
+      "reset": true,
+      "expect": {
+        "snapshots": [
+          "Draft A",
+          "Draft B",
+          "Draft C"
+        ],
+        "index": 2,
+        "value": "Draft C"
+      }
+    }
+  ],
+  "programmaticEvents": 0
+}
