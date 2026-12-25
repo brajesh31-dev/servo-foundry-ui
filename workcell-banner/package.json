@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-workcell-banner",
+  "version": "0.0.1",
+  "private": true,
+  "description": "An app-owned tactile flag displays literal message and closes through actual explicit dismissal.",
+  "license": "MIT",
+  "main": "workcell-banner.js",
+  "files": [
+    "workcell-banner.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
