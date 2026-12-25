@@ -30,3 +30,11 @@ Draft movement remains distinct from committed order. Input/change each emits a 
 ## Gesture and accessibility
 
 Pointer pickup, drag/release or Space then arrows and Enter; Escape restores order. The mechanism itself carries input or status: the cover and actuator, the physical module rail, or the actual supplied robot status. Native controls, visible focus, text and semantic states provide feedback without relying on animation or color alone. System reduced motion disables visual movement, not the actual functional contract. Programmatic assignments do not fabricate user events or remote actions. The preview is fictional and local, not machine control or a connected service. Require exact browser, state and keyboard checks at desktop and narrow widths, disabled/reset and independent instance cases before production.
+
+## Detailed developer resources
+
+- [API reference](API.md): precise public properties, normalized state and event contracts.
+- [Making of](MAKING-OF.md): source-specific visual mechanics and native semantic state.
+- [Testing](TESTING.md): actual behavior, boundaries and regression plan.
+- [Standalone consumer](examples/consumer.html): independently usable local integration.
+- [TypeScript declaration](types.d.ts): strict public custom element interface and event detail.
