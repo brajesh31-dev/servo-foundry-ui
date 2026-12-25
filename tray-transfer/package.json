@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-tray-transfer",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Native multiple selections transfer actual named local items between complementary available and selected sets.",
+  "license": "MIT",
+  "main": "tray-transfer.js",
+  "files": [
+    "tray-transfer.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
