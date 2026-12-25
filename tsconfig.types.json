@@ -32,6 +32,9 @@
     "gear-ratio/types.d.ts",
     "servo-trim/types.d.ts",
     "pivot-encoder/types.d.ts",
+    "lens-calibration/types.d.ts",
+    "joint-envelope/types.d.ts",
+    "routing-matrix/types.d.ts",
     "tools/types-consumer.ts"
   ]
 }
