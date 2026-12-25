@@ -1,6 +1,6 @@
 # Servo Foundry UI — 50-control implementation roadmap
 
-The fixed target is 50 real independent controls. Four currently have verified source previews; three are design candidates and the rest are proposed concepts. Do not count a proposal, theme variant, test fixture or illustration as a shipped control. Names may be refined to preserve originality, but the target stays 50.
+The fixed target is 50 real independent controls. Ten have verified source previews; the other forty remain proposed or under development. Do not count a proposal, theme variant, test fixture or illustration as a shipped control. Names may be refined to preserve originality, but the target stays 50.
 
 | # | Control | Actual UI function | Mechanical interaction | State |
 |--:|---|---|---|---|
@@ -8,12 +8,12 @@ The fixed target is 50 real independent controls. Four currently have verified s
 | 2 | Optic Gantry | Single range | The optical carriage travels along a lead-screw rail. | Verified preview |
 | 3 | Tool Dock | Multi-select | Seat and lift distinct modules into their own physical sockets. | Verified preview |
 | 4 | Bench Assembly | Controlled progress | The robot gains distinct parts as the supplied value advances. | Verified preview |
-| 5 | Gear Ratio | Single-choice radio | A selector fork engages one of three counter-rotating gear pairs. | Draft, unverified |
-| 6 | Servo Trim | XY vector input | A central gimbal knob traces exact signed offsets. | Draft, unverified |
-| 7 | Pivot Encoder | Bounded integer stepper | Index detents turn a physical rotor; keyboard tabs allow single-step changes. | Draft, unverified |
-| 8 | Service Guard | Deliberate hold-to-confirm | Raise transparent safety cover, hold latch, commit only after threshold; short hold cancels. | Proposed |
-| 9 | Module Conveyor | Sortable list | Drag physical module between marked assembly positions, keyboard reorder, invalid drop returns. | Proposed |
-| 10 | Core Relay | Agent status | Original service robot changes eye, tool and pose with idle, working, error or ready supplied by app. | Proposed |
+| 5 | Gear Ratio | Single-choice radio | A selector fork engages one of three counter-rotating gear pairs. | Verified preview |
+| 6 | Servo Trim | XY vector input | A central gimbal knob traces exact signed offsets. | Verified preview |
+| 7 | Pivot Encoder | Bounded integer stepper | Index detents turn a physical rotor; keyboard tabs allow single-step changes. | Verified preview |
+| 8 | Service Guard | Deliberate hold-to-confirm | Raise transparent safety cover, hold latch, commit only after threshold; short hold cancels. | Verified preview |
+| 9 | Module Conveyor | Sortable list | Drag physical module between marked assembly positions, keyboard reorder, invalid drop returns. | Verified preview |
+| 10 | Core Relay | Application status | Original service robot changes eye, tool and pose with idle, working, error or ready supplied by app. | Verified preview |
 | 11 | Battery Stack | Bounded capacity meter | Industrial cells light according to real remaining capacity; no hidden auto-progress. | Proposed |
 | 12 | Twin Tolerances | Dual range | A dial caliper's two jaws represent ordered lower/upper limits. | Proposed |
 | 13 | Diagnostic Rack | Searchable combobox | Inspection sample plates slide out for matching text; select one plate by keyboard or touch. | Proposed |
