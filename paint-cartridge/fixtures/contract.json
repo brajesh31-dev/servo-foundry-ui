@@ -1,0 +1,51 @@
+{
+  "tag": "rf-paint-cartridge",
+  "purpose": "Native sample hexadecimal color normalization and named form value",
+  "attributes": {
+    "value": "#168b77",
+    "name": "paint"
+  },
+  "initial": {
+    "value": "#168b77"
+  },
+  "steps": [
+    {
+      "set": {
+        "value": "#AABBCC"
+      },
+      "expect": {
+        "value": "#aabbcc"
+      },
+      "form": "#aabbcc"
+    },
+    {
+      "set": {
+        "value": "#bad"
+      },
+      "expect": {
+        "value": "#168b77"
+      },
+      "form": "#168b77"
+    },
+    {
+      "set": {
+        "disabled": true
+      },
+      "expect": {
+        "disabled": true
+      },
+      "form": null
+    },
+    {
+      "set": {
+        "disabled": false
+      },
+      "reset": true,
+      "expect": {
+        "value": "#168b77"
+      },
+      "form": "#168b77"
+    }
+  ],
+  "programmaticEvents": 0
+}
