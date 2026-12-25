@@ -28,9 +28,9 @@
 | --- | --- |
 | Repository | Public GitHub repository under `brajesh31-dev`, default branch `main` |
 | Scope | **50 independently useful controls**, fixed once from requested 30–300 range |
-| Current verified live preview | **10 of 50**, all original and individually functional |
-| Additional draft concepts | Battery Stack, Twin Tolerances, Diagnostic Rack are being designed; not counted as verified |
-| Hosted browser and deployment | Exact ten-control revision [0461944](https://github.com/brajesh31-dev/servo-foundry-ui/commit/0461944e18353dfd604482cb450fff173bcc6c72) passed [GitHub Actions run 51821002171](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51821002171) at 1280/390/320px, eleven local code-archive installations and Pages deployment; all three new interactions were spot-checked live. |
+| Current verified live preview | **13 of 50**, all original and individually functional |
+| Additional draft concepts | Fault Flag, Optical Tray, Precision Cradle are being designed; not counted as verified |
+| Hosted browser and deployment | Exact thirteen-control revision [3d8e07c](https://github.com/brajesh31-dev/servo-foundry-ui/commit/3d8e07c3fe5d6d2ee1f4c017444d2c3384b5c86a) passed [GitHub Actions run 51822467505](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51822467505) at 1280/390/320px, fourteen local code-archive installations and Pages deployment; the three newest interactions were spot-checked live. |
 | Current package release status | Development manifests are private; no public package or production release is asserted |
 
 The current gallery is a **verified functional development preview**, not a completed production release, full 50-control library, or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
@@ -55,6 +55,9 @@ This does not mean a normal form control is removed. Native semantic controls li
 | [Service Guard](service-guard/index.html) | `rf-service-guard` | Two-stage local confirmation | Cover opens, recessed actuator holds or the explicit review confirms a fictional sample. | [Guide](service-guard/README.md) · [Script](service-guard/service-guard.js) |
 | [Module Conveyor](module-conveyor/index.html) | `rf-module-conveyor` | Ordered array reorder | Modules travel across the rail in a reversible draft before placement commits the order. | [Guide](module-conveyor/README.md) · [Script](module-conveyor/module-conveyor.js) |
 | [Core Relay](core-relay/index.html) | `rf-core-relay` | Application-controlled status | Service robot pose and indicator change with supplied idle, working, error or ready state. | [Guide](core-relay/README.md) · [Script](core-relay/core-relay.js) |
+| [Battery Stack](battery-stack/index.html) | `rf-battery-stack` | Application capacity meter | Ten discrete physical cells fill fractionally according to actual capacity. | [Guide](battery-stack/README.md) · [Script](battery-stack/battery-stack.js) |
+| [Twin Tolerances](twin-tolerances/index.html) | `rf-twin-tolerances` | Ordered dual interval | Two native ranges drive separate jaws and highlight the measured interval. | [Guide](twin-tolerances/README.md) · [Script](twin-tolerances/twin-tolerances.js) |
+| [Diagnostic Rack](diagnostic-rack/index.html) | `rf-diagnostic-rack` | Searchable finite combobox | Search results are physical inspection plates; only explicit selection changes the committed slot. | [Guide](diagnostic-rack/README.md) · [Script](diagnostic-rack/diagnostic-rack.js) |
 
 ### Interaction examples
 
@@ -69,6 +72,9 @@ This does not mean a normal form control is removed. Native semantic controls li
 - **Service Guard**: open the cover, hold the actuator or use the explicit review path. Releasing early, closing, disabling or losing focus cancels the incomplete hold. This is only a fictional digital sample.
 - **Module Conveyor**: pick up the optics module, move to the next position with arrows or drag, and place it to commit. Escape abandons the draft.
 - **Core Relay**: choose an application-supplied status in the sample consumer. The relay accurately displays error or ready rather than claiming any external work.
+- **Battery Stack**: update a local application reading to 0, 65 or 100; the actual meter value and individual cell geometry agree. It is not a charger or input.
+- **Twin Tolerances**: use either native slider to move its jaw, with shared bounds, step and non-crossing endpoints. The interval is a real named form value.
+- **Diagnostic Rack**: type a plate ID, label or detail, then choose the result with Enter or a pointer. Escape dismisses the query without changing the committed ID.
 
 The [50-control roadmap](docs/ROADMAP.md) defines the remaining functional mechanisms, including capacity meters, dual range controls, searchable pickers, native form controls, timers, graph connections and state indicators. Proposed components are deliberately not installed, emitted from the registry or counted until implemented and verified.
 
@@ -115,6 +121,9 @@ Each current component has an actual local npm package manifest. The manifests a
 | Service Guard | `@brajesh31-dev/servo-foundry-service-guard` | `npm pack ./service-guard --offline --ignore-scripts` |
 | Module Conveyor | `@brajesh31-dev/servo-foundry-module-conveyor` | `npm pack ./module-conveyor --offline --ignore-scripts` |
 | Core Relay | `@brajesh31-dev/servo-foundry-core-relay` | `npm pack ./core-relay --offline --ignore-scripts` |
+| Battery Stack | `@brajesh31-dev/servo-foundry-battery-stack` | `npm pack ./battery-stack --offline --ignore-scripts` |
+| Twin Tolerances | `@brajesh31-dev/servo-foundry-twin-tolerances` | `npm pack ./twin-tolerances --offline --ignore-scripts` |
+| Diagnostic Rack | `@brajesh31-dev/servo-foundry-diagnostic-rack` | `npm pack ./diagnostic-rack --offline --ignore-scripts` |
 | Umbrella | `@brajesh31-dev/servo-foundry-ui` | `npm pack . --offline --ignore-scripts` |
 
 A packed tarball can be installed into a disposable offline consumer project with `npm install --offline --ignore-scripts /absolute/path/to/archive.tgz`. Check the actual archived paths and the browser entry point for the exact revision. The future publication target is code-only GitHub Packages and a GitHub release with checksums after quality gates. Public npm is not in scope; no `npm install` from an unverified registry URL is advertised. Code packages exclude the standalone hero illustration. Art and other media require separate provenance and license review even when original.
@@ -159,6 +168,8 @@ node tools/verify-site.cjs
 node tools/test-controls.cjs
 node tools/test-next-controls.cjs
 node tools/test-third-controls.cjs
+node tools/test-fourth-controls.cjs
+node tools/test-fourth-consumers.cjs
 node tools/verify-pack.cjs
 node tools/assemble-pages.cjs
 node tools/verify-site.cjs _site
