@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-tool-tagger",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Real user-entered labels seat in a physical rack. Duplicates, empty values and full racks cannot commit; removal updates the actual selected list.",
+  "license": "MIT",
+  "main": "tool-tagger.js",
+  "files": [
+    "tool-tagger.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
