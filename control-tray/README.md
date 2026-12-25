@@ -13,3 +13,10 @@ The `commands` property and JSON attribute accept up to twelve distinct named en
 ## Boundaries
 
 The native mechanism is the semantic control, not a static image. SVG and CSS artwork are original and local, with reduced-motion support. No external equipment, network request, credential, audio or third-party image is used. Production integration requires independently verifying your own application behavior.
+
+## Detailed developer resources
+
+- [Making of](MAKING-OF.md): exact geometry, semantic state and lifecycle design.
+- [Testing](TESTING.md): actual component-specific contracts and historical evidence.
+- [Standalone consumer](examples/consumer.html): independent app-owned local state.
+- [TypeScript declaration](types.d.ts): actual native custom element interface and event detail.
