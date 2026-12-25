@@ -1,6 +1,6 @@
 # Twin Tolerances · RF-12
 
-[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/twin-tolerances/) · [Catalogue](../README.md)
+[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/twin-tolerances/) · [Catalogue](../README.md) · [Making of](MAKING-OF.md) · [Typed contract](types.d.ts) · [Consumer example](examples/consumer.html)
 
 Two native range controls become the handles of a fictional mechanical caliper. The lower and upper positions share an engraved central interval band. The interval is a real ordered pair, not a decorative illustration or two unrelated sliders. Either handle may reach the other, but neither can cross it. The application owns what the interval means; this is not an actual measuring instrument.
 
