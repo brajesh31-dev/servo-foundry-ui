@@ -1,0 +1,60 @@
+{
+  "tag": "rf-rack-position",
+  "purpose": "One-based row/column state clamps to current dimensions and native reset",
+  "attributes": {
+    "name": "bay",
+    "rows": "3",
+    "columns": "4",
+    "row": "2",
+    "column": "3"
+  },
+  "initial": {
+    "value": {
+      "row": 2,
+      "column": 3
+    },
+    "rows": 3,
+    "columns": 4
+  },
+  "steps": [
+    {
+      "set": {
+        "value": {
+          "row": 99,
+          "column": 99
+        }
+      },
+      "expect": {
+        "value": {
+          "row": 3,
+          "column": 4
+        }
+      },
+      "form": "{\"row\":3,\"column\":4}"
+    },
+    {
+      "set": {
+        "rows": 2,
+        "columns": 2
+      },
+      "expect": {
+        "value": {
+          "row": 2,
+          "column": 2
+        }
+      },
+      "form": "{\"row\":2,\"column\":2}"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": {
+          "row": 2,
+          "column": 2
+        }
+      },
+      "form": "{\"row\":2,\"column\":2}"
+    }
+  ],
+  "programmaticEvents": 0
+}
