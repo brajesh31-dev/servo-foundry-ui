@@ -1,6 +1,6 @@
 # Workcell Selector · RF-18
 
-[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/workcell-selector/) · [Catalogue](../README.md)
+[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/workcell-selector/) · [Catalogue](../README.md) · [Making of](MAKING-OF.md) · [Typed contract](types.d.ts) · [Consumer example](examples/consumer.html)
 
 Workcell Selector is an accessible manually activated tab component with a rotary workbench. Each indexed station corresponds to actual slotted application content. The carousel rotates the selected station to the fixed visible pointer. It does not navigate to a hidden route or claim that an external workflow is completed.
 
