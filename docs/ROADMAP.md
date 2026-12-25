@@ -1,6 +1,6 @@
 # Servo Foundry UI — 50-control implementation roadmap
 
-The fixed target is 50 real independent controls. Twenty-five have verified source previews; the other twenty-five remain proposed or under development. Do not count a proposal, theme variant, test fixture or illustration as a shipped control. Names may be refined to preserve originality, but the target stays 50.
+The fixed target is 50 real independent controls. All fifty have verified hosted source previews. Developer documentation and public package distribution are separately gated. Do not count a proposal, theme variant, test fixture or illustration as a shipped control. Names may be refined to preserve originality, but the target stays 50.
 
 | # | Control | Actual UI function | Mechanical interaction | State |
 |--:|---|---|---|---|
@@ -50,9 +50,9 @@ The fixed target is 50 real independent controls. Twenty-five have verified sour
 | 44 | Sensor Wake | Indeterminate loader | A scanner sweeps across the specimen while an actual app busy property is true; stops instantly when false. | Verified preview |
 | 45 | Tray Transfer | Transfer list | Select individual parts and transfer between two bins with real available/selected sets. | Verified preview |
 | 46 | Blueprint Navigator | Pan and zoom coordinate control | A mechanical viewfinder slides across blueprint pan coordinates, zoom is a separate value. | Verified preview |
-| 47 | Rack Position | Grid selection | Choose a particular visible rack slot with directional focus and selection; exact row/column. | Proposed |
-| 48 | Mode Memory | Preset selector | Slide numbered preset blocks into a selector, preserve actual selected preset ID. | Proposed |
-| 49 | Workcell Banner | Non-modal toast | A mechanical status flag pops from a slot on supplied notice and can be dismissed. | Proposed |
-| 50 | Sample Purge | Reversible clear | Empty a local sample tray only on an explicit deliberate gesture, offer actual undo of cleared items. | Proposed |
+| 47 | Rack Position | Grid selection | Choose a particular visible rack slot with directional focus and selection; exact row/column. | Verified preview |
+| 48 | Mode Memory | Preset selector | Slide numbered preset blocks into a selector, preserve actual selected preset ID. | Verified preview |
+| 49 | Workcell Banner | Non-modal toast | A mechanical status flag pops from a slot on supplied notice and can be dismissed. | Verified preview |
+| 50 | Sample Purge | Reversible clear | Empty a local sample tray only on an explicit deliberate gesture, offer actual undo of cleared items. | Verified preview |
 
 The appearance is original vector mechanics first, with a later selective registered-render pass only if valuable. Each control requires distinct semantic functionality, testable state, independent instances, an accessible hit target, documented events and attributes, reduced-motion behavior, relevant touch/keyboard scenarios and real hosted checks. Confirmations are browser-local prototypes; never connect these controls to real machinery or sensitive operations without an actual safe application integration.
