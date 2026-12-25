@@ -35,6 +35,9 @@
     "lens-calibration/types.d.ts",
     "joint-envelope/types.d.ts",
     "routing-matrix/types.d.ts",
+    "torque-trace/types.d.ts",
+    "control-tray/types.d.ts",
+    "vent-hood/types.d.ts",
     "tools/types-consumer.ts"
   ]
 }
