@@ -1,0 +1,70 @@
+{
+  "tag": "rf-tray-transfer",
+  "purpose": "Actual retained local set and complementary available IDs, capacity and form reset",
+  "attributes": {
+    "name": "parts",
+    "value": "[\"caliper\"]",
+    "limit": "4"
+  },
+  "initial": {
+    "value": [
+      "caliper"
+    ],
+    "available": [
+      "brush",
+      "marker",
+      "plate",
+      "spacer",
+      "swatch"
+    ]
+  },
+  "steps": [
+    {
+      "set": {
+        "value": [
+          "brush",
+          "brush",
+          "marker",
+          "missing"
+        ]
+      },
+      "expect": {
+        "value": [
+          "brush",
+          "marker"
+        ],
+        "available": [
+          "caliper",
+          "plate",
+          "spacer",
+          "swatch"
+        ]
+      },
+      "form": "[\"brush\",\"marker\"]"
+    },
+    {
+      "set": {
+        "limit": 1
+      },
+      "expect": {
+        "value": [
+          "brush"
+        ]
+      },
+      "form": "[\"brush\"]"
+    },
+    {
+      "set": {
+        "limit": 4
+      },
+      "reset": true,
+      "expect": {
+        "value": [
+          "caliper"
+        ]
+      },
+      "form": "[\"caliper\"]"
+    }
+  ],
+  "programmaticEvents": 0
+}
