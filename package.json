@@ -18,7 +18,10 @@
     "bench-assembly",
     "gear-ratio",
     "servo-trim",
-    "pivot-encoder"
+    "pivot-encoder",
+    "service-guard",
+    "module-conveyor",
+    "core-relay"
   ],
   "exports": {
     "./iris-coupler": "./iris-coupler/iris-coupler.js",
@@ -27,7 +30,10 @@
     "./bench-assembly": "./bench-assembly/bench-assembly.js",
     "./gear-ratio": "./gear-ratio/gear-ratio.js",
     "./servo-trim": "./servo-trim/servo-trim.js",
-    "./pivot-encoder": "./pivot-encoder/pivot-encoder.js"
+    "./pivot-encoder": "./pivot-encoder/pivot-encoder.js",
+    "./service-guard": "./service-guard/service-guard.js",
+    "./module-conveyor": "./module-conveyor/module-conveyor.js",
+    "./core-relay": "./core-relay/core-relay.js"
   },
   "scripts": {
     "test": "node tools/test-controls.cjs",
