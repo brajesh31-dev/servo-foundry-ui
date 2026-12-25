@@ -28,9 +28,9 @@
 | --- | --- |
 | Repository | Public GitHub repository under `brajesh31-dev`, default branch `main` |
 | Scope | **50 independently useful controls**, fixed once from requested 30–300 range |
-| Current verified live preview | **43 of 50**, all original and individually functional |
-| Additional draft concepts | Sensor Wake, Tray Transfer and Blueprint Navigator are planned candidates; not counted as verified |
-| Hosted browser and deployment | Exact forty-three-control revision [3157203](https://github.com/brajesh31-dev/servo-foundry-ui/commit/3157203e72f0fcc4b2d9de672510895f6ce91611) passed [GitHub Actions run 51839056926](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51839056926) at 1280/390/320px, forty-four local code-archive installations, strict declaration checks, Pages deployment, and both CodeQL job languages. |
+| Current verified live preview | **46 of 50**, all original and individually functional |
+| Additional draft concepts | Rack Position, Mode Memory, Workcell Banner and Sample Purge are planned candidates; not counted as verified |
+| Hosted browser and deployment | Exact forty-six-control revision [d8b4c83](https://github.com/brajesh31-dev/servo-foundry-ui/commit/d8b4c8389fa0f2f505ef6389e27b334d00b1a348) passed [GitHub Actions run 51840808686](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51840808686) at 1280/390/320px, forty-seven local code-archive installations, strict declaration checks, Pages deployment, and both CodeQL job languages. |
 | Current package release status | Development manifests are private; no public package or production release is asserted |
 
 The current gallery is a **verified functional development preview**, not a completed production release, full 50-control library, or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
@@ -95,6 +95,10 @@ This does not mean a normal form control is removed. Native semantic controls li
 | [Axis Mode Selector](axis-mode-selector/index.html) | `rf-axis-mode-selector` | Finite native select | Actual available selected mode drives the physical rotary switch. | [Guide](axis-mode-selector/README.md) · [Script](axis-mode-selector/axis-mode-selector.js) |
 | [Workbench Zoom](workbench-zoom/index.html) | `rf-workbench-zoom` | Actual magnification | The original vector sheet scales inside a fixed clipped viewport. | [Guide](workbench-zoom/README.md) · [Script](workbench-zoom/workbench-zoom.js) |
 
+| [Sensor Wake](sensor-wake/index.html) | `rf-sensor-wake` | App-owned indeterminate status | Rotor and native progress follow explicit busy state; no fake progress. | [Guide](sensor-wake/README.md) · [Script](sensor-wake/sensor-wake.js) |
+| [Tray Transfer](tray-transfer/index.html) | `rf-tray-transfer` | Dual-list selected set | Native candidate selection and explicit transfer commit actual complementary sets. | [Guide](tray-transfer/README.md) · [Script](tray-transfer/tray-transfer.js) |
+| [Blueprint Navigator](blueprint-navigator/index.html) | `rf-blueprint-navigator` | Pan and zoom viewport | Original abstract sheet transforms with actual pan and zoom inside a fixed clip. | [Guide](blueprint-navigator/README.md) · [Script](blueprint-navigator/blueprint-navigator.js) |
+
 ### Interaction examples
 
 - **Iris Coupler**: press or keyboard-activate the exposed rotor. Watch the actual state become engaged. Press again to reverse. The switch's accessible checked state and `value` agree with the label and artwork.
@@ -141,6 +145,9 @@ This does not mean a normal form control is removed. Native semantic controls li
 - **Precision Split**: increase either native allocation and the complementary value decreases by the same amount. Physical chamber fills and divider track the exact pair and named form JSON.
 - **Axis Mode Selector**: use the actual native finite select; disabled choices remain visible yet unavailable. The rotary knob follows the valid selected option, not a separate animation.
 - **Workbench Zoom**: change native magnification and inspect the real scaled artwork inside the stationary housing. This is a fictional original print, not a camera or equipment operation.
+- **Sensor Wake**: the app explicitly sets busy or idle; its rotor and genuine indeterminate native progress follow that Boolean. It cannot invent a finish time or detection.
+- **Tray Transfer**: select real candidate items in a native multiple list, then transfer/return explicitly. The committed set and available complement remain coherent.
+- **Blueprint Navigator**: use native ranges, keyboard or pointer to pan and magnify an original decorative abstract print. Cancel a pointer gesture to restore its original view without a false commit.
 
 The [50-control roadmap](docs/ROADMAP.md) defines the remaining functional mechanisms, including capacity meters, dual range controls, searchable pickers, native form controls, timers, graph connections and state indicators. Proposed components are deliberately not installed, emitted from the registry or counted until implemented and verified.
 
@@ -220,6 +227,9 @@ Each current component has an actual local npm package manifest. The manifests a
 | Precision Split | `@brajesh31-dev/servo-foundry-precision-split` | `npm pack ./precision-split --offline --ignore-scripts` |
 | Axis Mode Selector | `@brajesh31-dev/servo-foundry-axis-mode-selector` | `npm pack ./axis-mode-selector --offline --ignore-scripts` |
 | Workbench Zoom | `@brajesh31-dev/servo-foundry-workbench-zoom` | `npm pack ./workbench-zoom --offline --ignore-scripts` |
+| Sensor Wake | `@brajesh31-dev/servo-foundry-sensor-wake` | `npm pack ./sensor-wake --offline --ignore-scripts` |
+| Tray Transfer | `@brajesh31-dev/servo-foundry-tray-transfer` | `npm pack ./tray-transfer --offline --ignore-scripts` |
+| Blueprint Navigator | `@brajesh31-dev/servo-foundry-blueprint-navigator` | `npm pack ./blueprint-navigator --offline --ignore-scripts` |
 | Umbrella | `@brajesh31-dev/servo-foundry-ui` | `npm pack . --offline --ignore-scripts` |
 
 A packed tarball can be installed into a disposable offline consumer project with `npm install --offline --ignore-scripts /absolute/path/to/archive.tgz`. Check the actual archived paths and the browser entry point for the exact revision. The future publication target is code-only GitHub Packages and a GitHub release with checksums after quality gates. Public npm is not in scope; no `npm install` from an unverified registry URL is advertised. Code packages exclude the standalone hero illustration. Art and other media require separate provenance and license review even when original.
@@ -285,6 +295,7 @@ node tools/test-eleventh-controls.cjs
 node tools/test-twelfth-controls.cjs
 node tools/test-thirteenth-controls.cjs
 node tools/test-fourteenth-controls.cjs
+node tools/test-fifteenth-controls.cjs
 node tools/test-fifth-consumers.cjs
 node tools/test-sixth-consumers.cjs
 node tools/test-seventh-consumers.cjs
@@ -294,6 +305,7 @@ node tools/test-early-consumers.cjs
 node tools/test-tenth-consumers.cjs
 node tools/test-eleventh-consumers.cjs
 node tools/test-twelfth-consumers.cjs
+node tools/test-late-consumers.cjs
 node tools/test-contract-fixtures.cjs
 node tools/verify-pack.cjs
 node tools/assemble-pages.cjs
