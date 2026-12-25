@@ -1,0 +1,49 @@
+name: Verify and deploy Servo Foundry preview
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: servo-foundry-pages-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify registry and standalone paths
+        run: node tools/verify-site.cjs
+      - name: Install pinned test runtime
+        run: |
+          npm install --prefix "$RUNNER_TEMP/servo-browser" --ignore-scripts --no-audit --no-fund playwright@1.56.0
+          "$RUNNER_TEMP/servo-browser/node_modules/.bin/playwright" install --only-shell chromium
+      - name: Verify actual component interaction
+        run: |
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/servo-browser/node_modules/playwright"
+          node tools/test-controls.cjs
+      - name: Assemble and validate gallery
+        run: |
+          node tools/assemble-pages.cjs
+          node tools/verify-site.cjs _site
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
+        with:
+          path: _site
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: verify
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
+        id: deployment
