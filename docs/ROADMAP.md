@@ -35,9 +35,9 @@ The fixed target is 50 real independent controls. Twenty-five have verified sour
 | 29 | Lens Calibration | Image comparison | Move physical lens carriage across same registered original sample pair, actual coverage split. | Verified preview |
 | 30 | Joint Envelope | Two-axis range bounds | Set shoulder and wrist limits with two independent labelled angular stops; actual values. | Verified preview |
 | 31 | Routing Matrix | Connection editor | Join a named source port to a destination; committed graph edges and explicit disconnect. | Verified preview |
-| 32 | Torque Trace | Chart cursor | Move a carriage along actual data points and reveal values using labels, not only color. | Proposed |
-| 33 | Control Tray | Command menu | Pull a physical drawer holding real selectable application actions; closing restores focus. | Proposed |
-| 34 | Vent Hood | Disclosure | Lift the instrument's inspection panel to expose actual content; close returns focus. | Proposed |
+| 32 | Torque Trace | Chart cursor | Move a carriage along actual data points and reveal values using labels, not only color. | Verified preview |
+| 33 | Control Tray | Command menu | Pull a physical drawer holding real selectable application actions; closing restores focus. | Verified preview |
+| 34 | Vent Hood | Disclosure | Lift the instrument's inspection panel to expose actual content; close returns focus. | Verified preview |
 | 35 | Work Log | Multiline text editor | A reusable industrial note plate expands to accept multiple lines and retains literal text. | Proposed |
 | 36 | Code Wheels | Sample OTP input | Six original numbered wheel positions collect a fictional demonstration code, never real secrets. | Proposed |
 | 37 | Privacy Shield | Toggle visibility | Slide a metal shield across a local sample text field; actual masked/revealed state. | Proposed |
