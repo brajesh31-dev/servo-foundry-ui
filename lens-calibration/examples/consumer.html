@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lens Calibration: actual split form</title><link rel="stylesheet" href="../demo.css"><script src="../lens-calibration.js" defer></script><style>output{display:block;overflow-wrap:anywhere;margin:6px 0}</style></head>
+<body><main><a href="../">Lens Calibration demo</a><h1>Local split comparison</h1><p>The two illustrated specimens share a coordinate frame; choose how much of the aligned specimen is visible. This form records only the actual percentage, not an optical measurement.</p>
+<form id="compare-form"><section><rf-lens-calibration id="comparison" name="comparison" value="40" step="5"></rf-lens-calibration></section><div class="actions"><button id="read" type="button">Read form split</button><button type="reset">Restore comparison</button></div></form><output id="preview">No input preview yet.</output><output id="commit" aria-live="polite">No committed event yet.</output><output id="form-data">FormData not read.</output>
+<script>
+const f=document.querySelector('#compare-form'),comparison=document.querySelector('#comparison'),preview=document.querySelector('#preview'),commit=document.querySelector('#commit'),out=document.querySelector('#form-data');
+f.addEventListener('submit',e=>e.preventDefault());
+comparison.addEventListener('input',e=>{preview.textContent='Preview: '+e.detail.value+'% aligned.';});
+comparison.addEventListener('change',e=>{commit.textContent='Committed: '+e.detail.value+'% aligned.';});
+document.querySelector('#read').addEventListener('click',()=>{out.textContent='Local form percentage: '+new FormData(f).get('comparison');});
+f.addEventListener('reset',()=>setTimeout(()=>{preview.textContent='Restored split: '+comparison.value+'%';commit.textContent='Reset was not a user commit.';},0));
+</script></main></body></html>
