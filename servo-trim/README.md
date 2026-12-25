@@ -33,3 +33,10 @@ Inputs are bounded by a positive integer limit 1–1000. Step must divide the li
 ## Interaction and accessibility
 
 Drag on the travel square, use arrow keys, Shift×10, Home, or the two native axis inputs. Visible focus and accessible native or role-based semantics supplement the artwork. Mechanical motion settles into the actual value. Disabling or cancelling a gesture does not fabricate an application commit. The SVG is original authored vector geometry. Reduced motion suppresses the decorative transition; model state and keyboard operation remain available. No real machine or remote service is connected. Browser QA is pending for this exact source; no full accessibility or production claim is made.
+
+## Detailed developer resources
+
+- [Making of](MAKING-OF.md): actual geometry, native mechanism and lifecycle implementation.
+- [Testing](TESTING.md): precise component regression matrix and historical verification.
+- [Standalone consumer](examples/consumer.html): real local integration with application-owned state or form.
+- [TypeScript declaration](types.d.ts): native element interface and typed user event details.
