@@ -42,3 +42,10 @@ The dial, remaining ring, time text and native progress reflect the same sampled
 Test start/pause/resume, actual monotonic elapsed, frozen remaining across wait, exactly one completion at zero, duration change/reset before deadline, disconnected/reconnected elapsed, independent instances, invalid/repeated commands, native keyboard events, 320px and reduced motion. Browser timing tests should wait for observed transitions with reasonable bounds, not depend on exact callback scheduling. See the exact registry/hosted run for evidence.
 
 Original MIT software and original local artwork. No physical control, external schedule, network or audio.
+
+## Detailed developer resources
+
+- [Making of](MAKING-OF.md): original mechanical design, actual geometry, lifecycle, state/event semantics and implementation tradeoffs.
+- [Testing](TESTING.md): component-specific regression matrix and exact historical hosted evidence.
+- [Standalone consumer example](examples/consumer.html): real local application integration and boundaries.
+- [TypeScript declaration](types.d.ts): strict native custom element contract and event data; compiler verification is required for changed source.
