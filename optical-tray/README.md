@@ -1,6 +1,6 @@
 # Optical Tray · RF-15
 
-[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/optical-tray/) · [Catalogue](../README.md)
+[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/optical-tray/) · [Catalogue](../README.md) · [Making of](MAKING-OF.md) · [Typed contract](types.d.ts) · [Consumer example](examples/consumer.html)
 
 Optical Tray is a native single-file picker and drop area. The actual local File object is the selected value. A moving illustrated carrier, retention clamps and optical indicator communicate the real selection. Only filename, byte length and MIME hint are displayed; no file bytes are read, uploaded or parsed.
 
