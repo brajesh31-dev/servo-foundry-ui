@@ -1,7 +1,7 @@
 {
   "name": "Servo Foundry UI",
   "targetComponents": 50,
-  "status": "development-preview-mixed-verification",
+  "status": "development-preview-verified",
   "components": [
     {
       "slug": "iris-coupler",
@@ -12,7 +12,7 @@
       "entry": "iris-coupler/iris-coupler.js",
       "demo": "iris-coupler/index.html",
       "docs": "iris-coupler/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "optic-gantry",
@@ -23,7 +23,7 @@
       "entry": "optic-gantry/optic-gantry.js",
       "demo": "optic-gantry/index.html",
       "docs": "optic-gantry/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "tool-dock",
@@ -34,7 +34,7 @@
       "entry": "tool-dock/tool-dock.js",
       "demo": "tool-dock/index.html",
       "docs": "tool-dock/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "bench-assembly",
@@ -45,7 +45,7 @@
       "entry": "bench-assembly/bench-assembly.js",
       "demo": "bench-assembly/index.html",
       "docs": "bench-assembly/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "gear-ratio",
@@ -56,7 +56,7 @@
       "entry": "gear-ratio/gear-ratio.js",
       "demo": "gear-ratio/index.html",
       "docs": "gear-ratio/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "servo-trim",
@@ -67,7 +67,7 @@
       "entry": "servo-trim/servo-trim.js",
       "demo": "servo-trim/index.html",
       "docs": "servo-trim/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "pivot-encoder",
@@ -78,7 +78,7 @@
       "entry": "pivot-encoder/pivot-encoder.js",
       "demo": "pivot-encoder/index.html",
       "docs": "pivot-encoder/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "service-guard",
@@ -89,7 +89,7 @@
       "entry": "service-guard/service-guard.js",
       "demo": "service-guard/index.html",
       "docs": "service-guard/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "module-conveyor",
@@ -100,7 +100,7 @@
       "entry": "module-conveyor/module-conveyor.js",
       "demo": "module-conveyor/index.html",
       "docs": "module-conveyor/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "core-relay",
@@ -111,7 +111,7 @@
       "entry": "core-relay/core-relay.js",
       "demo": "core-relay/index.html",
       "docs": "core-relay/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "battery-stack",
@@ -122,7 +122,7 @@
       "entry": "battery-stack/battery-stack.js",
       "demo": "battery-stack/index.html",
       "docs": "battery-stack/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "twin-tolerances",
@@ -133,7 +133,7 @@
       "entry": "twin-tolerances/twin-tolerances.js",
       "demo": "twin-tolerances/index.html",
       "docs": "twin-tolerances/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "diagnostic-rack",
@@ -144,7 +144,7 @@
       "entry": "diagnostic-rack/diagnostic-rack.js",
       "demo": "diagnostic-rack/index.html",
       "docs": "diagnostic-rack/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "fault-flag",
@@ -155,7 +155,7 @@
       "entry": "fault-flag/fault-flag.js",
       "demo": "fault-flag/index.html",
       "docs": "fault-flag/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "optical-tray",
@@ -166,7 +166,7 @@
       "entry": "optical-tray/optical-tray.js",
       "demo": "optical-tray/index.html",
       "docs": "optical-tray/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "precision-cradle",
@@ -177,7 +177,7 @@
       "entry": "precision-cradle/precision-cradle.js",
       "demo": "precision-cradle/index.html",
       "docs": "precision-cradle/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "service-folio",
@@ -188,7 +188,7 @@
       "entry": "service-folio/service-folio.js",
       "demo": "service-folio/index.html",
       "docs": "service-folio/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "workcell-selector",
@@ -199,7 +199,7 @@
       "entry": "workcell-selector/workcell-selector.js",
       "demo": "workcell-selector/index.html",
       "docs": "workcell-selector/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "torque-limit",
@@ -210,7 +210,7 @@
       "entry": "torque-limit/torque-limit.js",
       "demo": "torque-limit/index.html",
       "docs": "torque-limit/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "reset-coil",
@@ -221,7 +221,7 @@
       "entry": "reset-coil/reset-coil.js",
       "demo": "reset-coil/index.html",
       "docs": "reset-coil/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "repair-history",
@@ -232,7 +232,7 @@
       "entry": "repair-history/repair-history.js",
       "demo": "repair-history/index.html",
       "docs": "repair-history/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "job-docket",
@@ -243,7 +243,7 @@
       "entry": "job-docket/job-docket.js",
       "demo": "job-docket/index.html",
       "docs": "job-docket/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "paint-cartridge",
@@ -254,7 +254,7 @@
       "entry": "paint-cartridge/paint-cartridge.js",
       "demo": "paint-cartridge/index.html",
       "docs": "paint-cartridge/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "serial-stamp",
@@ -265,7 +265,7 @@
       "entry": "serial-stamp/serial-stamp.js",
       "demo": "serial-stamp/index.html",
       "docs": "serial-stamp/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "tool-tagger",
@@ -276,7 +276,7 @@
       "entry": "tool-tagger/tool-tagger.js",
       "demo": "tool-tagger/index.html",
       "docs": "tool-tagger/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "shift-drum",
@@ -287,7 +287,7 @@
       "entry": "shift-drum/shift-drum.js",
       "demo": "shift-drum/index.html",
       "docs": "shift-drum/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "maintenance-clock",
@@ -298,7 +298,7 @@
       "entry": "maintenance-clock/maintenance-clock.js",
       "demo": "maintenance-clock/index.html",
       "docs": "maintenance-clock/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "inspection-timer",
@@ -309,7 +309,7 @@
       "entry": "inspection-timer/inspection-timer.js",
       "demo": "inspection-timer/index.html",
       "docs": "inspection-timer/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "lens-calibration",
@@ -320,7 +320,7 @@
       "entry": "lens-calibration/lens-calibration.js",
       "demo": "lens-calibration/index.html",
       "docs": "lens-calibration/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "joint-envelope",
@@ -331,7 +331,7 @@
       "entry": "joint-envelope/joint-envelope.js",
       "demo": "joint-envelope/index.html",
       "docs": "joint-envelope/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "routing-matrix",
@@ -342,7 +342,7 @@
       "entry": "routing-matrix/routing-matrix.js",
       "demo": "routing-matrix/index.html",
       "docs": "routing-matrix/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "torque-trace",
@@ -353,7 +353,7 @@
       "entry": "torque-trace/torque-trace.js",
       "demo": "torque-trace/index.html",
       "docs": "torque-trace/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "control-tray",
@@ -364,7 +364,7 @@
       "entry": "control-tray/control-tray.js",
       "demo": "control-tray/index.html",
       "docs": "control-tray/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "vent-hood",
@@ -375,7 +375,7 @@
       "entry": "vent-hood/vent-hood.js",
       "demo": "vent-hood/index.html",
       "docs": "vent-hood/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "work-log",
@@ -386,7 +386,7 @@
       "entry": "work-log/work-log.js",
       "demo": "work-log/index.html",
       "docs": "work-log/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "code-wheels",
@@ -397,7 +397,7 @@
       "entry": "code-wheels/code-wheels.js",
       "demo": "code-wheels/index.html",
       "docs": "code-wheels/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "privacy-shield",
@@ -408,7 +408,7 @@
       "entry": "privacy-shield/privacy-shield.js",
       "demo": "privacy-shield/index.html",
       "docs": "privacy-shield/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "tool-rack-gauge",
@@ -419,7 +419,7 @@
       "entry": "tool-rack-gauge/tool-rack-gauge.js",
       "demo": "tool-rack-gauge/index.html",
       "docs": "tool-rack-gauge/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "inspection-queue",
@@ -430,7 +430,7 @@
       "entry": "inspection-queue/inspection-queue.js",
       "demo": "inspection-queue/index.html",
       "docs": "inspection-queue/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "calibration-comparator",
@@ -441,7 +441,7 @@
       "entry": "calibration-comparator/calibration-comparator.js",
       "demo": "calibration-comparator/index.html",
       "docs": "calibration-comparator/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "precision-split",
@@ -452,7 +452,7 @@
       "entry": "precision-split/precision-split.js",
       "demo": "precision-split/index.html",
       "docs": "precision-split/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "axis-mode-selector",
@@ -463,7 +463,7 @@
       "entry": "axis-mode-selector/axis-mode-selector.js",
       "demo": "axis-mode-selector/index.html",
       "docs": "axis-mode-selector/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "workbench-zoom",
@@ -474,7 +474,7 @@
       "entry": "workbench-zoom/workbench-zoom.js",
       "demo": "workbench-zoom/index.html",
       "docs": "workbench-zoom/README.md",
-      "verification": "verified-in-fourteenth-source-preview"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "sensor-wake",
@@ -485,7 +485,7 @@
       "entry": "sensor-wake/sensor-wake.js",
       "demo": "sensor-wake/index.html",
       "docs": "sensor-wake/README.md",
-      "verification": "pending-hosted-browser"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "tray-transfer",
@@ -496,7 +496,7 @@
       "entry": "tray-transfer/tray-transfer.js",
       "demo": "tray-transfer/index.html",
       "docs": "tray-transfer/README.md",
-      "verification": "pending-hosted-browser"
+      "verification": "verified-in-fifteenth-source-preview"
     },
     {
       "slug": "blueprint-navigator",
@@ -507,18 +507,18 @@
       "entry": "blueprint-navigator/blueprint-navigator.js",
       "demo": "blueprint-navigator/index.html",
       "docs": "blueprint-navigator/README.md",
-      "verification": "pending-hosted-browser"
+      "verification": "verified-in-fifteenth-source-preview"
     }
   ],
-  "verifiedPreviewCount": 43,
+  "verifiedPreviewCount": 46,
   "verificationEvidence": {
-    "commit": "3157203e72f0fcc4b2d9de672510895f6ce91611",
-    "pagesRun": 51839056926,
+    "commit": "d8b4c8389fa0f2f505ef6389e27b334d00b1a348",
+    "pagesRun": 51840808686,
     "browserWidths": [
       1280,
       390,
       320
     ],
-    "note": "Historical exact evidence for forty-three preview controls; forty-four offline code archive installations passed. New commits need their own checks."
+    "note": "Historical exact evidence for forty-six preview controls; forty-seven offline code archive installations passed. New commits need their own checks."
   }
 }
