@@ -3,7 +3,10 @@
     "strict": true,
     "noEmit": true,
     "target": "ES2022",
-    "lib": ["DOM", "ES2022"],
+    "lib": [
+      "DOM",
+      "ES2022"
+    ],
     "skipLibCheck": false,
     "types": []
   },
@@ -14,6 +17,9 @@
     "fault-flag/types.d.ts",
     "optical-tray/types.d.ts",
     "precision-cradle/types.d.ts",
+    "service-folio/types.d.ts",
+    "workcell-selector/types.d.ts",
+    "torque-limit/types.d.ts",
     "tools/types-consumer.ts"
   ]
 }
