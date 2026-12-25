@@ -1,0 +1,48 @@
+{
+  "tag": "rf-service-folio",
+  "purpose": "Finite slotted accordion selection, invalid panel closes, exact initial state restored",
+  "attributes": {
+    "value": "inspection"
+  },
+  "initial": {
+    "value": "inspection",
+    "disabled": false
+  },
+  "steps": [
+    {
+      "set": {
+        "value": "parts"
+      },
+      "expect": {
+        "value": "parts"
+      }
+    },
+    {
+      "set": {
+        "value": "unknown"
+      },
+      "expect": {
+        "value": ""
+      }
+    },
+    {
+      "set": {
+        "disabled": true
+      },
+      "expect": {
+        "disabled": true
+      }
+    },
+    {
+      "set": {
+        "disabled": false
+      },
+      "reset": true,
+      "expect": {
+        "value": "inspection",
+        "disabled": false
+      }
+    }
+  ],
+  "programmaticEvents": 0
+}
