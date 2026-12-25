@@ -1,0 +1,63 @@
+{
+  "tag": "rf-blueprint-navigator",
+  "purpose": "Actual abstract pan and scale coordinates normalize independently and reset local view",
+  "attributes": {
+    "name": "view",
+    "x": "10",
+    "y": "-5",
+    "zoom": "110"
+  },
+  "initial": {
+    "value": {
+      "x": 10,
+      "y": -5,
+      "zoom": 110
+    }
+  },
+  "steps": [
+    {
+      "set": {
+        "value": {
+          "zoom": 150
+        }
+      },
+      "expect": {
+        "value": {
+          "x": 10,
+          "y": -5,
+          "zoom": 150
+        }
+      },
+      "form": "{\"x\":10,\"y\":-5,\"zoom\":150}"
+    },
+    {
+      "set": {
+        "value": {
+          "x": 999,
+          "y": -999,
+          "zoom": 999
+        }
+      },
+      "expect": {
+        "value": {
+          "x": 120,
+          "y": -120,
+          "zoom": 250
+        }
+      },
+      "form": "{\"x\":120,\"y\":-120,\"zoom\":250}"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": {
+          "x": 10,
+          "y": -5,
+          "zoom": 110
+        }
+      },
+      "form": "{\"x\":10,\"y\":-5,\"zoom\":110}"
+    }
+  ],
+  "programmaticEvents": 0
+}
