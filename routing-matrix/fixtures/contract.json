@@ -1,0 +1,69 @@
+{
+  "tag": "rf-routing-matrix",
+  "purpose": "Committed actual graph filters duplicate/invalid edges and source selection remains transient",
+  "attributes": {
+    "value": "[{\"from\":\"blue\",\"to\":\"tray-a\"}]",
+    "name": "routes"
+  },
+  "initial": {
+    "value": [
+      {
+        "from": "blue",
+        "to": "tray-a"
+      }
+    ],
+    "armedSource": ""
+  },
+  "steps": [
+    {
+      "set": {
+        "value": [
+          {
+            "from": "mint",
+            "to": "tray-b"
+          },
+          {
+            "from": "mint",
+            "to": "tray-b"
+          },
+          {
+            "from": "missing",
+            "to": "tray-a"
+          }
+        ]
+      },
+      "expect": {
+        "value": [
+          {
+            "from": "mint",
+            "to": "tray-b"
+          }
+        ]
+      },
+      "form": "[{\"from\":\"mint\",\"to\":\"tray-b\"}]"
+    },
+    {
+      "set": {
+        "value": []
+      },
+      "expect": {
+        "value": []
+      },
+      "form": "[]"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": [
+          {
+            "from": "blue",
+            "to": "tray-a"
+          }
+        ],
+        "armedSource": ""
+      },
+      "form": "[{\"from\":\"blue\",\"to\":\"tray-a\"}]"
+    }
+  ],
+  "programmaticEvents": 0
+}
