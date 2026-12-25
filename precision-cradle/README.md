@@ -1,6 +1,6 @@
 # Precision Cradle · RF-16
 
-[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/precision-cradle/) · [Catalogue](../README.md)
+[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/precision-cradle/) · [Catalogue](../README.md) · [Making of](MAKING-OF.md) · [Typed contract](types.d.ts) · [Consumer example](examples/consumer.html)
 
 Three fictional workshop inspection parts form a genuine matching transfer UI. A bearing ring, hex insert and index pin each have an original physical silhouette and a matching receiving socket. A placement changes the actual local state, not just an image. The seated part moves visually into the cradle and its retaining clamps close. A mismatch cannot commit.
 
