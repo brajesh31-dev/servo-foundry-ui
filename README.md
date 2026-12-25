@@ -28,9 +28,9 @@
 | --- | --- |
 | Repository | Public GitHub repository under `brajesh31-dev`, default branch `main` |
 | Scope | **50 independently useful controls**, fixed once from requested 30–300 range |
-| Current verified live preview | **37 of 50**, all original and individually functional |
-| Additional draft concepts | Tool Rack Gauge, Inspection Queue and Calibration Comparator are planned candidates; not counted as verified |
-| Hosted browser and deployment | Exact thirty-seven-control revision [874dd34](https://github.com/brajesh31-dev/servo-foundry-ui/commit/874dd344a837d1fefa630afb02cb8c27d286cdc5) passed [GitHub Actions run 51835743852](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51835743852) at 1280/390/320px, thirty-eight local code-archive installations, strict declaration checks, Pages deployment, and both CodeQL job languages. |
+| Current verified live preview | **40 of 50**, all original and individually functional |
+| Additional draft concepts | Precision Split, Axis Mode Selector and Workbench Zoom are planned candidates; not counted as verified |
+| Hosted browser and deployment | Exact forty-control revision [764edec](https://github.com/brajesh31-dev/servo-foundry-ui/commit/764edeccb7e0bb23eadf4d951d37af7ca9605c40) passed [GitHub Actions run 51837379572](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51837379572) at 1280/390/320px, forty-one local code-archive installations, strict declaration checks, Pages deployment, and both CodeQL job languages. |
 | Current package release status | Development manifests are private; no public package or production release is asserted |
 
 The current gallery is a **verified functional development preview**, not a completed production release, full 50-control library, or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
@@ -87,6 +87,10 @@ This does not mean a normal form control is removed. Native semantic controls li
 | [Code Wheels](code-wheels/index.html) | `rf-code-wheels` | Fixed-length fictional digit sample | Independent physical wheels change actual fixed string with leading zeros. | [Guide](code-wheels/README.md) · [Script](code-wheels/code-wheels.js) |
 | [Privacy Shield](privacy-shield/index.html) | `rf-privacy-shield` | Local sample mask/reveal | Native password/text display switches without claiming security or authentication. | [Guide](privacy-shield/README.md) · [Script](privacy-shield/privacy-shield.js) |
 
+| [Tool Rack Gauge](tool-rack-gauge/index.html) | `rf-tool-rack-gauge` | Discrete rating | Native radio choices seat and illuminate the actual count of tool bays. | [Guide](tool-rack-gauge/README.md) · [Script](tool-rack-gauge/tool-rack-gauge.js) |
+| [Inspection Queue](inspection-queue/index.html) | `rf-inspection-queue` | Bounded pagination | Mechanical carriage tracks the page index; local consumer displays actual records. | [Guide](inspection-queue/README.md) · [Script](inspection-queue/inspection-queue.js) |
+| [Calibration Comparator](calibration-comparator/index.html) | `rf-calibration-comparator` | Independent sample comparison | Actual A/B native values control separate columns and exact signed difference. | [Guide](calibration-comparator/README.md) · [Script](calibration-comparator/calibration-comparator.js) |
+
 ### Interaction examples
 
 - **Iris Coupler**: press or keyboard-activate the exposed rotor. Watch the actual state become engaged. Press again to reverse. The switch's accessible checked state and `value` agree with the label and artwork.
@@ -127,6 +131,9 @@ This does not mean a normal form control is removed. Native semantic controls li
 - **Work Log**: enter multiple lines into the actual paper textarea. The form carries literal text and native validity; programmatic assignment preserves newline semantics.
 - **Code Wheels**: each native digit selector and its two mechanical buttons changes the actual fictional fixed-length label independently. Leading zeros remain; this is not authentication.
 - **Privacy Shield**: use invented sample text only. The shutter changes native masked/revealed input type, event and visual state, not security or encryption.
+- **Tool Rack Gauge**: choose a real radio value, including explicit zero. The cumulative physical tool bays reflect the selected count and native form value.
+- **Inspection Queue**: choose a bounded page by native control or keyboard; the sample list shows actual matching local records, including the shorter final page.
+- **Calibration Comparator**: adjust two independent fictional samples, including crossings and equality. Actual columns, signed difference and named form JSON agree.
 
 The [50-control roadmap](docs/ROADMAP.md) defines the remaining functional mechanisms, including capacity meters, dual range controls, searchable pickers, native form controls, timers, graph connections and state indicators. Proposed components are deliberately not installed, emitted from the registry or counted until implemented and verified.
 
@@ -200,6 +207,9 @@ Each current component has an actual local npm package manifest. The manifests a
 | Work Log | `@brajesh31-dev/servo-foundry-work-log` | `npm pack ./work-log --offline --ignore-scripts` |
 | Code Wheels | `@brajesh31-dev/servo-foundry-code-wheels` | `npm pack ./code-wheels --offline --ignore-scripts` |
 | Privacy Shield | `@brajesh31-dev/servo-foundry-privacy-shield` | `npm pack ./privacy-shield --offline --ignore-scripts` |
+| Tool Rack Gauge | `@brajesh31-dev/servo-foundry-tool-rack-gauge` | `npm pack ./tool-rack-gauge --offline --ignore-scripts` |
+| Inspection Queue | `@brajesh31-dev/servo-foundry-inspection-queue` | `npm pack ./inspection-queue --offline --ignore-scripts` |
+| Calibration Comparator | `@brajesh31-dev/servo-foundry-calibration-comparator` | `npm pack ./calibration-comparator --offline --ignore-scripts` |
 | Umbrella | `@brajesh31-dev/servo-foundry-ui` | `npm pack . --offline --ignore-scripts` |
 
 A packed tarball can be installed into a disposable offline consumer project with `npm install --offline --ignore-scripts /absolute/path/to/archive.tgz`. Check the actual archived paths and the browser entry point for the exact revision. The future publication target is code-only GitHub Packages and a GitHub release with checksums after quality gates. Public npm is not in scope; no `npm install` from an unverified registry URL is advertised. Code packages exclude the standalone hero illustration. Art and other media require separate provenance and license review even when original.
@@ -263,6 +273,7 @@ node tools/test-ninth-controls.cjs
 node tools/test-tenth-controls.cjs
 node tools/test-eleventh-controls.cjs
 node tools/test-twelfth-controls.cjs
+node tools/test-thirteenth-controls.cjs
 node tools/test-fifth-consumers.cjs
 node tools/test-sixth-consumers.cjs
 node tools/test-seventh-consumers.cjs
@@ -270,6 +281,7 @@ node tools/test-eighth-consumers.cjs
 node tools/test-ninth-consumers.cjs
 node tools/test-early-consumers.cjs
 node tools/test-tenth-consumers.cjs
+node tools/test-eleventh-consumers.cjs
 node tools/test-contract-fixtures.cjs
 node tools/verify-pack.cjs
 node tools/assemble-pages.cjs
