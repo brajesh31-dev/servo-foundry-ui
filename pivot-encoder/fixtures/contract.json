@@ -1,0 +1,45 @@
+{
+  "tag": "rf-pivot-encoder",
+  "purpose": "Anchored lattice and effective maximum",
+  "attributes": {
+    "min": "3",
+    "max": "18",
+    "step": "4",
+    "value": "7",
+    "name": "index"
+  },
+  "initial": {
+    "value": 7,
+    "min": 3,
+    "max": 15,
+    "step": 4
+  },
+  "steps": [
+    {
+      "set": {
+        "value": 17
+      },
+      "expect": {
+        "value": 15
+      },
+      "form": "15"
+    },
+    {
+      "set": {
+        "value": -99
+      },
+      "expect": {
+        "value": 3
+      },
+      "form": "3"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": 7
+      },
+      "form": "7"
+    }
+  ],
+  "programmaticEvents": 0
+}
