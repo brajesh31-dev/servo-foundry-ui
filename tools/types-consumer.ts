@@ -175,3 +175,24 @@ workNotes.value = 123;
 fictionalDigits.value = 127;
 // @ts-expect-error revealed is boolean only
 displayMask.revealed = "yes";
+
+const rating = document.createElement("rf-tool-rack-gauge");
+rating.max=5; rating.value=3; rating.addEventListener("change", e=>{ const v:number=e.detail.value;void v; });
+const pageSelector = document.createElement("rf-inspection-queue");
+pageSelector.pages=5; pageSelector.page=2; pageSelector.addEventListener("change",e=>{const total:number=e.detail.pages;void total;});
+const comparatorPair = document.createElement("rf-calibration-comparator");
+comparatorPair.value={a:15};const difference:number=comparatorPair.delta;void difference;
+const allotment = document.createElement("rf-precision-split");
+allotment.value={a:35};allotment.addEventListener("input",e=>{const total:number=e.detail.total;void total;});
+const axisChoice = document.createElement("rf-axis-mode-selector");
+axisChoice.options=[{id:"view",label:"Local view"}];axisChoice.value="view";
+const magnifier = document.createElement("rf-workbench-zoom");
+magnifier.value=200;magnifier.step=25;
+// @ts-expect-error rating value must be number
+rating.value="3";
+// @ts-expect-error comparator delta is read-only
+comparatorPair.delta=12;
+// @ts-expect-error split values are actual numbers
+allotment.value={a:"35"};
+// @ts-expect-error options need a label
+axisChoice.options=[{id:"bad"}];
