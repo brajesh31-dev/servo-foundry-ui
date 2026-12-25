@@ -1,0 +1,43 @@
+{
+  "tag": "rf-work-log",
+  "purpose": "Multiline literal normalization and bounded count, FormData actual text and restoration",
+  "attributes": {
+    "value": "Initial local note",
+    "name": "notes"
+  },
+  "initial": {
+    "value": "Initial local note"
+  },
+  "steps": [
+    {
+      "set": {
+        "value": "a\r\nb\rc"
+      },
+      "expect": {
+        "value": "a\nb\nc"
+      },
+      "form": "a\nb\nc"
+    },
+    {
+      "set": {
+        "maxLength": 3,
+        "value": "ab😀"
+      },
+      "expect": {
+        "value": "ab"
+      },
+      "form": "ab"
+    },
+    {
+      "set": {
+        "maxLength": 240
+      },
+      "reset": true,
+      "expect": {
+        "value": "Initial local note"
+      },
+      "form": "Initial local note"
+    }
+  ],
+  "programmaticEvents": 0
+}
