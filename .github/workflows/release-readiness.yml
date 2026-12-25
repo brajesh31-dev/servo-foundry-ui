@@ -1,0 +1,56 @@
+name: Prepare verified code-only release archives
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Exact intended semantic version
+        required: true
+        type: string
+      expected_sha:
+        description: Full verified main commit SHA
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: servo-foundry-release-readiness
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Refuse incomplete, mismatched or unverified source
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+          VERSION: ${{ inputs.version }}
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$EXPECTED_SHA" =~ ^[a-f0-9]{40}$ ]]
+          [[ "$(git rev-parse HEAD)" == "$EXPECTED_SHA" ]]
+          [[ "$GITHUB_SHA" == "$EXPECTED_SHA" ]]
+          node tools/release-preflight.cjs "$VERSION"
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/pages.yml/runs?head_sha=$EXPECTED_SHA&status=success" --jq '.workflow_runs[].head_sha' | grep -Fx "$EXPECTED_SHA" >/dev/null
+      - name: Validate local docs, registry and isolated release archives
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          node tools/verify-site.cjs
+          node tools/verify-doc-links.cjs
+          node tools/build-release-archives.cjs "$VERSION" "$RUNNER_TEMP/servo-release"
+      - name: Preserve code-only archive receipt for review
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: verified-servo-code-release
+          if-no-files-found: error
+          retention-days: 14
+          path: |
+            ${{ runner.temp }}/servo-release/archives/*.tgz
+            ${{ runner.temp }}/servo-release/receipt.json
