@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-inspection-queue",
+  "version": "0.0.1",
+  "private": true,
+  "description": "A page carriage and named native buttons select a real bounded page index and local item slice.",
+  "license": "MIT",
+  "main": "inspection-queue.js",
+  "files": [
+    "inspection-queue.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
