@@ -1,0 +1,43 @@
+{
+  "tag": "rf-reset-coil",
+  "purpose": "Command state remains silent under programmatic label/disabled/reset; no request is fabricated",
+  "attributes": {
+    "label": "Local reset"
+  },
+  "initial": {
+    "label": "Local reset",
+    "requestCount": 0,
+    "disabled": false
+  },
+  "steps": [
+    {
+      "set": {
+        "label": "  Another local request  ",
+        "disabled": true
+      },
+      "expect": {
+        "label": "Another local request",
+        "requestCount": 0,
+        "disabled": true
+      }
+    },
+    {
+      "set": {
+        "label": "",
+        "disabled": false
+      },
+      "expect": {
+        "label": "Request reset",
+        "requestCount": 0
+      }
+    },
+    {
+      "reset": true,
+      "expect": {
+        "requestCount": 0,
+        "disabled": false
+      }
+    }
+  ],
+  "programmaticEvents": 0
+}
