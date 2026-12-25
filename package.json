@@ -24,7 +24,10 @@
     "core-relay",
     "battery-stack",
     "twin-tolerances",
-    "diagnostic-rack"
+    "diagnostic-rack",
+    "fault-flag",
+    "optical-tray",
+    "precision-cradle"
   ],
   "exports": {
     "./iris-coupler": "./iris-coupler/iris-coupler.js",
@@ -39,7 +42,10 @@
     "./core-relay": "./core-relay/core-relay.js",
     "./battery-stack": "./battery-stack/battery-stack.js",
     "./twin-tolerances": "./twin-tolerances/twin-tolerances.js",
-    "./diagnostic-rack": "./diagnostic-rack/diagnostic-rack.js"
+    "./diagnostic-rack": "./diagnostic-rack/diagnostic-rack.js",
+    "./fault-flag": "./fault-flag/fault-flag.js",
+    "./optical-tray": "./optical-tray/optical-tray.js",
+    "./precision-cradle": "./precision-cradle/precision-cradle.js"
   },
   "scripts": {
     "test": "node tools/test-controls.cjs",
