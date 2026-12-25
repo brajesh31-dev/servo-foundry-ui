@@ -1,0 +1,7 @@
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),registry=JSON.parse(fs.readFileSync(path.join(root,'registry.json'),'utf8'));
+assert.equal(registry.targetComponents,50);assert.equal(new Set(registry.components.map(x=>x.slug)).size,registry.components.length);assert.equal(new Set(registry.components.map(x=>x.tag)).size,registry.components.length);
+for(const entry of registry.components){assert.match(entry.slug,/^[a-z0-9]+(?:-[a-z0-9]+)*$/);for(const key of ['entry','demo','docs'])assert.ok(fs.statSync(path.join(root,entry[key])).isFile());const manifest=JSON.parse(fs.readFileSync(path.join(root,entry.slug,'package.json'),'utf8'));assert.equal(manifest.private,true);assert.equal(manifest.main,entry.slug+'.js');}
+const index=fs.readFileSync(path.join(root,'index.html'),'utf8');for(const entry of registry.components){assert.ok(index.includes('<'+entry.tag));assert.ok(index.includes('src="'+entry.entry+'"'));}
+if(process.argv[2]){const dest=path.resolve(root,process.argv[2]);for(const name of ['index.html','gallery.css','gallery.js','registry.json','LICENSE','NOTICE.md'])assert.ok(fs.statSync(path.join(dest,name)).isFile());for(const entry of registry.components)for(const key of ['entry','demo','docs'])assert.ok(fs.statSync(path.join(dest,entry[key])).isFile());}
+console.log('Source and optional Pages artifact: '+registry.components.length+' real preview entries, target '+registry.targetComponents);
