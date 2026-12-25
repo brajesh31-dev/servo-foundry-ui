@@ -1,0 +1,53 @@
+{
+  "tag": "rf-workcell-banner",
+  "purpose": "App-owned nonmodal notice literal text, kind fallback and persistent state, no automatic dismissal event",
+  "attributes": {
+    "open": "",
+    "kind": "info",
+    "message": "Local notice"
+  },
+  "initial": {
+    "open": true,
+    "kind": "info",
+    "message": "Local notice",
+    "dismissible": true
+  },
+  "eventTypes": [
+    "dismiss"
+  ],
+  "steps": [
+    {
+      "set": {
+        "kind": "warning",
+        "message": "<img src=x>",
+        "dismissible": false
+      },
+      "expect": {
+        "open": true,
+        "kind": "warning",
+        "message": "<img src=x>",
+        "dismissible": false
+      }
+    },
+    {
+      "set": {
+        "kind": "unknown",
+        "open": false
+      },
+      "expect": {
+        "open": false,
+        "kind": "info"
+      }
+    },
+    {
+      "reset": true,
+      "expect": {
+        "open": true,
+        "kind": "info",
+        "message": "Local notice",
+        "dismissible": true
+      }
+    }
+  ],
+  "programmaticEvents": 0
+}
