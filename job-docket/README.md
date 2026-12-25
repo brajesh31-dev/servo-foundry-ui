@@ -1,6 +1,6 @@
 # Job Docket · RF-22
 
-[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/job-docket/) · [Catalogue](../README.md)
+[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/job-docket/) · [Catalogue](../README.md) · [Making of](MAKING-OF.md) · [Typed contract](types.d.ts) · [Consumer example](examples/consumer.html) · [Verification notes](TESTING.md)
 
 Four fictional task rows contain native checkboxes represented by mechanical stamp plates. Each actual checked state rotates its plate and reveals a checkmark and completion light. A real progress indicator follows the selected count. The checklist is browser-local sample data, not proof that a particular real inspection, repair or safety check has been completed.
 
