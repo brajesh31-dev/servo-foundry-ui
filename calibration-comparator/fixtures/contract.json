@@ -1,0 +1,59 @@
+{
+  "tag": "rf-calibration-comparator",
+  "purpose": "Independent abstract local samples can cross and equal, actual signed difference and form",
+  "attributes": {
+    "min": "-20",
+    "max": "120",
+    "step": "5",
+    "a": "35",
+    "b": "60",
+    "name": "samples"
+  },
+  "initial": {
+    "value": {
+      "a": 35,
+      "b": 60
+    },
+    "delta": 25
+  },
+  "steps": [
+    {
+      "set": {
+        "a": 65
+      },
+      "expect": {
+        "value": {
+          "a": 65,
+          "b": 60
+        },
+        "delta": -5
+      },
+      "form": "{\"a\":65,\"b\":60}"
+    },
+    {
+      "set": {
+        "b": 65
+      },
+      "expect": {
+        "value": {
+          "a": 65,
+          "b": 65
+        },
+        "delta": 0
+      },
+      "form": "{\"a\":65,\"b\":65}"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": {
+          "a": 35,
+          "b": 60
+        },
+        "delta": 25
+      },
+      "form": "{\"a\":35,\"b\":60}"
+    }
+  ],
+  "programmaticEvents": 0
+}
