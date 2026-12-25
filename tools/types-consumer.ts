@@ -143,3 +143,19 @@ comparison.value = "45";
 anglePair.value = {lower:"-30"};
 // @ts-expect-error committed logical edge requires both endpoint IDs
 localGraph.value = [{from:"blue"}];
+
+const sampleTrace = document.createElement("rf-torque-trace");
+sampleTrace.samples = [0,10,20] as const; sampleTrace.index = 1;
+sampleTrace.addEventListener("change", e => { const selected: number = e.detail.value; void selected; });
+const commandCassette = document.createElement("rf-control-tray");
+commandCassette.commands = [{id:"draft",label:"Local draft"}] as const;
+commandCassette.addEventListener("command", e => { const chosen: string = e.detail.id; void chosen; });
+const disclosureHood = document.createElement("rf-vent-hood");
+disclosureHood.label = "Inspection note"; disclosureHood.open = true;
+disclosureHood.addEventListener("toggle", e => { const shown: boolean = e.detail.open; void shown; });
+// @ts-expect-error chart sample array must contain numbers
+sampleTrace.samples = ["0"];
+// @ts-expect-error command label is required
+commandCassette.commands = [{id:"x"}];
+// @ts-expect-error disclosure state is boolean
+disclosureHood.open = "yes";
