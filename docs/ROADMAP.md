@@ -1,0 +1,58 @@
+# Servo Foundry UI — 50-control implementation roadmap
+
+The fixed target is 50 real independent controls. Four currently have verified source previews; three are design candidates and the rest are proposed concepts. Do not count a proposal, theme variant, test fixture or illustration as a shipped control. Names may be refined to preserve originality, but the target stays 50.
+
+| # | Control | Actual UI function | Mechanical interaction | State |
+|--:|---|---|---|---|
+| 1 | Iris Coupler | Boolean switch | Press the central rotor; jaws engage or release the bearing. | Verified preview |
+| 2 | Optic Gantry | Single range | The optical carriage travels along a lead-screw rail. | Verified preview |
+| 3 | Tool Dock | Multi-select | Seat and lift distinct modules into their own physical sockets. | Verified preview |
+| 4 | Bench Assembly | Controlled progress | The robot gains distinct parts as the supplied value advances. | Verified preview |
+| 5 | Gear Ratio | Single-choice radio | A selector fork engages one of three counter-rotating gear pairs. | Draft, unverified |
+| 6 | Servo Trim | XY vector input | A central gimbal knob traces exact signed offsets. | Draft, unverified |
+| 7 | Pivot Encoder | Bounded integer stepper | Index detents turn a physical rotor; keyboard tabs allow single-step changes. | Draft, unverified |
+| 8 | Service Guard | Deliberate hold-to-confirm | Raise transparent safety cover, hold latch, commit only after threshold; short hold cancels. | Proposed |
+| 9 | Module Conveyor | Sortable list | Drag physical module between marked assembly positions, keyboard reorder, invalid drop returns. | Proposed |
+| 10 | Core Relay | Agent status | Original service robot changes eye, tool and pose with idle, working, error or ready supplied by app. | Proposed |
+| 11 | Battery Stack | Bounded capacity meter | Industrial cells light according to real remaining capacity; no hidden auto-progress. | Proposed |
+| 12 | Twin Tolerances | Dual range | A dial caliper's two jaws represent ordered lower/upper limits. | Proposed |
+| 13 | Diagnostic Rack | Searchable combobox | Inspection sample plates slide out for matching text; select one plate by keyboard or touch. | Proposed |
+| 14 | Fault Flag | Dismissible alert | A red fault pennant rises on error and retracts only on dismissal. | Proposed |
+| 15 | Optical Tray | File attachment | Local sample document enters a transparent receiving tray, actual selected file name and removal. | Proposed |
+| 16 | Precision Cradle | Drag/drop target | Transfer a sample part from an available bay to the inspection cradle; reject unsupported item. | Proposed |
+| 17 | Service Folio | Accordion | A robot tool case unfolds real slotted content panels through independent hinges. | Proposed |
+| 18 | Workcell Selector | Tabs | A rotating workbench presents one station and corresponding panel, focus remains correct. | Proposed |
+| 19 | Torque Limit | Threshold control | Knurled safety stop moves alongside an engraved target; app reads actual value. | Proposed |
+| 20 | Reset Coil | Reset command | A spring-loaded recoil key returns the related local state only when activated. | Proposed |
+| 21 | Repair History | Undo/redo pair | Separate return/forward ratchets restore committed local history, boundaries disabled. | Proposed |
+| 22 | Job Docket | Task checklist | Robot work orders are represented by paperless mechanical completion tabs; select/unselect. | Proposed |
+| 23 | Paint Cartridge | Color input | Swivel a paint swatch drum, chosen color appears on a real sample plate. | Proposed |
+| 24 | Serial Stamp | Text input | Type a fictional serial into an engraved nameplate, with live character limit. | Proposed |
+| 25 | Tool Tagger | Tag input | Label tiles slide into individual rack slots; add unique tags/remove selected. | Proposed |
+| 26 | Shift Drum | Date picker | Rotate separate date drums, select an actual date with unavailable days marked. | Proposed |
+| 27 | Maintenance Clock | Time picker | A servo clock has linked hour/minute discs, selecting real time on the clock face. | Proposed |
+| 28 | Inspection Timer | Timer | Set marked mechanical countdown; actual elapsed/remaining time moves hand, pause/reset. | Proposed |
+| 29 | Lens Calibration | Image comparison | Move physical lens carriage across same registered original sample pair, actual coverage split. | Proposed |
+| 30 | Joint Envelope | Two-axis range bounds | Set shoulder and wrist limits with two independent labelled angular stops; actual values. | Proposed |
+| 31 | Routing Matrix | Connection editor | Join a named source port to a destination; committed graph edges and explicit disconnect. | Proposed |
+| 32 | Torque Trace | Chart cursor | Move a carriage along actual data points and reveal values using labels, not only color. | Proposed |
+| 33 | Control Tray | Command menu | Pull a physical drawer holding real selectable application actions; closing restores focus. | Proposed |
+| 34 | Vent Hood | Disclosure | Lift the instrument's inspection panel to expose actual content; close returns focus. | Proposed |
+| 35 | Work Log | Multiline text editor | A reusable industrial note plate expands to accept multiple lines and retains literal text. | Proposed |
+| 36 | Code Wheels | Sample OTP input | Six original numbered wheel positions collect a fictional demonstration code, never real secrets. | Proposed |
+| 37 | Privacy Shield | Toggle visibility | Slide a metal shield across a local sample text field; actual masked/revealed state. | Proposed |
+| 38 | Tool Rack Gauge | Rating | Five physical tool sockets lock through selected count; keyboard radio semantics. | Proposed |
+| 39 | Inspection Queue | Bounded pagination | Turn a carousel of inspection tray pages; one page at a time, correct first/last limits. | Proposed |
+| 40 | Calibration Comparator | Numeric comparison | Adjust a sample under matched optical heads; actual two sample values and delta. | Proposed |
+| 41 | Precision Split | Allocation | Move a sliding separator between two reservoirs of fictional resources; complementary ratio values. | Proposed |
+| 42 | Axis Mode Selector | Select menu | A physical keyed selector rotates to the chosen option, supporting native keyboard and unavailable options. | Proposed |
+| 43 | Workbench Zoom | Magnification | Drag a modeled lens over a fictional printed circuit and set magnification with native keys; no network. | Proposed |
+| 44 | Sensor Wake | Indeterminate loader | A scanner sweeps across the specimen while an actual app busy property is true; stops instantly when false. | Proposed |
+| 45 | Tray Transfer | Transfer list | Select individual parts and transfer between two bins with real available/selected sets. | Proposed |
+| 46 | Blueprint Navigator | Pan and zoom coordinate control | A mechanical viewfinder slides across blueprint pan coordinates, zoom is a separate value. | Proposed |
+| 47 | Rack Position | Grid selection | Choose a particular visible rack slot with directional focus and selection; exact row/column. | Proposed |
+| 48 | Mode Memory | Preset selector | Slide numbered preset blocks into a selector, preserve actual selected preset ID. | Proposed |
+| 49 | Workcell Banner | Non-modal toast | A mechanical status flag pops from a slot on supplied notice and can be dismissed. | Proposed |
+| 50 | Sample Purge | Reversible clear | Empty a local sample tray only on an explicit deliberate gesture, offer actual undo of cleared items. | Proposed |
+
+The appearance is original vector mechanics first, with a later selective registered-render pass only if valuable. Each control requires distinct semantic functionality, testable state, independent instances, an accessible hit target, documented events and attributes, reduced-motion behavior, relevant touch/keyboard scenarios and real hosted checks. Confirmations are browser-local prototypes; never connect these controls to real machinery or sensitive operations without an actual safe application integration.
