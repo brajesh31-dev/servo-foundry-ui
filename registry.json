@@ -1,7 +1,7 @@
 {
   "name": "Servo Foundry UI",
   "targetComponents": 50,
-  "status": "development-preview-verified",
+  "status": "development-preview-mixed-verification",
   "components": [
     {
       "slug": "iris-coupler",
@@ -475,6 +475,39 @@
       "demo": "workbench-zoom/index.html",
       "docs": "workbench-zoom/README.md",
       "verification": "verified-in-fourteenth-source-preview"
+    },
+    {
+      "slug": "sensor-wake",
+      "tag": "rf-sensor-wake",
+      "name": "Sensor Wake",
+      "function": "indeterminate busy status",
+      "description": "Application-owned busy state moves the wake ring and exposes native indeterminate progress only while active.",
+      "entry": "sensor-wake/sensor-wake.js",
+      "demo": "sensor-wake/index.html",
+      "docs": "sensor-wake/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "tray-transfer",
+      "tag": "rf-tray-transfer",
+      "name": "Tray Transfer",
+      "function": "dual-list set editor",
+      "description": "Native multiple selections transfer actual named local items between complementary available and selected sets.",
+      "entry": "tray-transfer/tray-transfer.js",
+      "demo": "tray-transfer/index.html",
+      "docs": "tray-transfer/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "blueprint-navigator",
+      "tag": "rf-blueprint-navigator",
+      "name": "Blueprint Navigator",
+      "function": "pan and zoom viewport",
+      "description": "Actual native coordinates and pointer pan move an original clipped abstract print at the selected zoom.",
+      "entry": "blueprint-navigator/blueprint-navigator.js",
+      "demo": "blueprint-navigator/index.html",
+      "docs": "blueprint-navigator/README.md",
+      "verification": "pending-hosted-browser"
     }
   ],
   "verifiedPreviewCount": 43,
