@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Module Conveyor consumer | Servo Foundry UI</title><link rel="stylesheet" href="../demo.css"><script defer src="../module-conveyor.js"></script><style>output{display:block;overflow-wrap:anywhere;margin:6px 0}fieldset{min-width:0;padding:8px;border:1px solid #93a09a}.actions button{max-width:100%;overflow-wrap:anywhere}h1{overflow-wrap:anywhere;max-width:100%}output{display:block;max-width:100%;overflow-wrap:anywhere;white-space:normal}button{max-width:100%;overflow-wrap:anywhere;white-space:normal}fieldset{min-width:0}</style></head><body><main><p class="kicker">SERVO FOUNDRY / CONSUMER EXAMPLE</p><h1>Module Conveyor</h1><p>Reorder four fictional modules, then inspect the real named form field. A draft is not yet a committed order.</p>
+<form id="form"><fieldset id="fields"><legend>Local sequence</legend><section><rf-module-conveyor name="sequence" id="conveyor" value="servo,optics,logic,coupler"></rf-module-conveyor></section></fieldset>
+<div class="actions"><button type="button" id="read">Read FormData</button><button type="button" id="preset">Apply preset</button><button type="button" id="toggle">Toggle fieldset</button><button type="reset">Reset form</button></div></form><output id="out" aria-live="polite"></output><p><a href="../index.html">Standalone demonstration</a></p></main><script>
+document.addEventListener('DOMContentLoaded',()=>{
+const f=document.querySelector('#form'), fields=document.querySelector('#fields'), c=document.querySelector('#conveyor'), out=document.querySelector('#out');let history=[];
+function show(){out.textContent=JSON.stringify({committed:c.value,form:new FormData(f).get('sequence'),events:history});}
+for(const type of ['input','change'])c.addEventListener(type,e=>{history=[...history.slice(-5),{type,value:e.detail.value}];show()});
+document.querySelector('#read').onclick=show;
+document.querySelector('#preset').onclick=()=>{c.value=['logic','coupler','servo','optics'];show()};
+document.querySelector('#toggle').onclick=()=>{fields.disabled=!fields.disabled;show()};
+f.addEventListener('reset',()=>setTimeout(()=>{history=[];show()},0));
+show();
+});
+</script></body></html>
