@@ -41,6 +41,12 @@
     "work-log/types.d.ts",
     "code-wheels/types.d.ts",
     "privacy-shield/types.d.ts",
+    "tool-rack-gauge/types.d.ts",
+    "inspection-queue/types.d.ts",
+    "calibration-comparator/types.d.ts",
+    "precision-split/types.d.ts",
+    "axis-mode-selector/types.d.ts",
+    "workbench-zoom/types.d.ts",
     "tools/types-consumer.ts"
   ]
 }
