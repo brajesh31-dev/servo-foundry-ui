@@ -1,0 +1,46 @@
+{
+  "tag": "rf-battery-stack",
+  "purpose": "Independent application-owned numeric capacity, bound and low-threshold normalization",
+  "attributes": {
+    "max": "100",
+    "value": "65",
+    "low": "0.2"
+  },
+  "initial": {
+    "max": 100,
+    "value": 65,
+    "low": 0.2
+  },
+  "steps": [
+    {
+      "set": {
+        "value": 150
+      },
+      "expect": {
+        "value": 100
+      }
+    },
+    {
+      "set": {
+        "max": 40,
+        "low": 2
+      },
+      "expect": {
+        "max": 40,
+        "value": 40,
+        "low": 1
+      }
+    },
+    {
+      "set": {
+        "max": 100,
+        "low": 0.2
+      },
+      "reset": true,
+      "expect": {
+        "value": 65
+      }
+    }
+  ],
+  "programmaticEvents": 0
+}
