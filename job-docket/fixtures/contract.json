@@ -1,0 +1,59 @@
+{
+  "tag": "rf-job-docket",
+  "purpose": "Canonical repeated selected checklist IDs ordered by actual task catalog, unknown/duplicate omission, form reset",
+  "attributes": {
+    "value": "inspect,file",
+    "name": "task"
+  },
+  "initial": {
+    "value": [
+      "inspect",
+      "file"
+    ]
+  },
+  "steps": [
+    {
+      "set": {
+        "value": [
+          "file",
+          "label",
+          "label",
+          "invalid"
+        ]
+      },
+      "expect": {
+        "value": [
+          "label",
+          "file"
+        ]
+      },
+      "formAll": [
+        "label",
+        "file"
+      ]
+    },
+    {
+      "set": {
+        "value": []
+      },
+      "expect": {
+        "value": []
+      },
+      "formAll": []
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": [
+          "inspect",
+          "file"
+        ]
+      },
+      "formAll": [
+        "inspect",
+        "file"
+      ]
+    }
+  ],
+  "programmaticEvents": 0
+}
