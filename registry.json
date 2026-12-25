@@ -1,7 +1,7 @@
 {
   "name": "Servo Foundry UI",
   "targetComponents": 50,
-  "status": "development-preview-verified",
+  "status": "development-preview-mixed-verification",
   "components": [
     {
       "slug": "iris-coupler",
@@ -376,6 +376,39 @@
       "demo": "vent-hood/index.html",
       "docs": "vent-hood/README.md",
       "verification": "verified-in-eleventh-source-preview"
+    },
+    {
+      "slug": "work-log",
+      "tag": "rf-work-log",
+      "name": "Work Log",
+      "function": "multiline text field",
+      "description": "A paper roll is the actual editable native textarea; line breaks and literal text remain form state.",
+      "entry": "work-log/work-log.js",
+      "demo": "work-log/index.html",
+      "docs": "work-log/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "code-wheels",
+      "tag": "rf-code-wheels",
+      "name": "Code Wheels",
+      "function": "fixed-length digit sample",
+      "description": "Each mechanical drum has a real native digit selector and independent increment/decrement buttons.",
+      "entry": "code-wheels/code-wheels.js",
+      "demo": "code-wheels/index.html",
+      "docs": "code-wheels/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "privacy-shield",
+      "tag": "rf-privacy-shield",
+      "name": "Privacy Shield",
+      "function": "local mask/reveal",
+      "description": "The shutter button changes the actual native sample input type without treating the display as security.",
+      "entry": "privacy-shield/privacy-shield.js",
+      "demo": "privacy-shield/index.html",
+      "docs": "privacy-shield/README.md",
+      "verification": "pending-hosted-browser"
     }
   ],
   "verifiedPreviewCount": 34,
