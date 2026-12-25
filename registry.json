@@ -12,7 +12,7 @@
       "entry": "iris-coupler/iris-coupler.js",
       "demo": "iris-coupler/index.html",
       "docs": "iris-coupler/README.md",
-      "verification": "verified-in-initial-source-preview"
+      "verification": "verified-in-second-source-preview"
     },
     {
       "slug": "optic-gantry",
@@ -23,7 +23,7 @@
       "entry": "optic-gantry/optic-gantry.js",
       "demo": "optic-gantry/index.html",
       "docs": "optic-gantry/README.md",
-      "verification": "verified-in-initial-source-preview"
+      "verification": "verified-in-second-source-preview"
     },
     {
       "slug": "tool-dock",
@@ -34,7 +34,7 @@
       "entry": "tool-dock/tool-dock.js",
       "demo": "tool-dock/index.html",
       "docs": "tool-dock/README.md",
-      "verification": "verified-in-initial-source-preview"
+      "verification": "verified-in-second-source-preview"
     },
     {
       "slug": "bench-assembly",
@@ -45,7 +45,7 @@
       "entry": "bench-assembly/bench-assembly.js",
       "demo": "bench-assembly/index.html",
       "docs": "bench-assembly/README.md",
-      "verification": "verified-in-initial-source-preview"
+      "verification": "verified-in-second-source-preview"
     },
     {
       "slug": "gear-ratio",
@@ -56,7 +56,7 @@
       "entry": "gear-ratio/gear-ratio.js",
       "demo": "gear-ratio/index.html",
       "docs": "gear-ratio/README.md",
-      "verification": "pending-hosted-browser"
+      "verification": "verified-in-second-source-preview"
     },
     {
       "slug": "servo-trim",
@@ -67,7 +67,7 @@
       "entry": "servo-trim/servo-trim.js",
       "demo": "servo-trim/index.html",
       "docs": "servo-trim/README.md",
-      "verification": "pending-hosted-browser"
+      "verification": "verified-in-second-source-preview"
     },
     {
       "slug": "pivot-encoder",
@@ -78,18 +78,51 @@
       "entry": "pivot-encoder/pivot-encoder.js",
       "demo": "pivot-encoder/index.html",
       "docs": "pivot-encoder/README.md",
+      "verification": "verified-in-second-source-preview"
+    },
+    {
+      "slug": "service-guard",
+      "tag": "rf-service-guard",
+      "name": "Service Guard",
+      "function": "two-stage sample confirmation",
+      "description": "Open the protective cover and hold the recessed actuator; completion or explicit review confirms only a fictional digital sample.",
+      "entry": "service-guard/service-guard.js",
+      "demo": "service-guard/index.html",
+      "docs": "service-guard/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "module-conveyor",
+      "tag": "rf-module-conveyor",
+      "name": "Module Conveyor",
+      "function": "ordered array / reorder",
+      "description": "Physical optics, servo, logic and coupler pucks move along a four-slot rail; the committed array changes only when placed.",
+      "entry": "module-conveyor/module-conveyor.js",
+      "demo": "module-conveyor/index.html",
+      "docs": "module-conveyor/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "core-relay",
+      "tag": "rf-core-relay",
+      "name": "Core Relay",
+      "function": "application status display",
+      "description": "The service bot changes its arm, face and indicator pose only from externally supplied idle, working, error or ready state.",
+      "entry": "core-relay/core-relay.js",
+      "demo": "core-relay/index.html",
+      "docs": "core-relay/README.md",
       "verification": "pending-hosted-browser"
     }
   ],
-  "verifiedPreviewCount": 4,
+  "verifiedPreviewCount": 7,
   "verificationEvidence": {
-    "commit": "9ab1d1720434ccf9f6bc973091e1389d5aa75004",
-    "pagesRun": 51817183917,
+    "commit": "e4597398fcda3d0246e2e5d426ed7a6429208b79",
+    "pagesRun": 51819652920,
     "browserWidths": [
       1280,
       390,
       320
     ],
-    "note": "Historical verified exact initial preview; new commits need their own checks."
+    "note": "Historical exact evidence for seven preview controls; new commits need their own checks."
   }
 }
