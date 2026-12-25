@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-lens-calibration",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Move a lens carriage across two original registered specimens; the actual split reveals the aligned sample.",
+  "license": "MIT",
+  "main": "lens-calibration.js",
+  "files": [
+    "lens-calibration.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
