@@ -47,9 +47,9 @@ The fixed target is 50 real independent controls. Twenty-five have verified sour
 | 41 | Precision Split | Allocation | Move a sliding separator between two reservoirs of fictional resources; complementary ratio values. | Verified preview |
 | 42 | Axis Mode Selector | Select menu | A physical keyed selector rotates to the chosen option, supporting native keyboard and unavailable options. | Verified preview |
 | 43 | Workbench Zoom | Magnification | Drag a modeled lens over a fictional printed circuit and set magnification with native keys; no network. | Verified preview |
-| 44 | Sensor Wake | Indeterminate loader | A scanner sweeps across the specimen while an actual app busy property is true; stops instantly when false. | Proposed |
-| 45 | Tray Transfer | Transfer list | Select individual parts and transfer between two bins with real available/selected sets. | Proposed |
-| 46 | Blueprint Navigator | Pan and zoom coordinate control | A mechanical viewfinder slides across blueprint pan coordinates, zoom is a separate value. | Proposed |
+| 44 | Sensor Wake | Indeterminate loader | A scanner sweeps across the specimen while an actual app busy property is true; stops instantly when false. | Verified preview |
+| 45 | Tray Transfer | Transfer list | Select individual parts and transfer between two bins with real available/selected sets. | Verified preview |
+| 46 | Blueprint Navigator | Pan and zoom coordinate control | A mechanical viewfinder slides across blueprint pan coordinates, zoom is a separate value. | Verified preview |
 | 47 | Rack Position | Grid selection | Choose a particular visible rack slot with directional focus and selection; exact row/column. | Proposed |
 | 48 | Mode Memory | Preset selector | Slide numbered preset blocks into a selector, preserve actual selected preset ID. | Proposed |
 | 49 | Workcell Banner | Non-modal toast | A mechanical status flag pops from a slot on supplied notice and can be dismissed. | Proposed |
