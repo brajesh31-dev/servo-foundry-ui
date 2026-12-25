@@ -28,9 +28,9 @@
 | --- | --- |
 | Repository | Public GitHub repository under `brajesh31-dev`, default branch `main` |
 | Scope | **50 independently useful controls**, fixed once from requested 30–300 range |
-| Current verified live preview | **4**, all original and individually functional |
-| Additional draft concepts | Gear Ratio, Servo Trim, Pivot Encoder; not counted as verified |
-| Hosted browser and deployment | Initial exact revision [9ab1d17](https://github.com/brajesh31-dev/servo-foundry-ui/commit/9ab1d1720434ccf9f6bc973091e1389d5aa75004) passed [GitHub Actions run 51817183917](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51817183917). All four live controls were then spot-checked directly. |
+| Current verified live preview | **10 of 50**, all original and individually functional |
+| Additional draft concepts | Battery Stack, Twin Tolerances, Diagnostic Rack are being designed; not counted as verified |
+| Hosted browser and deployment | Exact ten-control revision [0461944](https://github.com/brajesh31-dev/servo-foundry-ui/commit/0461944e18353dfd604482cb450fff173bcc6c72) passed [GitHub Actions run 51821002171](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51821002171) at 1280/390/320px, eleven local code-archive installations and Pages deployment; all three new interactions were spot-checked live. |
 | Current package release status | Development manifests are private; no public package or production release is asserted |
 
 The current gallery is a **verified functional development preview**, not a completed production release, full 50-control library, or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
@@ -49,6 +49,12 @@ This does not mean a normal form control is removed. Native semantic controls li
 | [Optic Gantry](optic-gantry/index.html) | `rf-optic` | 0–100 range | The illuminated optical carriage follows the actual position along an etched screw rail. | [Guide](optic-gantry/README.md) · [Script](optic-gantry/optic-gantry.js) |
 | [Tool Dock](tool-dock/index.html) | `rf-dock` | Multiple selection | Four separate tool modules descend into physical sockets as selected, with count and names. | [Guide](tool-dock/README.md) · [Script](tool-dock/tool-dock.js) |
 | [Bench Assembly](bench-assembly/index.html) | `rf-assembly` | Controlled progress | Distinct base, left arm, right arm and optic head attach at real progress thresholds. | [Guide](bench-assembly/README.md) · [Script](bench-assembly/bench-assembly.js) |
+| [Gear Ratio](gear-ratio/index.html) | `rf-gear-ratio` | Single-choice radio | Three real selector choices move distinct meshing gear pairs. | [Guide](gear-ratio/README.md) · [Script](gear-ratio/gear-ratio.js) |
+| [Servo Trim](servo-trim/index.html) | `rf-servo-trim` | XY vector input | Gimbal motion tracks two signed native axis inputs. | [Guide](servo-trim/README.md) · [Script](servo-trim/servo-trim.js) |
+| [Pivot Encoder](pivot-encoder/index.html) | `rf-pivot-encoder` | Bounded integer stepper | Detented rotor, number field and increment buttons share one bounded value. | [Guide](pivot-encoder/README.md) · [Script](pivot-encoder/pivot-encoder.js) |
+| [Service Guard](service-guard/index.html) | `rf-service-guard` | Two-stage local confirmation | Cover opens, recessed actuator holds or the explicit review confirms a fictional sample. | [Guide](service-guard/README.md) · [Script](service-guard/service-guard.js) |
+| [Module Conveyor](module-conveyor/index.html) | `rf-module-conveyor` | Ordered array reorder | Modules travel across the rail in a reversible draft before placement commits the order. | [Guide](module-conveyor/README.md) · [Script](module-conveyor/module-conveyor.js) |
+| [Core Relay](core-relay/index.html) | `rf-core-relay` | Application-controlled status | Service robot pose and indicator change with supplied idle, working, error or ready state. | [Guide](core-relay/README.md) · [Script](core-relay/core-relay.js) |
 
 ### Interaction examples
 
@@ -57,7 +63,14 @@ This does not mean a normal form control is removed. Native semantic controls li
 - **Tool Dock**: select Sensor and Clamp to seat two independent modules. Uncheck just Sensor using Space; Clamp stays selected. The returned value is a fresh ordered array of selected IDs.
 - **Bench Assembly**: the gallery's local sample build exposes Run/Pause, Advance stage and Reset. The indicator itself follows externally set progress, revealing mechanically separate robot parts at 25/50/75/100. It is not a clickable progressbar or remote job simulator disguised as a backend.
 
-The [50-control roadmap](docs/ROADMAP.md) defines the remaining functional mechanisms. This includes a true segmented gearbox selector, two-axis gimbal, bounded detent encoder, reorderable physical rails, native form controls, timers, graph connections and state indicators. Proposed components are deliberately not installed, emitted from the registry or counted until implemented and verified.
+- **Gear Ratio**: select reduction, direct or overdrive; the selected gear pair rotates in the appropriate directions and the radio selection stays authoritative.
+- **Servo Trim**: move the gimbal with a pointer or its two native axis sliders; reset to the actual center.
+- **Pivot Encoder**: turn the detent control or enter an integer; previous/next buttons reach the same bounded state.
+- **Service Guard**: open the cover, hold the actuator or use the explicit review path. Releasing early, closing, disabling or losing focus cancels the incomplete hold. This is only a fictional digital sample.
+- **Module Conveyor**: pick up the optics module, move to the next position with arrows or drag, and place it to commit. Escape abandons the draft.
+- **Core Relay**: choose an application-supplied status in the sample consumer. The relay accurately displays error or ready rather than claiming any external work.
+
+The [50-control roadmap](docs/ROADMAP.md) defines the remaining functional mechanisms, including capacity meters, dual range controls, searchable pickers, native form controls, timers, graph connections and state indicators. Proposed components are deliberately not installed, emitted from the registry or counted until implemented and verified.
 
 ## Design and motion language
 
@@ -96,6 +109,12 @@ Each current component has an actual local npm package manifest. The manifests a
 | Optic Gantry | `@brajesh31-dev/servo-foundry-optic-gantry` | `npm pack ./optic-gantry --offline --ignore-scripts` |
 | Tool Dock | `@brajesh31-dev/servo-foundry-tool-dock` | `npm pack ./tool-dock --offline --ignore-scripts` |
 | Bench Assembly | `@brajesh31-dev/servo-foundry-bench-assembly` | `npm pack ./bench-assembly --offline --ignore-scripts` |
+| Gear Ratio | `@brajesh31-dev/servo-foundry-gear-ratio` | `npm pack ./gear-ratio --offline --ignore-scripts` |
+| Servo Trim | `@brajesh31-dev/servo-foundry-servo-trim` | `npm pack ./servo-trim --offline --ignore-scripts` |
+| Pivot Encoder | `@brajesh31-dev/servo-foundry-pivot-encoder` | `npm pack ./pivot-encoder --offline --ignore-scripts` |
+| Service Guard | `@brajesh31-dev/servo-foundry-service-guard` | `npm pack ./service-guard --offline --ignore-scripts` |
+| Module Conveyor | `@brajesh31-dev/servo-foundry-module-conveyor` | `npm pack ./module-conveyor --offline --ignore-scripts` |
+| Core Relay | `@brajesh31-dev/servo-foundry-core-relay` | `npm pack ./core-relay --offline --ignore-scripts` |
 | Umbrella | `@brajesh31-dev/servo-foundry-ui` | `npm pack . --offline --ignore-scripts` |
 
 A packed tarball can be installed into a disposable offline consumer project with `npm install --offline --ignore-scripts /absolute/path/to/archive.tgz`. Check the actual archived paths and the browser entry point for the exact revision. The future publication target is code-only GitHub Packages and a GitHub release with checksums after quality gates. Public npm is not in scope; no `npm install` from an unverified registry URL is advertised. Code packages exclude the standalone hero illustration. Art and other media require separate provenance and license review even when original.
@@ -138,6 +157,9 @@ To evaluate a new revision locally where the test browser is already available:
 ```sh
 node tools/verify-site.cjs
 node tools/test-controls.cjs
+node tools/test-next-controls.cjs
+node tools/test-third-controls.cjs
+node tools/verify-pack.cjs
 node tools/assemble-pages.cjs
 node tools/verify-site.cjs _site
 ```
