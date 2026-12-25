@@ -1,6 +1,6 @@
 # Fault Flag · RF-14
 
-[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/fault-flag/) · [Catalogue](../README.md)
+[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/fault-flag/) · [Catalogue](../README.md) · [Making of](MAKING-OF.md) · [Typed contract](types.d.ts) · [Consumer example](examples/consumer.html)
 
 Fault Flag is a local application-supplied dismissible notification, represented by an original hinged pennant and optical indicator. A notice may be raised when the application changes its state. Dismissing the display retracts the physical flag but never indicates that an underlying problem is resolved. It is not a connected machine alarm.
 
