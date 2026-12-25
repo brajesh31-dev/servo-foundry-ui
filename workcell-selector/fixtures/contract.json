@@ -1,0 +1,35 @@
+{
+  "tag": "rf-workcell-selector",
+  "purpose": "Manual local tab selection, unknown station resolves to assembly and reset returns initial station",
+  "attributes": {
+    "value": "inspection"
+  },
+  "initial": {
+    "value": "inspection"
+  },
+  "steps": [
+    {
+      "set": {
+        "value": "dispatch"
+      },
+      "expect": {
+        "value": "dispatch"
+      }
+    },
+    {
+      "set": {
+        "value": "unavailable"
+      },
+      "expect": {
+        "value": "assembly"
+      }
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": "inspection"
+      }
+    }
+  ],
+  "programmaticEvents": 0
+}
