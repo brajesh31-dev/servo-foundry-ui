@@ -1,0 +1,41 @@
+{
+  "tag": "rf-code-wheels",
+  "purpose": "Fictional digit label preserves leading zeros and current length, no verification",
+  "attributes": {
+    "value": "0127",
+    "length": "4",
+    "name": "label"
+  },
+  "initial": {
+    "value": "0127",
+    "length": 4
+  },
+  "steps": [
+    {
+      "set": {
+        "length": 6
+      },
+      "expect": {
+        "value": "012700"
+      },
+      "form": "012700"
+    },
+    {
+      "set": {
+        "value": "１２"
+      },
+      "expect": {
+        "value": "000000"
+      },
+      "form": "000000"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": "012700"
+      },
+      "form": "012700"
+    }
+  ],
+  "programmaticEvents": 0
+}
