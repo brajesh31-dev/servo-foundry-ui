@@ -45,7 +45,10 @@
     "routing-matrix",
     "torque-trace",
     "control-tray",
-    "vent-hood"
+    "vent-hood",
+    "work-log",
+    "code-wheels",
+    "privacy-shield"
   ],
   "exports": {
     "./iris-coupler": "./iris-coupler/iris-coupler.js",
