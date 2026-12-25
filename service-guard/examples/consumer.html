@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Service Guard consumer | Servo Foundry UI</title><link rel="stylesheet" href="../demo.css"><script defer src="../service-guard.js"></script><style>output{display:block;overflow-wrap:anywhere;margin:6px 0}fieldset{min-width:0;padding:8px;border:1px solid #93a09a}.actions button{max-width:100%;overflow-wrap:anywhere}h1{overflow-wrap:anywhere;max-width:100%}output{display:block;max-width:100%;overflow-wrap:anywhere;white-space:normal}button{max-width:100%;overflow-wrap:anywhere;white-space:normal}fieldset{min-width:0}</style></head><body><main><p class="kicker">SERVO FOUNDRY / CONSUMER EXAMPLE</p><h1>Service Guard</h1><p>This digital sample records a local confirmation only. The duration setting does not grant authorization or imply physical protection.</p>
+<section><rf-service-guard id="guard" hold-ms="900"></rf-service-guard></section>
+<div class="actions"><button id="faster">Set 500 ms</button><button id="toggle">Toggle disabled</button><button id="clear">Reset sample</button></div>
+<output id="out" aria-live="polite"></output><p><a href="../index.html">Standalone demonstration</a></p></main><script>
+document.addEventListener('DOMContentLoaded',()=>{
+const g=document.querySelector('#guard'), out=document.querySelector('#out');let count=0,method='none';
+function show(){out.textContent=JSON.stringify({confirmations:count,method,confirmed:g.value,armed:g.armed,holdMs:g.holdMs,disabled:g.disabled});}
+g.addEventListener('confirm',e=>{count++;method=e.detail.method;show()});
+document.querySelector('#faster').onclick=()=>{g.holdMs=500;show()};
+document.querySelector('#toggle').onclick=()=>{g.disabled=!g.disabled;show()};
+document.querySelector('#clear').onclick=()=>{g.reset();count=0;method='none';show()};
+show();
+});
+</script></body></html>
