@@ -1,7 +1,7 @@
 {
   "name": "Servo Foundry UI",
   "targetComponents": 50,
-  "status": "verified-development-preview",
+  "status": "development-preview-mixed-verification",
   "components": [
     {
       "slug": "iris-coupler",
@@ -277,6 +277,39 @@
       "demo": "tool-tagger/index.html",
       "docs": "tool-tagger/README.md",
       "verification": "verified-in-eighth-source-preview"
+    },
+    {
+      "slug": "shift-drum",
+      "tag": "rf-shift-drum",
+      "name": "Shift Drum",
+      "function": "native local calendar date input",
+      "description": "Three mechanical date drums mirror the actual Gregorian calendar value selected in a native date input.",
+      "entry": "shift-drum/shift-drum.js",
+      "demo": "shift-drum/index.html",
+      "docs": "shift-drum/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "maintenance-clock",
+      "tag": "rf-maintenance-clock",
+      "name": "Maintenance Clock",
+      "function": "native local wall-clock time input",
+      "description": "A native local time input drives independent hour/minute discs and seconds readout, with actual bounds and step validity.",
+      "entry": "maintenance-clock/maintenance-clock.js",
+      "demo": "maintenance-clock/index.html",
+      "docs": "maintenance-clock/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "inspection-timer",
+      "tag": "rf-inspection-timer",
+      "name": "Inspection Timer",
+      "function": "real monotonic local countdown",
+      "description": "A countdown cam and marked ring track the actual monotonic deadline, with start, pause, resume and reset.",
+      "entry": "inspection-timer/inspection-timer.js",
+      "demo": "inspection-timer/index.html",
+      "docs": "inspection-timer/README.md",
+      "verification": "pending-hosted-browser"
     }
   ],
   "verifiedPreviewCount": 25,
