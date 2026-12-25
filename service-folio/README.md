@@ -1,6 +1,6 @@
 # Service Folio · RF-17
 
-[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/service-folio/) · [Catalogue](../README.md)
+[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/service-folio/) · [Catalogue](../README.md) · [Making of](MAKING-OF.md) · [Typed contract](types.d.ts) · [Consumer example](examples/consumer.html)
 
 Service Folio is a real single-open accordion in a hinged tool-case motif. The three mechanical covers disclose independently slotted application content. The consumer can insert actual interactive HTML, not just placeholder labels, and closing the cover does not discard its input state.
 
