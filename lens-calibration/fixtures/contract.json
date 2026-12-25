@@ -1,0 +1,43 @@
+{
+  "tag": "rf-lens-calibration",
+  "purpose": "Actual clip percentage snap, divisor step fallback and named reset",
+  "attributes": {
+    "value": "40",
+    "step": "5",
+    "name": "split"
+  },
+  "initial": {
+    "value": 40,
+    "step": 5
+  },
+  "steps": [
+    {
+      "set": {
+        "value": 43
+      },
+      "expect": {
+        "value": 45
+      },
+      "form": "45"
+    },
+    {
+      "set": {
+        "step": 7,
+        "value": 42
+      },
+      "expect": {
+        "step": 1,
+        "value": 42
+      },
+      "form": "42"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": 40
+      },
+      "form": "40"
+    }
+  ],
+  "programmaticEvents": 0
+}
