@@ -23,6 +23,9 @@
     "reset-coil/types.d.ts",
     "repair-history/types.d.ts",
     "job-docket/types.d.ts",
+    "paint-cartridge/types.d.ts",
+    "serial-stamp/types.d.ts",
+    "tool-tagger/types.d.ts",
     "tools/types-consumer.ts"
   ]
 }
