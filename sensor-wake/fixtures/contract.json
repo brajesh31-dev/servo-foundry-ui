@@ -1,0 +1,38 @@
+{
+  "tag": "rf-sensor-wake",
+  "purpose": "Actual app-owned Boolean status never invents completion or form events",
+  "attributes": {
+    "label": "Local sample"
+  },
+  "initial": {
+    "busy": false
+  },
+  "steps": [
+    {
+      "set": {
+        "busy": true
+      },
+      "expect": {
+        "busy": true
+      }
+    },
+    {
+      "set": {
+        "busy": false
+      },
+      "expect": {
+        "busy": false
+      }
+    },
+    {
+      "set": {
+        "busy": true
+      },
+      "reset": true,
+      "expect": {
+        "busy": false
+      }
+    }
+  ],
+  "programmaticEvents": 0
+}
