@@ -20,9 +20,27 @@ A fixture is a small, component-specific set of real values and expectations sto
 - [Optical Tray](../optical-tray/fixtures/contract.json): empty attachment and normalized byte/accept constraints without reading bytes.
 - [Precision Cradle](../precision-cradle/fixtures/contract.json): canonical set of fictional matched parts and reset.
 
+## Disclosure, local commands and checklist fixtures
+
+- [Service Folio](../service-folio/fixtures/contract.json): actual finite open panel, invalid close and reset.
+- [Workcell Selector](../workcell-selector/fixtures/contract.json): manual tab value and station fallback.
+- [Torque Limit](../torque-limit/fixtures/contract.json): bounded local target and independent caller sample; no equipment setting.
+- [Reset Coil](../reset-coil/fixtures/contract.json): programmatic reset and label updates never fabricate a user command.
+- [Repair History](../repair-history/fixtures/contract.json): actual snapshot/index replacement and initial restoration.
+- [Job Docket](../job-docket/fixtures/contract.json): canonical repeated FormData entries and empty/reset behavior.
+
+## Native local value and time fixtures
+
+- [Paint Cartridge](../paint-cartridge/fixtures/contract.json): bounded sample hex value, invalid fallback, disabled omission.
+- [Serial Stamp](../serial-stamp/fixtures/contract.json): literal sample text and Unicode-safe truncation.
+- [Tool Tagger](../tool-tagger/fixtures/contract.json): normalized unique labels and repeated form values.
+- [Shift Drum](../shift-drum/fixtures/contract.json): actual Gregorian literal date, invalid clear and reset.
+- [Maintenance Clock](../maintenance-clock/fixtures/contract.json): local literal time normalization, invalid clear and step.
+- [Inspection Timer](../inspection-timer/fixtures/contract.json): actual idle duration clamping without fabricated start or completion.
+
 ## Fixture schema
 
-A fixture's tag must match its registry entry. The purpose explains the actual source-specific behavior rather than describing a generic test. Attributes initialize a fresh element. The initial object specifies properties read from that instance. Each step may assign documented properties, optionally call reset, and assert actual normalized properties. Form expectations are exact values from FormData; null means omitted.
+A fixture's tag must match its registry entry. The purpose explains the actual source-specific behavior rather than describing a generic test. Attributes initialize a fresh element. The initial object specifies properties read from that instance. Each step may assign documented properties, optionally call reset, and assert actual normalized properties. Form expectations are exact values from FormData; null means omitted. The formAll key checks actual ordered repeated values.
 
 The programmaticEvents field is the expected number of input/change events for this particular state-only fixture. A separate user-interaction browser suite exercises native pointer and keyboard behavior. Do not rewrite a source-specific expectation merely because an implementation changed unexpectedly: inspect the actual intended contract first.
 
