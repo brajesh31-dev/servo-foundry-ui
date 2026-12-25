@@ -1,0 +1,16 @@
+name: New control or refinement
+description: Propose a genuine themed UI control or improvement
+title: "[Proposal]: "
+body:
+  - type: textarea
+    id: function
+    attributes:
+      label: Actual function, physical metaphor and state transitions
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: Keyboard, pointer, reduced-motion, accessibility and verification cases
+    validations:
+      required: true
