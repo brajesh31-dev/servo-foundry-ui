@@ -1,6 +1,6 @@
 # Repair History · RF-21
 
-[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/repair-history/) · [Catalogue](../README.md)
+[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/repair-history/) · [Catalogue](../README.md) · [Making of](MAKING-OF.md) · [Typed contract](types.d.ts) · [Consumer example](examples/consumer.html) · [Verification notes](TESTING.md)
 
 Two original spool wheels rewind or advance a real linear sequence of fictional local record snapshots. The selected tape note and position markers show the exact current value. Recording a new note after an undo discards the old redo branch. This is a reusable local history data control, not an equipment log or real repair action.
 
