@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-axis-mode-selector",
+  "version": "0.0.1",
+  "private": true,
+  "description": "A physical rotary selector reflects the actual selected available local view option.",
+  "license": "MIT",
+  "main": "axis-mode-selector.js",
+  "files": [
+    "axis-mode-selector.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
