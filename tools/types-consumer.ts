@@ -110,3 +110,19 @@ localTimer.addEventListener("change", e => { if (e.detail.action === "complete")
 shiftDate.value = new Date();
 // @ts-expect-error actual elapsed timer status cannot be set
 localTimer.status = "running";
+
+const gearChoice = document.createElement("rf-gear-ratio");
+gearChoice.value = "low"; gearChoice.addEventListener("input", e => { const v: ServoFoundryGearRatioValue = e.detail.value; void v; });
+const gimbal = document.createElement("rf-servo-trim");
+gimbal.value = {x: 15}; gimbal.value = {x: 10,y: -5};
+const yAxis: number = gimbal.value.y; void yAxis;
+gimbal.addEventListener("change", e => { const xAxis: number = e.detail.value.x; void xAxis; });
+const rotor = document.createElement("rf-pivot-encoder");
+rotor.min = 3; rotor.max = 18; rotor.step = 4; rotor.value = 7;
+rotor.addEventListener("change", e => { const n: number = e.detail.value; void n; });
+// @ts-expect-error gear value is a defined literal choice
+gearChoice.value = "unavailable";
+// @ts-expect-error gimbal axis accepts numbers
+gimbal.value = {y: "15"};
+// @ts-expect-error rotor value is numeric
+rotor.value = "12";
