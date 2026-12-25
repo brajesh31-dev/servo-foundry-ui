@@ -21,3 +21,5 @@ const coil=document.querySelector('rf-reset-coil'),historyControl=document.query
 const paint=document.querySelector('rf-paint-cartridge'),serial=document.querySelector('rf-serial-stamp'),tagger=document.querySelector('rf-tool-tagger');document.querySelector('#reset-all').addEventListener('click',()=>{paint.reset();serial.reset();tagger.reset()});
 
 const shift=document.querySelector('rf-shift-drum'),maintenance=document.querySelector('rf-maintenance-clock'),inspectionTimer=document.querySelector('rf-inspection-timer'),timerDuration=document.querySelector('#timer-duration');document.querySelector('#timer-apply').addEventListener('click',()=>{if(timerDuration.checkValidity()&&timerDuration.value)inspectionTimer.duration=Number(timerDuration.value)});document.querySelector('#reset-all').addEventListener('click',()=>{shift.reset();maintenance.reset();inspectionTimer.reset()});
+
+const lens=document.querySelector('rf-lens-calibration'),joint=document.querySelector('rf-joint-envelope'),routing=document.querySelector('rf-routing-matrix');document.querySelector('#reset-all').addEventListener('click',()=>{lens.reset();joint.reset();routing.reset()});
