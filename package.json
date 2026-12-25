@@ -42,7 +42,10 @@
     "inspection-timer",
     "lens-calibration",
     "joint-envelope",
-    "routing-matrix"
+    "routing-matrix",
+    "torque-trace",
+    "control-tray",
+    "vent-hood"
   ],
   "exports": {
     "./iris-coupler": "./iris-coupler/iris-coupler.js",
