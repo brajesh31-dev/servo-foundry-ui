@@ -1,0 +1,58 @@
+{
+  "tag": "rf-twin-tolerances",
+  "purpose": "Ordered interval cannot cross; whole-pair assignment sorts endpoints and reset respects current lattice",
+  "attributes": {
+    "min": "0",
+    "max": "100",
+    "step": "5",
+    "lower": "25",
+    "upper": "75",
+    "name": "limits"
+  },
+  "initial": {
+    "value": {
+      "lower": 25,
+      "upper": 75
+    }
+  },
+  "steps": [
+    {
+      "set": {
+        "lower": 90
+      },
+      "expect": {
+        "value": {
+          "lower": 75,
+          "upper": 75
+        }
+      },
+      "form": "{\"lower\":75,\"upper\":75}"
+    },
+    {
+      "set": {
+        "value": {
+          "lower": 80,
+          "upper": 15
+        }
+      },
+      "expect": {
+        "value": {
+          "lower": 15,
+          "upper": 80
+        }
+      },
+      "form": "{\"lower\":15,\"upper\":80}"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": {
+          "lower": 25,
+          "upper": 75
+        }
+      },
+      "form": "{\"lower\":25,\"upper\":75}"
+    }
+  ],
+  "programmaticEvents": 0
+}
