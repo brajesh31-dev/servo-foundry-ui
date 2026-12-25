@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shift Drum: local date form</title>
+<link rel="stylesheet" href="../demo.css">
+<script src="../shift-drum.js" defer></script>
+</head>
+<body><main><a href="../">Shift Drum demo</a><h1>Literal calendar form</h1><p>Try the leap-day date, clear it, or enter a valid calendar date outside 2028. The browser owns date constraints; this demo does not convert timezones or schedule anything.</p>
+<form id="date-form"><fieldset id="date-fields"><legend>Local date</legend><rf-shift-drum id="date" name="date" required min="2028-01-01" max="2028-12-31" value="2028-02-29"></rf-shift-drum></fieldset>
+<div class="actions"><button type="button" id="check">Check local form</button><button type="reset">Restore date</button><button type="button" id="toggle">Disable date field</button></div></form>
+<output id="result" aria-live="polite">No local check yet.</output>
+<script>
+const form=document.querySelector('#date-form'),date=document.querySelector('#date'),fields=document.querySelector('#date-fields'),out=document.querySelector('#result'),toggle=document.querySelector('#toggle');
+form.addEventListener('submit',event=>event.preventDefault());
+document.querySelector('#check').addEventListener('click',()=>{
+ if(fields.disabled){out.textContent=new FormData(form).has('date')?'Unexpected submitted value.':'Disabled date omitted from FormData.';return;}
+ out.textContent=form.checkValidity()?'Valid local date: '+new FormData(form).get('date'):'Invalid local date: '+date.validationMessage;
+});
+toggle.addEventListener('click',()=>{fields.disabled=!fields.disabled;toggle.textContent=fields.disabled?'Enable date field':'Disable date field';out.textContent=fields.disabled?'Date editor disabled.':'Date editor enabled.';});
+</script>
+</main></body></html>
