@@ -1,0 +1,45 @@
+{
+  "tag": "rf-fault-flag",
+  "purpose": "Caller-controlled literal notice severity and visibility; unknown severity is a notice",
+  "attributes": {
+    "open": "",
+    "severity": "warning",
+    "message": "Local notice"
+  },
+  "initial": {
+    "open": true,
+    "severity": "warning",
+    "message": "Local notice"
+  },
+  "steps": [
+    {
+      "set": {
+        "severity": "error",
+        "message": "<img src=x>",
+        "open": false
+      },
+      "expect": {
+        "severity": "error",
+        "message": "<img src=x>",
+        "open": false
+      }
+    },
+    {
+      "set": {
+        "severity": "unknown"
+      },
+      "expect": {
+        "severity": "notice"
+      }
+    },
+    {
+      "reset": true,
+      "expect": {
+        "open": true,
+        "severity": "warning",
+        "message": "Local notice"
+      }
+    }
+  ],
+  "programmaticEvents": 0
+}
