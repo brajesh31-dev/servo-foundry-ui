@@ -67,3 +67,15 @@ torque.addEventListener("change", event => { const limit: number = event.detail.
 folio.value = "unknown";
 // @ts-expect-error threshold must be numeric
 torque.value = "not a number";
+
+const coil = document.createElement("rf-reset-coil");
+coil.label = "Local reset"; coil.reset();
+coil.addEventListener("reset-request", event => { const count: number = event.detail.requestCount; void count; });
+const localHistory = document.createElement("rf-repair-history");
+localHistory.snapshots = ["Draft", "Review"]; localHistory.record("New note");
+localHistory.addEventListener("change", event => { const direction: "undo" | "redo" = event.detail.direction; void direction; });
+const docket = document.createElement("rf-job-docket");
+docket.value = ["inspect", "file"];
+docket.addEventListener("change", event => { const selected: ServoFoundryDocketId[] = event.detail.value; void selected; });
+// @ts-expect-error unsupported docket item
+docket.value = ["unknown"];
