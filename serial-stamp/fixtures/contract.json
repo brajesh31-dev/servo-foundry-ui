@@ -1,0 +1,46 @@
+{
+  "tag": "rf-serial-stamp",
+  "purpose": "Literal sample string retained, Unicode clipping does not split a surrogate, named reset",
+  "attributes": {
+    "value": "SF-101",
+    "maxlength": "8",
+    "minlength": "3",
+    "required": "",
+    "name": "serial"
+  },
+  "initial": {
+    "value": "SF-101",
+    "maxLength": 8
+  },
+  "steps": [
+    {
+      "set": {
+        "maxLength": 3,
+        "value": "ab😀"
+      },
+      "expect": {
+        "value": "ab",
+        "maxLength": 3
+      },
+      "form": "ab"
+    },
+    {
+      "set": {
+        "maxLength": 8,
+        "value": "<x>"
+      },
+      "expect": {
+        "value": "<x>"
+      },
+      "form": "<x>"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": "SF-101"
+      },
+      "form": "SF-101"
+    }
+  ],
+  "programmaticEvents": 0
+}
