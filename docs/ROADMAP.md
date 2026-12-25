@@ -38,9 +38,9 @@ The fixed target is 50 real independent controls. Twenty-five have verified sour
 | 32 | Torque Trace | Chart cursor | Move a carriage along actual data points and reveal values using labels, not only color. | Verified preview |
 | 33 | Control Tray | Command menu | Pull a physical drawer holding real selectable application actions; closing restores focus. | Verified preview |
 | 34 | Vent Hood | Disclosure | Lift the instrument's inspection panel to expose actual content; close returns focus. | Verified preview |
-| 35 | Work Log | Multiline text editor | A reusable industrial note plate expands to accept multiple lines and retains literal text. | Proposed |
-| 36 | Code Wheels | Sample OTP input | Six original numbered wheel positions collect a fictional demonstration code, never real secrets. | Proposed |
-| 37 | Privacy Shield | Toggle visibility | Slide a metal shield across a local sample text field; actual masked/revealed state. | Proposed |
+| 35 | Work Log | Multiline text editor | A reusable industrial note plate expands to accept multiple lines and retains literal text. | Verified preview |
+| 36 | Code Wheels | Sample OTP input | Six original numbered wheel positions collect a fictional demonstration code, never real secrets. | Verified preview |
+| 37 | Privacy Shield | Toggle visibility | Slide a metal shield across a local sample text field; actual masked/revealed state. | Verified preview |
 | 38 | Tool Rack Gauge | Rating | Five physical tool sockets lock through selected count; keyboard radio semantics. | Proposed |
 | 39 | Inspection Queue | Bounded pagination | Turn a carousel of inspection tray pages; one page at a time, correct first/last limits. | Proposed |
 | 40 | Calibration Comparator | Numeric comparison | Adjust a sample under matched optical heads; actual two sample values and delta. | Proposed |
