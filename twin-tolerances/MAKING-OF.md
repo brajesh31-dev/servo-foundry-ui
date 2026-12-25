@@ -1,0 +1,7 @@
+# Drawing two coupled measurement jaws
+
+The two rail silhouettes form a caliper-like mechanism. Travel is x=72.5 to 427.5 in a 500-unit art width, matching the transparent native range overlays after allowing half of the 5cqw thumb at each end. The lower-value overlay is positioned over the upper rail center, and the upper-value overlay tracks the bottom rail; the accessible names "Lower tolerance" and "Upper tolerance" describe numerical rather than vertical position. The SVG itself has no pointer hit target, so the range receives actual browser gesture input.
+
+For a nondegenerate range, x=72.5+355(value−min)/(max−min). The middle interval rectangle has origin x(lower) and width x(upper)−x(lower). An equal interval is a genuine zero-width band. For a degenerate range both jaws resolve to the same endpoint. Independent normalized values are not permitted to cross. Nothing is stored as a fake picture offset; native range controls and FormData are driven from the normalized pair.
+
+Decorative metal shine and etched ticks stay stationary while jaws follow real input. Pointer gestures remove jaw interpolation while active; keyboard changes may settle with a short transition, disabled under reduced motion. To see an actual named form with negative bounds, use the [consumer example](examples/consumer.html). The example exposes submitted JSON locally and demonstrates disabled fieldset and reset semantics.
