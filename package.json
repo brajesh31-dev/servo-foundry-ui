@@ -33,7 +33,10 @@
     "torque-limit",
     "reset-coil",
     "repair-history",
-    "job-docket"
+    "job-docket",
+    "paint-cartridge",
+    "serial-stamp",
+    "tool-tagger"
   ],
   "exports": {
     "./iris-coupler": "./iris-coupler/iris-coupler.js",
@@ -57,7 +60,10 @@
     "./torque-limit": "./torque-limit/torque-limit.js",
     "./reset-coil": "./reset-coil/reset-coil.js",
     "./repair-history": "./repair-history/repair-history.js",
-    "./job-docket": "./job-docket/job-docket.js"
+    "./job-docket": "./job-docket/job-docket.js",
+    "./paint-cartridge": "./paint-cartridge/paint-cartridge.js",
+    "./serial-stamp": "./serial-stamp/serial-stamp.js",
+    "./tool-tagger": "./tool-tagger/tool-tagger.js"
   },
   "scripts": {
     "test": "node tools/test-controls.cjs",
