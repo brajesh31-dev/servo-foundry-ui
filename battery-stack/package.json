@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-battery-stack",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Ten independent physical cells fill fractionally from the actual supplied reading, with readable low and full states.",
+  "license": "MIT",
+  "main": "battery-stack.js",
+  "files": [
+    "battery-stack.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
