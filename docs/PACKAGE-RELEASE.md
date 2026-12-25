@@ -1,0 +1,33 @@
+# Package and release process
+
+Servo Foundry distributes original browser code and original documentation. Development source previews are public on GitHub Pages, but that does not establish a public package or a production release. The plan is a code-only GitHub Packages release after the target library, required documentation and actual verification pass. Do not publish to the public npm registry.
+
+## Package content
+
+Each independently usable component has its own scoped manifest, JavaScript entry, HTML demonstration, CSS, README, original license and where implemented typed declaration/tested consumer examples. The umbrella manifest exports separate component paths. Review the actual manifest and tarball rather than assuming contents from the filesystem. A package's private flag stays true during development. Do not include screenshots, fan art, other media, credential files, unrelated archives, build caches or private data in code-only package archives.
+
+Use from the repository root:
+
+```sh
+npm pack ./example-component --offline --ignore-scripts
+npm install --offline --ignore-scripts /absolute/path/to/generated-archive.tgz
+node tools/verify-pack.cjs
+```
+
+Replace example-component with an actual registered folder. The verifier builds local archives, checks the expected entries and license, prevents standalone media files, installs into isolated temporary projects and checks the installed manifest and entry. Manifests require no production dependencies. Development-only browser/compiler dependencies are pinned within the hosted workflow and must not be copied into package runtime contents.
+
+## Release checklist
+
+1. Confirm the real registry inventory equals the authorized target, each component is independent and functional, and the published Pages gallery matches the intended source.
+2. Confirm exact source head and all interaction, declaration, artifact and offline archive checks; inspect the actual CodeQL and dependency alert state.
+3. Review each package's files, actual contents, exports, declarations where present, original code MIT license and authoring provenance. Never redistribute unreviewed third-party art or audio.
+4. Prepare a specific version, record changelog and intended package scope. Make any manifest and release workflow changes explicitly and separately, including the GitHub Packages registry destination, not npm public.
+5. Run the full gate from the exact release candidate before any registry request. Build archives, inspect the file inventory and record checksums.
+6. Publish original code-only packages with the approved GitHub registry permissions. Verify actual per-package version, visibility and download/install path. If a package fails or has an uncertain outcome, inspect it and preserve the receipt; don't publish a duplicate or use an alternate registry.
+7. Create a meaningful GitHub release with exact source reference, reviewed release assets, archive checksums, current Pages link, known limitations and actual test evidence. Verify the release and registry independently.
+
+## Consumer registry configuration
+
+Only after an actual GitHub package is published, use the scope-specific GitHub Packages registry mapping in the consumer's own npm configuration and a properly authorized credential where the service requires one. Do not commit access tokens, display tokens in logs, store credentials in public files, or require a consumer to disable registry/transport safeguards. Public visibility and installation authorization must be checked on the actual service. Until publication is verified, advertise only local pack/install commands.
+
+Do not silently count a prepared name, private manifest, uploaded artifact or GitHub Pages preview as a registry package or GitHub release. The owner may release the verified candidate through the ordinary GitHub workflow after the target and checks are met.
