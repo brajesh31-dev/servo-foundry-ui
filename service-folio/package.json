@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-service-folio",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Three physical tool-case lids disclose real application content panels; hidden panels retain their original controls and state.",
+  "license": "MIT",
+  "main": "service-folio.js",
+  "files": [
+    "service-folio.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
