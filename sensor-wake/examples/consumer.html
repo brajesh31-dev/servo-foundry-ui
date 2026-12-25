@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sensor Wake consumer | Servo Foundry UI</title><link rel="stylesheet" href="../demo.css"><script defer src="../sensor-wake.js"></script><style>output{display:block;overflow-wrap:anywhere;margin:6px 0}fieldset{min-width:0;padding:8px;border:1px solid #93a09a}.actions button{max-width:100%;overflow-wrap:anywhere}h1{overflow-wrap:anywhere;max-width:100%}output{display:block;max-width:100%;overflow-wrap:anywhere;white-space:normal}button{max-width:100%;overflow-wrap:anywhere;white-space:normal}fieldset{min-width:0}</style></head><body><main><p class="kicker">SERVO FOUNDRY / CONSUMER EXAMPLE</p><h1>Sensor Wake</h1><p>These buttons supply fictional application state. There is no sensor, progress estimate, or real task.</p><section><rf-sensor-wake id="control" label="LOCAL SAMPLE"></rf-sensor-wake></section><div class="actions"><button id="busy">Set busy</button><button id="idle">Set idle</button><button id="label">Change label</button><button id="reset">Reset initial</button></div><output id="out" aria-live="polite"></output><p><a href="../index.html">Standalone demonstration</a></p></main><script>
+document.addEventListener('DOMContentLoaded',()=>{
+const c=document.querySelector('#control'),out=document.querySelector('#out');let revision=0;
+function show(){out.textContent=JSON.stringify({busy:c.busy,label:c.getAttribute('label')});}
+document.querySelector('#busy').onclick=()=>{c.busy=true;show()};
+document.querySelector('#idle').onclick=()=>{c.busy=false;show()};
+document.querySelector('#label').onclick=()=>{c.setAttribute('label','Local sample '+(++revision));show()};
+document.querySelector('#reset').onclick=()=>{c.reset();show()};
+show();
+});
+</script></body></html>
