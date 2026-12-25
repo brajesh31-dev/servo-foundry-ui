@@ -1,0 +1,31 @@
+name: Verify documentation integrity
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/*.md'
+      - 'registry.json'
+      - 'tools/verify-doc-links.cjs'
+      - '.github/workflows/documentation.yml'
+  pull_request:
+    paths:
+      - '**/*.md'
+      - 'registry.json'
+      - 'tools/verify-doc-links.cjs'
+      - '.github/workflows/documentation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: servo-docs-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  link-integrity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check actual local Markdown targets and anchors
+        run: node tools/verify-doc-links.cjs
