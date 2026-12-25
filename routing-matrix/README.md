@@ -13,3 +13,10 @@ Verify source arming no events, actual connect/disconnect unique edges and path 
 ## Local package and demo
 
 Open the [standalone demo](index.html) from a static server. Build the private source preview with `npm pack ./routing-matrix --offline --ignore-scripts`. The proposed package name is `@brajesh31-dev/servo-foundry-routing-matrix`; public registry publication has not yet been verified.
+
+## Detailed developer resources
+
+- [Making of](MAKING-OF.md): actual geometry, native interaction, state and lifecycle.
+- [Testing](TESTING.md): component-specific regression matrix and dated source evidence.
+- [Standalone consumer](examples/consumer.html): real local application or named form.
+- [TypeScript declaration](types.d.ts): actual custom element contract and typed input/change events.
