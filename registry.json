@@ -1,7 +1,7 @@
 {
   "name": "Servo Foundry UI",
   "targetComponents": 50,
-  "status": "development-verified-preview",
+  "status": "development-preview-mixed-verification",
   "components": [
     {
       "slug": "iris-coupler",
@@ -46,6 +46,39 @@
       "demo": "bench-assembly/index.html",
       "docs": "bench-assembly/README.md",
       "verification": "verified-in-initial-source-preview"
+    },
+    {
+      "slug": "gear-ratio",
+      "tag": "rf-gear-ratio",
+      "name": "Gear Ratio",
+      "function": "single-choice radio",
+      "description": "Choose one of three visible meshing gear pairs. A ratio-correct counter-rotation and engaged selector fork follow the committed ID.",
+      "entry": "gear-ratio/gear-ratio.js",
+      "demo": "gear-ratio/index.html",
+      "docs": "gear-ratio/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "servo-trim",
+      "tag": "rf-servo-trim",
+      "name": "Servo Trim",
+      "function": "two-axis calibrated vector",
+      "description": "Move the actual gimbal knob inside its square travel zone; signed axis values and linkage follow the gesture.",
+      "entry": "servo-trim/servo-trim.js",
+      "demo": "servo-trim/index.html",
+      "docs": "servo-trim/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "pivot-encoder",
+      "tag": "rf-pivot-encoder",
+      "name": "Pivot Encoder",
+      "function": "bounded integer stepper",
+      "description": "Rotate the physical detent wheel incrementally; previous/next tabs and number entry share the same integer value.",
+      "entry": "pivot-encoder/pivot-encoder.js",
+      "demo": "pivot-encoder/index.html",
+      "docs": "pivot-encoder/README.md",
+      "verification": "pending-hosted-browser"
     }
   ],
   "verifiedPreviewCount": 4,
