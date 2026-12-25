@@ -196,6 +196,10 @@ A packed tarball can be installed into a disposable offline consumer project wit
 
 ## Native component integration
 
+![Original Servo Foundry state flow diagram](art/servo-state-flow.svg)
+
+Read the [local application integration guide](docs/CONTROL-INTEGRATION.md) for native state, events, form use and application-owned side effects.
+
 Use element properties for authoritative programmatic value updates. The current controls emit composed bubbling custom `input`/`change` events when real user actions update a value. An application owns its business operations; do not infer successful storage or authorization from an animation.
 
 ```html
@@ -217,6 +221,10 @@ Use element properties for authoritative programmatic value updates. The current
 Do not embed a module twice by duplicating raw scene markup with document-global IDs. Register one script and instantiate the custom element as many times as the consumer needs. Verify multi-instance behavior and scoped form integration in the consumer environment; no sweeping framework or cross-browser claim is made for a development preview.
 
 ## Accessibility and interaction boundaries
+
+![Original diagram of the four control verification surfaces](art/servo-control-contract.svg)
+
+See the [accessibility verification guide](docs/ACCESSIBILITY-VERIFICATION.md) for keyboard, focus, reduced motion, semantic and form review.
 
 - Iris Coupler is a native button with switch semantics and keyboard state. Optic Gantry keeps a native range input and physical carriage visible. Tool Dock uses explicitly named native checkboxes. Bench Assembly reports a progressbar and visible numeric/status output.
 - Important state has text and semantic output, not color alone. Focus has a high contrast outline; disabled controls are genuinely disabled, not merely dimmed. Programmatic value changes do not pretend to be user actions.
