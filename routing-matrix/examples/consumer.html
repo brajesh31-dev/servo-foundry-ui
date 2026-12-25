@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Routing Matrix: local logical graph form</title><link rel="stylesheet" href="../demo.css"><script src="../routing-matrix.js" defer></script><style>output{display:block;overflow-wrap:anywhere;margin:6px 0}</style></head>
+<body><main><a href="../">Routing Matrix demo</a><h1>Local logical graph</h1><p>Choose a fictional source token, then toggle destination trays. Read the exact named FormData or remove a connection from its list. This sample never connects to a router or machine.</p>
+<form id="graph-form"><section><rf-routing-matrix id="matrix" name="routes" value='[{"from":"blue","to":"tray-a"},{"from":"mint","to":"tray-c"}]'></rf-routing-matrix></section><div class="actions"><button type="button" id="read">Read graph form</button><button type="button" id="prune">Remove Mint option permanently</button><button type="button" id="restore">Restore available sources</button><button type="reset">Restore initial graph</button></div></form><output id="events" aria-live="polite">No graph commit yet.</output><output id="result">No form read yet.</output>
+<script>
+const f=document.querySelector('#graph-form'),matrix=document.querySelector('#matrix'),events=document.querySelector('#events'),out=document.querySelector('#result');
+f.addEventListener('submit',e=>e.preventDefault());matrix.addEventListener('change',e=>{events.textContent='Committed graph: '+JSON.stringify(e.detail.value);});
+document.querySelector('#read').addEventListener('click',()=>{out.textContent='FormData: '+new FormData(f).get('routes');});
+document.querySelector('#prune').addEventListener('click',()=>{matrix.sources=matrix.sources.filter(p=>p.id!=='mint');matrix.value=matrix.value;out.textContent='Programmatically pruned graph: '+JSON.stringify(matrix.value);});
+document.querySelector('#restore').addEventListener('click',()=>{matrix.removeAttribute('sources');out.textContent='Sources restored, pruned graph remains: '+JSON.stringify(matrix.value);});
+f.addEventListener('reset',()=>setTimeout(()=>{out.textContent='Reset graph: '+JSON.stringify(matrix.value);events.textContent='Reset was programmatic, not a graph commit.';},0));
+</script></main></body></html>
