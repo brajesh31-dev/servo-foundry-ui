@@ -28,9 +28,9 @@
 | --- | --- |
 | Repository | Public GitHub repository under `brajesh31-dev`, default branch `main` |
 | Scope | **50 independently useful controls**, fixed once from requested 30–300 range |
-| Current verified live preview | **34 of 50**, all original and individually functional |
-| Additional draft concepts | Work Log, Code Wheels and Privacy Shield are planned candidates; not counted as verified |
-| Hosted browser and deployment | Exact thirty-four-control revision [6dc2228](https://github.com/brajesh31-dev/servo-foundry-ui/commit/6dc222816c688dffc14d80db5a5f397376e1f65c) passed [GitHub Actions run 51834226986](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51834226986) at 1280/390/320px, thirty-five local code-archive installations, strict declaration checks, Pages deployment, and both CodeQL job languages. |
+| Current verified live preview | **37 of 50**, all original and individually functional |
+| Additional draft concepts | Tool Rack Gauge, Inspection Queue and Calibration Comparator are planned candidates; not counted as verified |
+| Hosted browser and deployment | Exact thirty-seven-control revision [874dd34](https://github.com/brajesh31-dev/servo-foundry-ui/commit/874dd344a837d1fefa630afb02cb8c27d286cdc5) passed [GitHub Actions run 51835743852](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51835743852) at 1280/390/320px, thirty-eight local code-archive installations, strict declaration checks, Pages deployment, and both CodeQL job languages. |
 | Current package release status | Development manifests are private; no public package or production release is asserted |
 
 The current gallery is a **verified functional development preview**, not a completed production release, full 50-control library, or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
@@ -83,6 +83,10 @@ This does not mean a normal form control is removed. Native semantic controls li
 | [Control Tray](control-tray/index.html) | `rf-control-tray` | Local command menu | Mechanical cassette opens a real accessible command list and returns focus. | [Guide](control-tray/README.md) · [Script](control-tray/control-tray.js) |
 | [Vent Hood](vent-hood/index.html) | `rf-vent-hood` | Slotted disclosure | Lift the cover to reveal the same actual caller nodes without replacing them. | [Guide](vent-hood/README.md) · [Script](vent-hood/vent-hood.js) |
 
+| [Work Log](work-log/index.html) | `rf-work-log` | Multiline text input | Actual paper-roll textarea retains literal lines, native validity and form value. | [Guide](work-log/README.md) · [Script](work-log/work-log.js) |
+| [Code Wheels](code-wheels/index.html) | `rf-code-wheels` | Fixed-length fictional digit sample | Independent physical wheels change actual fixed string with leading zeros. | [Guide](code-wheels/README.md) · [Script](code-wheels/code-wheels.js) |
+| [Privacy Shield](privacy-shield/index.html) | `rf-privacy-shield` | Local sample mask/reveal | Native password/text display switches without claiming security or authentication. | [Guide](privacy-shield/README.md) · [Script](privacy-shield/privacy-shield.js) |
+
 ### Interaction examples
 
 - **Iris Coupler**: press or keyboard-activate the exposed rotor. Watch the actual state become engaged. Press again to reverse. The switch's accessible checked state and `value` agree with the label and artwork.
@@ -120,6 +124,9 @@ This does not mean a normal form control is removed. Native semantic controls li
 - **Torque Trace**: supply numeric data and move the native cursor between actual samples. The chart scales against the real bounded range and never claims live telemetry.
 - **Control Tray**: open by keyboard or pointer, navigate enabled commands, choose a real app-owned ID and restore focus. The element emits intent without executing a remote action.
 - **Vent Hood**: open the true slotted panel, edit an actual local field, close and reopen. The same node and value remain; programmatic closing restores focus when appropriate.
+- **Work Log**: enter multiple lines into the actual paper textarea. The form carries literal text and native validity; programmatic assignment preserves newline semantics.
+- **Code Wheels**: each native digit selector and its two mechanical buttons changes the actual fictional fixed-length label independently. Leading zeros remain; this is not authentication.
+- **Privacy Shield**: use invented sample text only. The shutter changes native masked/revealed input type, event and visual state, not security or encryption.
 
 The [50-control roadmap](docs/ROADMAP.md) defines the remaining functional mechanisms, including capacity meters, dual range controls, searchable pickers, native form controls, timers, graph connections and state indicators. Proposed components are deliberately not installed, emitted from the registry or counted until implemented and verified.
 
@@ -190,6 +197,9 @@ Each current component has an actual local npm package manifest. The manifests a
 | Torque Trace | `@brajesh31-dev/servo-foundry-torque-trace` | `npm pack ./torque-trace --offline --ignore-scripts` |
 | Control Tray | `@brajesh31-dev/servo-foundry-control-tray` | `npm pack ./control-tray --offline --ignore-scripts` |
 | Vent Hood | `@brajesh31-dev/servo-foundry-vent-hood` | `npm pack ./vent-hood --offline --ignore-scripts` |
+| Work Log | `@brajesh31-dev/servo-foundry-work-log` | `npm pack ./work-log --offline --ignore-scripts` |
+| Code Wheels | `@brajesh31-dev/servo-foundry-code-wheels` | `npm pack ./code-wheels --offline --ignore-scripts` |
+| Privacy Shield | `@brajesh31-dev/servo-foundry-privacy-shield` | `npm pack ./privacy-shield --offline --ignore-scripts` |
 | Umbrella | `@brajesh31-dev/servo-foundry-ui` | `npm pack . --offline --ignore-scripts` |
 
 A packed tarball can be installed into a disposable offline consumer project with `npm install --offline --ignore-scripts /absolute/path/to/archive.tgz`. Check the actual archived paths and the browser entry point for the exact revision. The future publication target is code-only GitHub Packages and a GitHub release with checksums after quality gates. Public npm is not in scope; no `npm install` from an unverified registry URL is advertised. Code packages exclude the standalone hero illustration. Art and other media require separate provenance and license review even when original.
@@ -233,7 +243,7 @@ See the [accessibility verification guide](docs/ACCESSIBILITY-VERIFICATION.md) f
 
 ## Verification
 
-See [the detailed test record](docs/TESTING.md). The [initial hosted workflow](.github/workflows/pages.yml) checks registry and standalone paths, installs a pinned development-only Playwright browser runtime, executes the real gallery at 1280/390/320px, and validates the Pages artifact. The first [successful run](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51817183917) exercised real click and keyboard states, native range limits, multi-selection, progress thresholds, disabled/reset behaviors, page exceptions and horizontal overflow at all three widths, before deploying. Direct spot checks of the deployed gallery confirmed the four controls respond.
+See [the detailed test record](docs/TESTING.md). The [data-driven contract fixture guide](docs/CONTRACT-FIXTURES.md) describes actual component-specific state checks and provides the initial fixture inventory. The [initial hosted workflow](.github/workflows/pages.yml) checks registry and standalone paths, installs a pinned development-only Playwright browser runtime, executes the real gallery at 1280/390/320px, and validates the Pages artifact. The first [successful run](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51817183917) exercised real click and keyboard states, native range limits, multi-selection, progress thresholds, disabled/reset behaviors, page exceptions and horizontal overflow at all three widths, before deploying. Direct spot checks of the deployed gallery confirmed the four controls respond.
 
 To evaluate a new revision locally where the test browser is already available:
 
@@ -252,12 +262,15 @@ node tools/test-eighth-controls.cjs
 node tools/test-ninth-controls.cjs
 node tools/test-tenth-controls.cjs
 node tools/test-eleventh-controls.cjs
+node tools/test-twelfth-controls.cjs
 node tools/test-fifth-consumers.cjs
 node tools/test-sixth-consumers.cjs
 node tools/test-seventh-consumers.cjs
 node tools/test-eighth-consumers.cjs
 node tools/test-ninth-consumers.cjs
 node tools/test-early-consumers.cjs
+node tools/test-tenth-consumers.cjs
+node tools/test-contract-fixtures.cjs
 node tools/verify-pack.cjs
 node tools/assemble-pages.cjs
 node tools/verify-site.cjs _site
