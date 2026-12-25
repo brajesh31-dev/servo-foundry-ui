@@ -1,6 +1,6 @@
 # Servo Foundry UI — 50-control implementation roadmap
 
-The fixed target is 50 real independent controls. Thirteen have verified source previews; the other thirty-seven remain proposed or under development. Do not count a proposal, theme variant, test fixture or illustration as a shipped control. Names may be refined to preserve originality, but the target stays 50.
+The fixed target is 50 real independent controls. Sixteen have verified source previews; the other thirty-four remain proposed or under development. Do not count a proposal, theme variant, test fixture or illustration as a shipped control. Names may be refined to preserve originality, but the target stays 50.
 
 | # | Control | Actual UI function | Mechanical interaction | State |
 |--:|---|---|---|---|
@@ -17,9 +17,9 @@ The fixed target is 50 real independent controls. Thirteen have verified source 
 | 11 | Battery Stack | Bounded capacity meter | Industrial cells light according to real remaining capacity; no hidden auto-progress. | Verified preview |
 | 12 | Twin Tolerances | Dual range | A dial caliper's two jaws represent ordered lower/upper limits. | Verified preview |
 | 13 | Diagnostic Rack | Searchable combobox | Inspection sample plates slide out for matching text; select one plate by keyboard or touch. | Verified preview |
-| 14 | Fault Flag | Dismissible alert | A red fault pennant rises on error and retracts only on dismissal. | Proposed |
-| 15 | Optical Tray | File attachment | Local sample document enters a transparent receiving tray, actual selected file name and removal. | Proposed |
-| 16 | Precision Cradle | Drag/drop target | Transfer a sample part from an available bay to the inspection cradle; reject unsupported item. | Proposed |
+| 14 | Fault Flag | Dismissible alert | A red fault pennant rises on error and retracts only on dismissal. | Verified preview |
+| 15 | Optical Tray | File attachment | Local sample document enters a transparent receiving tray, actual selected file name and removal. | Verified preview |
+| 16 | Precision Cradle | Drag/drop target | Transfer a sample part from an available bay to the inspection cradle; reject unsupported item. | Verified preview |
 | 17 | Service Folio | Accordion | A robot tool case unfolds real slotted content panels through independent hinges. | Proposed |
 | 18 | Workcell Selector | Tabs | A rotating workbench presents one station and corresponding panel, focus remains correct. | Proposed |
 | 19 | Torque Limit | Threshold control | Knurled safety stop moves alongside an engraved target; app reads actual value. | Proposed |
