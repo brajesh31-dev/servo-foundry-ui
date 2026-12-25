@@ -38,11 +38,26 @@ A fixture is a small, component-specific set of real values and expectations sto
 - [Maintenance Clock](../maintenance-clock/fixtures/contract.json): local literal time normalization, invalid clear and step.
 - [Inspection Timer](../inspection-timer/fixtures/contract.json): actual idle duration clamping without fabricated start or completion.
 
+## Graph, chart, disclosure and selection fixtures
+
+- [Lens Calibration](../lens-calibration/fixtures/contract.json): actual percentage, step normalization and named reset.
+- [Joint Envelope](../joint-envelope/fixtures/contract.json): abstract ordered endpoint rules and exact local form.
+- [Routing Matrix](../routing-matrix/fixtures/contract.json): unique logical graph and invalid endpoint filter.
+- [Torque Trace](../torque-trace/fixtures/contract.json): finite array, index bounds and reset.
+- [Control Tray](../control-tray/fixtures/contract.json): true availability and silence of programmatic drawer commands.
+- [Vent Hood](../vent-hood/fixtures/contract.json): actual disclosure, disabled preservation and silent reset.
+- [Work Log](../work-log/fixtures/contract.json): multiline literal text and clipping.
+- [Code Wheels](../code-wheels/fixtures/contract.json): leading-zero local digit label and current length.
+- [Privacy Shield](../privacy-shield/fixtures/contract.json): invented sample literal form value and programmatic display mask without fake events.
+- [Tool Rack Gauge](../tool-rack-gauge/fixtures/contract.json): explicit native zero rating and bounded form state.
+- [Inspection Queue](../inspection-queue/fixtures/contract.json): one-based bounded local page and alias.
+- [Calibration Comparator](../calibration-comparator/fixtures/contract.json): independent abstract samples, signed difference and named form.
+
 ## Fixture schema
 
 A fixture's tag must match its registry entry. The purpose explains the actual source-specific behavior rather than describing a generic test. Attributes initialize a fresh element. The initial object specifies properties read from that instance. Each step may assign documented properties, optionally call reset, and assert actual normalized properties. Form expectations are exact values from FormData; null means omitted. The formAll key checks actual ordered repeated values.
 
-The programmaticEvents field is the expected number of input/change events for this particular state-only fixture. A separate user-interaction browser suite exercises native pointer and keyboard behavior. Do not rewrite a source-specific expectation merely because an implementation changed unexpectedly: inspect the actual intended contract first.
+The optional eventTypes field selects a specific event contract such as command, toggle or reveal-change; otherwise input/change are observed. The programmaticEvents field is the expected number of observed events for this particular state-only fixture. A separate user-interaction browser suite exercises native pointer and keyboard behavior. Do not rewrite a source-specific expectation merely because an implementation changed unexpectedly: inspect the actual intended contract first.
 
 Use literal synthetic values only. No secrets, personal records or production machine data belongs in a fixture. Test metadata is not an external service instruction, and the runner does not execute arbitrary script from JSON.
 
