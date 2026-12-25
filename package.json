@@ -15,13 +15,19 @@
     "iris-coupler",
     "optic-gantry",
     "tool-dock",
-    "bench-assembly"
+    "bench-assembly",
+    "gear-ratio",
+    "servo-trim",
+    "pivot-encoder"
   ],
   "exports": {
     "./iris-coupler": "./iris-coupler/iris-coupler.js",
     "./optic-gantry": "./optic-gantry/optic-gantry.js",
     "./tool-dock": "./tool-dock/tool-dock.js",
-    "./bench-assembly": "./bench-assembly/bench-assembly.js"
+    "./bench-assembly": "./bench-assembly/bench-assembly.js",
+    "./gear-ratio": "./gear-ratio/gear-ratio.js",
+    "./servo-trim": "./servo-trim/servo-trim.js",
+    "./pivot-encoder": "./pivot-encoder/pivot-encoder.js"
   },
   "scripts": {
     "test": "node tools/test-controls.cjs",
