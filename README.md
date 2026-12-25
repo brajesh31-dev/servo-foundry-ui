@@ -1,58 +1,179 @@
 # Servo Foundry UI
 
-**An original robot workshop where the mechanism is the interface.**
+![Original Servo Foundry instrument workbench, showing coupling rotor, optical rail, modular dock and robot assembly](art/servo-foundry-hero.svg)
 
-Servo Foundry is a development-stage library of physically expressive, browser-native UI controls by Brajesh Kumar. Its fixed initial scope is **50 independently useful controls**, selected once from the requested 30–300 range. The count refers to real reusable components, not demo variants, artwork files, repeats, or placeholder entries.
+**The machine is the control.** Original, reusable browser-native interactive UI mechanisms by Brajesh Kumar. This collection treats an actuated physical object as the underlying usable control rather than artwork beside a normal button.
 
-## Development status
+[Try the live gallery](https://brajesh31-dev.github.io/servo-foundry-ui/) · [Design and architecture](DESIGN.md) · [50-control roadmap](docs/ROADMAP.md) · [Making of](making-of/README.md) · [Testing](docs/TESTING.md) · [GitHub](https://github.com/brajesh31-dev/servo-foundry-ui)
 
-| Milestone | Status |
+## Contents
+
+- [Status and scope](#status-and-scope)
+- [Why this library exists](#why-this-library-exists)
+- [Current controls](#current-controls)
+- [Design and motion language](#design-and-motion-language)
+- [Quick start](#quick-start)
+- [Package and distribution status](#package-and-distribution-status)
+- [Native component integration](#native-component-integration)
+- [Accessibility and interaction boundaries](#accessibility-and-interaction-boundaries)
+- [Verification](#verification)
+- [Repository organization](#repository-organization)
+- [Reference benchmarks](#reference-benchmarks)
+- [Rights, privacy and security](#rights-privacy-and-security)
+- [Contributing and support](#contributing-and-support)
+
+## Status and scope
+
+| Milestone | Verified state |
 | --- | --- |
-| Repository creation | Complete |
-| Original workshop concepts | Defined |
-| First four interactive prototypes | Source preparation and hosted verification pending |
-| Verified live components | 0 at repository initialization |
-| Target | 50 distinct controls |
-| GitHub Pages, releases and code-only packages | Pending actual verification |
+| Repository | Public GitHub repository under `brajesh31-dev`, default branch `main` |
+| Scope | **50 independently useful controls**, fixed once from requested 30–300 range |
+| Current verified live preview | **4**, all original and individually functional |
+| Additional draft concepts | Gear Ratio, Servo Trim, Pivot Encoder; not counted as verified |
+| Hosted browser and deployment | Initial exact revision [9ab1d17](https://github.com/brajesh31-dev/servo-foundry-ui/commit/9ab1d1720434ccf9f6bc973091e1389d5aa75004) passed [GitHub Actions run 51817183917](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51817183917). All four live controls were then spot-checked directly. |
+| Current package release status | Development manifests are private; no public package or production release is asserted |
 
-We will update this table based on completed verification rather than counting prepared work as shipped.
+The current gallery is a **verified functional development preview**, not a completed production release, full 50-control library, or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
 
-## Design thesis
+## Why this library exists
 
-A person operates a physical mechanism and that same object changes the underlying UI value. The control remains meaningful without its animation, and the animation reflects the committed state. The goal is not a dashboard, an illustration beside a generic input, or themed colors on a default control.
+A UI switch, slider, picker or progress indicator can communicate state through a physical metaphor. Servo Foundry uses the visual language of a fictional robot service workshop: torque, joints, guide rails, inspection optics and service mechanisms. The moving physical object represents the value. A coupling opens or engages in response to a Boolean state. A carriage follows a numerical calibration. A tool latches into a socket only when it is selected. A working robot assembles only as the application-supplied progress changes.
 
-The workshop visual language uses enamel-coated brass, aged green-grey instrument steel, visible bolts, insulated contacts, accurately aligned rails and warm amber controls. Cyan-green indicates actual engagement, with text as a redundant indication. Original vector and procedural art is authored for the mechanisms. No reference repository's artwork, character, source code, or distinctive component scene is copied.
+This does not mean a normal form control is removed. Native semantic controls live within the mechanism so a person can use keyboard, touch or pointer. Real state is authoritative. The behavior survives without motion, sound or color, and the code does not pretend to control real equipment, store a credential, contact a service or complete a remote task.
 
-## First prototype set
+## Current controls
 
-| Original control | Actual functionality | Physical mechanism |
+| Control | Custom element | UI function | Physical feedback | Details |
+| --- | --- | --- | --- | --- |
+| [Iris Coupler](iris-coupler/index.html) | `rf-coupler` | Boolean switch | Opposing jaws move inward as the rotor engages; explicit contact state. | [Guide](iris-coupler/README.md) · [Script](iris-coupler/iris-coupler.js) |
+| [Optic Gantry](optic-gantry/index.html) | `rf-optic` | 0–100 range | The illuminated optical carriage follows the actual position along an etched screw rail. | [Guide](optic-gantry/README.md) · [Script](optic-gantry/optic-gantry.js) |
+| [Tool Dock](tool-dock/index.html) | `rf-dock` | Multiple selection | Four separate tool modules descend into physical sockets as selected, with count and names. | [Guide](tool-dock/README.md) · [Script](tool-dock/tool-dock.js) |
+| [Bench Assembly](bench-assembly/index.html) | `rf-assembly` | Controlled progress | Distinct base, left arm, right arm and optic head attach at real progress thresholds. | [Guide](bench-assembly/README.md) · [Script](bench-assembly/bench-assembly.js) |
+
+### Interaction examples
+
+- **Iris Coupler**: press or keyboard-activate the exposed rotor. Watch the actual state become engaged. Press again to reverse. The switch's accessible checked state and `value` agree with the label and artwork.
+- **Optic Gantry**: drag within the rail control or use ArrowLeft/ArrowRight, Home and End. The visible head follows the integer calibration; no fake kinetic effect changes the underlying value after release.
+- **Tool Dock**: select Sensor and Clamp to seat two independent modules. Uncheck just Sensor using Space; Clamp stays selected. The returned value is a fresh ordered array of selected IDs.
+- **Bench Assembly**: the gallery's local sample build exposes Run/Pause, Advance stage and Reset. The indicator itself follows externally set progress, revealing mechanically separate robot parts at 25/50/75/100. It is not a clickable progressbar or remote job simulator disguised as a backend.
+
+The [50-control roadmap](docs/ROADMAP.md) defines the remaining functional mechanisms. This includes a true segmented gearbox selector, two-axis gimbal, bounded detent encoder, reorderable physical rails, native form controls, timers, graph connections and state indicators. Proposed components are deliberately not installed, emitted from the registry or counted until implemented and verified.
+
+## Design and motion language
+
+See the [design system](DESIGN.md) and [original making-of](making-of/README.md). The palette combines powder-coated sage enamel, etched ink, restrained amber contact parts and jade state feedback. Controls use visible rails, durable metal chassis, deliberately exposed moving components, mechanical stops, and coordinate-aligned original vector artwork. Shadows and texture are subordinate to a readable action.
+
+A transition should have clearly distinguishable rest, gesture, commitment and settle states when meaningful. It must be reversible or cancellable where the underlying operation is reversible. If animation preferences remove interpolation, the component still reaches the exact value. The current preview deliberately uses silent, original code-rendered visual mechanisms rather than copied characters, official media or unrelated music. Selected future controls may deserve original rendered layered art, but only when aligned with the actual hit target and verified behavior.
+
+## Quick start
+
+Use a local static server or the current live Pages preview. Individual scripts are self-contained classic browser files; they can be loaded only where the relevant tag is needed.
+
+```sh
+git clone https://github.com/brajesh31-dev/servo-foundry-ui.git
+cd servo-foundry-ui
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Open the gallery at `http://127.0.0.1:8000/`. A standalone demo is available at its component path, for example `http://127.0.0.1:8000/iris-coupler/`. Keep the script, demo files and original source together. The application is static and browser-local, requires no sign-in, backend, production npm dependencies, external assets, recorded sound or analytics. Serve only the intended checkout and never place private data within the served directory.
+
+For a standalone integration:
+
+```html
+<script src="iris-coupler/iris-coupler.js" defer></script>
+<rf-coupler name="connected"></rf-coupler>
+```
+
+Use a responsive host and keep the control out of a clipping parent that would conceal its keyboard focus indicator.
+
+## Package and distribution status
+
+Each current component has an actual local npm package manifest. The manifests are development-private to avoid making unverified registry claims. These names are real local manifest names, not a promise that public registry versions exist:
+
+| Component | Local manifest name | Create a local archive |
 | --- | --- | --- |
-| Iris Coupler | Boolean switch | Engage or release the central rotor with independently moving jaws. |
-| Optic Gantry | Range input | Drag a real optical carriage along a calibration screw and track its value. |
-| Tool Dock | Multiple selection | Seat or lift independent sensor, clamp, probe and brush modules. |
-| Bench Assembly | Controlled progress indicator | The service robot gains mechanically separate parts as the supplied progress advances. |
+| Iris Coupler | `@brajesh31-dev/servo-foundry-iris-coupler` | `npm pack ./iris-coupler --offline --ignore-scripts` |
+| Optic Gantry | `@brajesh31-dev/servo-foundry-optic-gantry` | `npm pack ./optic-gantry --offline --ignore-scripts` |
+| Tool Dock | `@brajesh31-dev/servo-foundry-tool-dock` | `npm pack ./tool-dock --offline --ignore-scripts` |
+| Bench Assembly | `@brajesh31-dev/servo-foundry-bench-assembly` | `npm pack ./bench-assembly --offline --ignore-scripts` |
+| Umbrella | `@brajesh31-dev/servo-foundry-ui` | `npm pack . --offline --ignore-scripts` |
 
-Prototype source will be uploaded in coherent one-file changes. The public gallery will distinguish working source previews from verified releases.
+A packed tarball can be installed into a disposable offline consumer project with `npm install --offline --ignore-scripts /absolute/path/to/archive.tgz`. Check the actual archived paths and the browser entry point for the exact revision. The future publication target is code-only GitHub Packages and a GitHub release with checksums after quality gates. Public npm is not in scope; no `npm install` from an unverified registry URL is advertised. Code packages exclude the standalone hero illustration. Art and other media require separate provenance and license review even when original.
+
+## Native component integration
+
+Use element properties for authoritative programmatic value updates. The current controls emit composed bubbling custom `input`/`change` events when real user actions update a value. An application owns its business operations; do not infer successful storage or authorization from an animation.
+
+```html
+<script src="optic-gantry/optic-gantry.js" defer></script>
+<rf-optic name="calibration" value="32"></rf-optic>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const optic = document.querySelector('rf-optic');
+    optic.addEventListener('change', event => {
+      console.log('New calibration', event.detail.value);
+    });
+    optic.value = 50; // actual programmatic value update, not a synthetic user event
+  });
+</script>
+```
+
+`rf-coupler` exposes a Boolean checked state, the optic a bounded numeric scale, the dock a canonical array of selected module IDs, and assembly a controlled progress number. Each element has an independent open shadow root and locally scoped original vector rendering. Native semantic input, visual feedback and app integration are separate responsibilities. Form-associated controls submit their intended value where browser support permits; the progress display does not represent a form submission. See the component guide for exact property/reset behavior and current limits.
+
+Do not embed a module twice by duplicating raw scene markup with document-global IDs. Register one script and instantiate the custom element as many times as the consumer needs. Verify multi-instance behavior and scoped form integration in the consumer environment; no sweeping framework or cross-browser claim is made for a development preview.
+
+## Accessibility and interaction boundaries
+
+- Iris Coupler is a native button with switch semantics and keyboard state. Optic Gantry keeps a native range input and physical carriage visible. Tool Dock uses explicitly named native checkboxes. Bench Assembly reports a progressbar and visible numeric/status output.
+- Important state has text and semantic output, not color alone. Focus has a high contrast outline; disabled controls are genuinely disabled, not merely dimmed. Programmatic value changes do not pretend to be user actions.
+- System reduced motion suppresses decorative transitions; functional state still changes. Test keyboard, touch, pointer interruption, modal focus restoration for future relevant controls, and semantic/form-value boundaries. Use a responsive wrapper rather than crop the stage.
+- A progress animation never represents a remote success unless an integrating application supplies the actual completion state. Browser-local demo input is sample data, never actual machine control, authentication, financial approval or safety-critical operations.
+
+## Verification
+
+See [the detailed test record](docs/TESTING.md). The [initial hosted workflow](.github/workflows/pages.yml) checks registry and standalone paths, installs a pinned development-only Playwright browser runtime, executes the real gallery at 1280/390/320px, and validates the Pages artifact. The first [successful run](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51817183917) exercised real click and keyboard states, native range limits, multi-selection, progress thresholds, disabled/reset behaviors, page exceptions and horizontal overflow at all three widths, before deploying. Direct spot checks of the deployed gallery confirmed the four controls respond.
+
+To evaluate a new revision locally where the test browser is already available:
+
+```sh
+node tools/verify-site.cjs
+node tools/test-controls.cjs
+node tools/assemble-pages.cjs
+node tools/verify-site.cjs _site
+```
+
+The CI workflow supplies `PLAYWRIGHT_MODULE` for its pinned installation. No local browser pass was claimed before the initial hosted run. Repeat meaningful tests when behavior changes; do not remove a failed assertion merely to make a workflow pass. This is a functional regression gate, not a comprehensive cross-browser, full assistive technology or security audit. Confirm the exact head and deployed page before announcing each batch.
+
+## Repository organization
+
+- Root `index.html`, `gallery.css`, and `gallery.js`: the live gallery and its demonstration consumer.
+- `registry.json`: actual current source-preview inventory, target and individual entry points.
+- Each component folder: independently loadable script, standalone demo and CSS, README, package manifest and license.
+- `art/`: original reference/provenance artwork for the repository, excluded from code-only registry assets.
+- `DESIGN.md`, `making-of/README.md`, `docs/ROADMAP.md`, `docs/TESTING.md`: actual design, build and testing notes; planned work distinguished from verified behavior.
+- `tools/` and `.github/workflows/`: actual checks and deployment. Governance documents and issue/PR templates sit at root and under `.github/`.
+
+Additional per-component API guides, examples, typed declarations, fixtures and regressions are to be created as real component-specific work, not as boilerplate for a file count. A single genuine path per upstream commit and independently verified builds support understandable history.
 
 ## Reference benchmarks
 
-The following repositories are creative and engineering benchmarks, not templates:
+The four original Brajesh Kumar repositories are creative and engineering references, not templates to copy:
 
-- [CelRift UI](https://github.com/brajesh31-dev/CelRift-UI): expressive motion, native custom elements, reusable state, animation engine and contracts.
-- [StencilKit UI](https://github.com/brajesh31-dev/stencilkit-ui): material interactions, visible reversal, physical controls and event-driven commitments.
-- [RelicKit UI](https://github.com/brajesh31-dev/relickit-ui): registered rendered parts, physically meaningful contact, linked mechanisms and cancellation.
-- [ColossusKit UI](https://github.com/brajesh31-dev/colossuskit-ui): miniature scenes as native controls, visible functional animation, responsive keyboard and form integration.
+| Library | What to learn |
+| --- | --- |
+| [CelRift UI](https://github.com/brajesh31-dev/CelRift-UI) · [demo](https://brajesh31-dev.github.io/CelRift-UI/) | Expressive motion, independent custom elements, typed events and a shared animation system. |
+| [StencilKit UI](https://github.com/brajesh31-dev/stencilkit-ui) · [demo](https://brajesh31-dev.github.io/stencilkit-ui/) | Physical paper/prop interactions, clear state changes, and visible reversible actions. |
+| [RelicKit UI](https://github.com/brajesh31-dev/relickit-ui) · [demo](https://brajesh31-dev.github.io/relickit-ui/) | Registered art layers, physical linkage, meaningful contact and cancellation. |
+| [ColossusKit UI](https://github.com/brajesh31-dev/colossuskit-ui) · [demo](https://brajesh31-dev.github.io/colossuskit-ui/) | Interactive miniature scene composition, functional progress, and visible state. |
 
-## Engineering standards
+The source, selected authoring/making-of documents and representative live interactions were reviewed. Servo Foundry uses original artwork, original mechanisms, new component names, and a distinct robot workshop identity. No existing media, exact component scene, characters or code are duplicated. Do not copy or redistribute protected embedded audio.
 
-Each component should have a separate folder and native Web Component implementation, configurable values and attributes, semantic controls, real events, state and disabled behavior, reset/reversal where meaningful, touch and pointer input, keyboard navigation, visual feedback, system reduced motion, responsive sizing and tests. The application owns business actions and authorization; animation never invents a successful result.
+## Rights, privacy and security
 
-Document exact installation and usage, event payloads, input boundaries, accessibility limits, sample interactions, tests, making-of and artwork provenance. Include source, isolated demos, a searchable gallery and a manifest or registry with the verified inventory. Use meaningful documentation and fixtures, never manufactured file counts.
+Original software is [MIT licensed](LICENSE); see [NOTICE](NOTICE.md) for provenance and media boundaries. The gallery uses original authored SVG rendering and system fonts, no fan art, remote assets, telemetry or soundtrack. Public code-only package delivery is conditional on a reviewed contents inventory. No user data is sent to a service by these examples. Treat every demo as fictional; do not type credentials, control real machinery, use test values for actual safety decisions, or provide other people's data.
 
-## Distribution and verification
+Read [SECURITY.md](SECURITY.md) for suspected vulnerability reporting. Verification of a workflow or lack of production dependencies never proves absence of defects. Report meaningful problems rather than suppressing or silently dismissing them.
 
-Original authored software will use MIT. Illustrations and optional media receive explicit provenance and rights documentation; public GitHub Packages are code-only, and public npm is not in scope. Registered and installed versions, real tags and release assets are recorded only after successful verification. GitHub Pages deployment via GitHub Actions must run browser tests and validate the artifact before reporting a live component.
+## Contributing and support
 
-## Safety and privacy
-
-The controls are fictional browser-local interfaces, not actual physical machinery control or remote services. Do not enter secrets, confidential information, or dangerous commands in demos. The initial development prototype is silent. No external assets, analytics, remote requests or protected media are required.
+Start with [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) and [SUPPORT.md](SUPPORT.md). Provide exact revision, actual interaction, expected result and reproducible fictional example. Use the component's source and meaningful test context. Never submit a cosmetic duplicate as a new control. Keep the mechanical metaphor, value and real app semantics coupled. Document actual verification and limitations.
