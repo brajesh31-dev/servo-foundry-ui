@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Inspection Timer: independent local countdowns</title><link rel="stylesheet" href="../demo.css"><script src="../inspection-timer.js" defer></script></head>
+<body><main><a href="../">Inspection Timer demo</a><h1>Two independent local timers</h1><p>Neither countdown starts automatically. Observe actual accepted state changes and completion; no equipment or external action is connected.</p>
+<section><h2>Local sample A · 4 seconds</h2><rf-inspection-timer id="a" duration="4"></rf-inspection-timer><div class="actions"><button id="disable" type="button">Disable A controls</button><button id="cancel" type="button">Explicitly reset A</button></div></section>
+<section><h2>Local sample B · 7 seconds</h2><rf-inspection-timer id="b" duration="7"></rf-inspection-timer></section><section><h2>Local event log (latest ten)</h2><ol id="log" aria-live="polite"></ol><button id="clear" type="button">Clear log</button></section>
+<script>
+const a=document.querySelector('#a'),b=document.querySelector('#b'),log=document.querySelector('#log'),toggle=document.querySelector('#disable');
+function record(name,event){const item=document.createElement('li'),d=event.detail;item.textContent=name+' '+event.type+': '+d.action+' / '+d.status+' / '+d.value+' s / '+Math.round(d.remainingMs)+' ms';log.prepend(item);while(log.children.length>10)log.lastElementChild.remove();}
+for(const [name,timer] of [['A',a],['B',b]])for(const type of ['change','complete'])timer.addEventListener(type,event=>record(name,event));
+document.querySelector('#clear').addEventListener('click',()=>log.replaceChildren());
+toggle.addEventListener('click',()=>{a.disabled=!a.disabled;toggle.textContent=a.disabled?'Enable A controls':'Disable A controls';});
+document.querySelector('#cancel').addEventListener('click',()=>a.reset());
+</script></main></body></html>
