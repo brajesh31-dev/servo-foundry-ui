@@ -38,6 +38,9 @@
     "torque-trace/types.d.ts",
     "control-tray/types.d.ts",
     "vent-hood/types.d.ts",
+    "work-log/types.d.ts",
+    "code-wheels/types.d.ts",
+    "privacy-shield/types.d.ts",
     "tools/types-consumer.ts"
   ]
 }
