@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-mode-memory",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Native preset buttons select the actual active view and an explicit remembered slot.",
+  "license": "MIT",
+  "main": "mode-memory.js",
+  "files": [
+    "mode-memory.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
