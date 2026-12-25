@@ -1,0 +1,51 @@
+{
+  "tag": "rf-privacy-shield",
+  "purpose": "Invented local sample display masking never changes literal form string or emits a fake reveal event for programmatic updates",
+  "attributes": {
+    "value": "Sample only",
+    "name": "sample"
+  },
+  "initial": {
+    "value": "Sample only",
+    "revealed": false
+  },
+  "eventTypes": [
+    "input",
+    "change",
+    "reveal-change"
+  ],
+  "steps": [
+    {
+      "set": {
+        "revealed": true
+      },
+      "expect": {
+        "revealed": true,
+        "value": "Sample only"
+      },
+      "form": "Sample only"
+    },
+    {
+      "set": {
+        "disabled": true
+      },
+      "expect": {
+        "revealed": false,
+        "disabled": true
+      },
+      "form": null
+    },
+    {
+      "set": {
+        "disabled": false
+      },
+      "reset": true,
+      "expect": {
+        "revealed": false,
+        "value": "Sample only"
+      },
+      "form": "Sample only"
+    }
+  ],
+  "programmaticEvents": 0
+}
