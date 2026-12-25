@@ -28,9 +28,9 @@
 | --- | --- |
 | Repository | Public GitHub repository under `brajesh31-dev`, default branch `main` |
 | Scope | **50 independently useful controls**, fixed once from requested 30–300 range |
-| Current verified live preview | **25 of 50**, all original and individually functional |
-| Additional draft concepts | Shift Drum, Maintenance Clock, Inspection Timer are new candidates; not counted as verified |
-| Hosted browser and deployment | Exact twenty-five-control revision [8ec23aa](https://github.com/brajesh31-dev/servo-foundry-ui/commit/8ec23aa9b3c661e4ded2acbd50c0f66907f776a2) passed [GitHub Actions run 51828565010](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51828565010) at 1280/390/320px, twenty-six local code-archive installations, strict declaration checks, Pages deployment, and both CodeQL job languages. |
+| Current verified live preview | **28 of 50**, all original and individually functional |
+| Additional draft concepts | Lens Calibration, Joint Envelope and Routing Matrix are planned candidates; not counted as verified |
+| Hosted browser and deployment | Exact twenty-eight-control revision [f21494a](https://github.com/brajesh31-dev/servo-foundry-ui/commit/f21494aad3a3b8c9495285d85534925b30ab8e26) passed [GitHub Actions run 51830418413](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51830418413) at 1280/390/320px, twenty-nine local code-archive installations, strict declaration checks, Pages deployment, and both CodeQL job languages. |
 | Current package release status | Development manifests are private; no public package or production release is asserted |
 
 The current gallery is a **verified functional development preview**, not a completed production release, full 50-control library, or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
@@ -71,6 +71,10 @@ This does not mean a normal form control is removed. Native semantic controls li
 | [Serial Stamp](serial-stamp/index.html) | `rf-serial-stamp` | Bounded, validated text | The local engraving plate displays the exact text, native constraints and count. | [Guide](serial-stamp/README.md) · [Script](serial-stamp/serial-stamp.js) |
 | [Tool Tagger](tool-tagger/index.html) | `rf-tool-tagger` | Unique tag input | Label tiles seat/remove with actual normalized selected values and repeated form entries. | [Guide](tool-tagger/README.md) · [Script](tool-tagger/tool-tagger.js) |
 
+| [Shift Drum](shift-drum/index.html) | `rf-shift-drum` | Native calendar date | Three date drums mirror the actual selected Gregorian date. | [Guide](shift-drum/README.md) · [Script](shift-drum/shift-drum.js) |
+| [Maintenance Clock](maintenance-clock/index.html) | `rf-maintenance-clock` | Native local wall-clock time | Hour and minute discs follow the chosen time, with constraint validity. | [Guide](maintenance-clock/README.md) · [Script](maintenance-clock/maintenance-clock.js) |
+| [Inspection Timer](inspection-timer/index.html) | `rf-inspection-timer` | Monotonic countdown | Cam and marked ring track the local deadline; pause and resume preserve remaining time. | [Guide](inspection-timer/README.md) · [Script](inspection-timer/inspection-timer.js) |
+
 ### Interaction examples
 
 - **Iris Coupler**: press or keyboard-activate the exposed rotor. Watch the actual state become engaged. Press again to reverse. The switch's accessible checked state and `value` agree with the label and artwork.
@@ -99,6 +103,9 @@ This does not mean a normal form control is removed. Native semantic controls li
 - **Paint Cartridge**: activate the physical pigment drum to open the actual browser-native color picker. Both the material sample and readable hex value follow the chosen color.
 - **Serial Stamp**: write a bounded fictional serial string. The engraving shows literal value and actual length/validity; no arbitrary markup or hardware stamp is generated.
 - **Tool Tagger**: enter unique local label text, seat it with Enter or Add, and remove by its native button or Backspace on an empty draft. FormData captures repeated real selected labels.
+- **Shift Drum**: choose a real local calendar date; the three linked drums reflect year, month and day without an invented timezone. Native date constraints remain authoritative.
+- **Maintenance Clock**: choose local time through native input; the hour and minute discs and seconds readout reflect the valid value, not a simulated running clock.
+- **Inspection Timer**: set a local duration, start and pause the actual monotonic countdown, resume without adding paused time, or reset explicitly.
 
 The [50-control roadmap](docs/ROADMAP.md) defines the remaining functional mechanisms, including capacity meters, dual range controls, searchable pickers, native form controls, timers, graph connections and state indicators. Proposed components are deliberately not installed, emitted from the registry or counted until implemented and verified.
 
@@ -160,6 +167,9 @@ Each current component has an actual local npm package manifest. The manifests a
 | Paint Cartridge | `@brajesh31-dev/servo-foundry-paint-cartridge` | `npm pack ./paint-cartridge --offline --ignore-scripts` |
 | Serial Stamp | `@brajesh31-dev/servo-foundry-serial-stamp` | `npm pack ./serial-stamp --offline --ignore-scripts` |
 | Tool Tagger | `@brajesh31-dev/servo-foundry-tool-tagger` | `npm pack ./tool-tagger --offline --ignore-scripts` |
+| Shift Drum | `@brajesh31-dev/servo-foundry-shift-drum` | `npm pack ./shift-drum --offline --ignore-scripts` |
+| Maintenance Clock | `@brajesh31-dev/servo-foundry-maintenance-clock` | `npm pack ./maintenance-clock --offline --ignore-scripts` |
+| Inspection Timer | `@brajesh31-dev/servo-foundry-inspection-timer` | `npm pack ./inspection-timer --offline --ignore-scripts` |
 | Umbrella | `@brajesh31-dev/servo-foundry-ui` | `npm pack . --offline --ignore-scripts` |
 
 A packed tarball can be installed into a disposable offline consumer project with `npm install --offline --ignore-scripts /absolute/path/to/archive.tgz`. Check the actual archived paths and the browser entry point for the exact revision. The future publication target is code-only GitHub Packages and a GitHub release with checksums after quality gates. Public npm is not in scope; no `npm install` from an unverified registry URL is advertised. Code packages exclude the standalone hero illustration. Art and other media require separate provenance and license review even when original.
@@ -211,9 +221,11 @@ node tools/test-fifth-controls.cjs
 node tools/test-sixth-controls.cjs
 node tools/test-seventh-controls.cjs
 node tools/test-eighth-controls.cjs
+node tools/test-ninth-controls.cjs
 node tools/test-fifth-consumers.cjs
 node tools/test-sixth-consumers.cjs
 node tools/test-seventh-consumers.cjs
+node tools/test-eighth-consumers.cjs
 node tools/verify-pack.cjs
 node tools/assemble-pages.cjs
 node tools/verify-site.cjs _site
