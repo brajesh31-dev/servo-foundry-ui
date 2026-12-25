@@ -1,6 +1,6 @@
 # Torque Limit · RF-19
 
-[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/torque-limit/) · [Catalogue](../README.md)
+[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/torque-limit/) · [Catalogue](../README.md) · [Making of](MAKING-OF.md) · [Typed contract](types.d.ts) · [Consumer example](examples/consumer.html)
 
 Torque Limit is a fictional browser-local threshold input with a visible knurled stop. It is not a physical safety limiter, actuator controller, hardware calibration or measurement tool. The component compares a numeric application reading against a selected sample threshold and shows the result honestly.
 
