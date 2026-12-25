@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "noEmit": true,
+    "target": "ES2022",
+    "lib": ["DOM", "ES2022"],
+    "skipLibCheck": false,
+    "types": []
+  },
+  "files": [
+    "battery-stack/types.d.ts",
+    "twin-tolerances/types.d.ts",
+    "diagnostic-rack/types.d.ts",
+    "fault-flag/types.d.ts",
+    "optical-tray/types.d.ts",
+    "precision-cradle/types.d.ts",
+    "tools/types-consumer.ts"
+  ]
+}
