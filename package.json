@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-ui",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Original robot workshop interactive controls, development source preview",
+  "license": "MIT",
+  "type": "commonjs",
+  "files": [
+    "LICENSE",
+    "NOTICE.md",
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "registry.json",
+    "iris-coupler",
+    "optic-gantry",
+    "tool-dock",
+    "bench-assembly"
+  ],
+  "exports": {
+    "./iris-coupler": "./iris-coupler/iris-coupler.js",
+    "./optic-gantry": "./optic-gantry/optic-gantry.js",
+    "./tool-dock": "./tool-dock/tool-dock.js",
+    "./bench-assembly": "./bench-assembly/bench-assembly.js"
+  },
+  "scripts": {
+    "test": "node tools/test-controls.cjs",
+    "check": "node tools/verify-site.cjs"
+  }
+}
