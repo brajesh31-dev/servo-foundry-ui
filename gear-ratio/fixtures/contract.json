@@ -1,0 +1,53 @@
+{
+  "tag": "rf-gear-ratio",
+  "purpose": "Literal radio choice normalization and form reset",
+  "attributes": {
+    "value": "low",
+    "name": "ratio"
+  },
+  "initial": {
+    "value": "low",
+    "disabled": false
+  },
+  "steps": [
+    {
+      "set": {
+        "value": "high"
+      },
+      "expect": {
+        "value": "high"
+      },
+      "form": "high"
+    },
+    {
+      "set": {
+        "value": "invalid"
+      },
+      "expect": {
+        "value": "direct"
+      },
+      "form": "direct"
+    },
+    {
+      "set": {
+        "disabled": true
+      },
+      "expect": {
+        "disabled": true
+      },
+      "form": null
+    },
+    {
+      "set": {
+        "disabled": false
+      },
+      "reset": true,
+      "expect": {
+        "value": "low",
+        "disabled": false
+      },
+      "form": "low"
+    }
+  ],
+  "programmaticEvents": 0
+}
