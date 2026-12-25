@@ -79,3 +79,17 @@ docket.value = ["inspect", "file"];
 docket.addEventListener("change", event => { const selected: ServoFoundryDocketId[] = event.detail.value; void selected; });
 // @ts-expect-error unsupported docket item
 docket.value = ["unknown"];
+
+const paint = document.createElement("rf-paint-cartridge");
+paint.value = "#aabbcc";
+paint.addEventListener("change", event => { const color: string = event.detail.value; void color; });
+const serial = document.createElement("rf-serial-stamp");
+serial.minLength = 3; serial.maxLength = 24; serial.value = "SF-001";
+const valid: boolean = serial.checkValidity(); void valid;
+const tagger = document.createElement("rf-tool-tagger");
+tagger.limit = 8; tagger.value = ["Caliper", "Brush"];
+tagger.addEventListener("change", event => { const labels: string[] = event.detail.value; void labels; });
+// @ts-expect-error color value must be a string
+paint.value = 123;
+// @ts-expect-error tag values are strings
+tagger.value = [12];
