@@ -29,6 +29,9 @@
     "shift-drum/types.d.ts",
     "maintenance-clock/types.d.ts",
     "inspection-timer/types.d.ts",
+    "gear-ratio/types.d.ts",
+    "servo-trim/types.d.ts",
+    "pivot-encoder/types.d.ts",
     "tools/types-consumer.ts"
   ]
 }
