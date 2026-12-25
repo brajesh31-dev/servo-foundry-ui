@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-module-conveyor",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Physical optics, servo, logic and coupler pucks move along a four-slot rail; the committed array changes only when placed.",
+  "license": "MIT",
+  "main": "module-conveyor.js",
+  "files": [
+    "module-conveyor.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
