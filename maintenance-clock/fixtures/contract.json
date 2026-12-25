@@ -1,0 +1,44 @@
+{
+  "tag": "rf-maintenance-clock",
+  "purpose": "Literal local wall-clock strings, invalid time clears, step normalization and reset",
+  "attributes": {
+    "value": "09:30",
+    "step": "60",
+    "name": "time"
+  },
+  "initial": {
+    "value": "09:30",
+    "step": "60"
+  },
+  "steps": [
+    {
+      "set": {
+        "value": "09:30:00"
+      },
+      "expect": {
+        "value": "09:30"
+      },
+      "form": "09:30"
+    },
+    {
+      "set": {
+        "value": "25:00",
+        "step": "any"
+      },
+      "expect": {
+        "value": "",
+        "step": "any"
+      },
+      "form": ""
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": "09:30",
+        "step": "any"
+      },
+      "form": "09:30"
+    }
+  ],
+  "programmaticEvents": 0
+}
