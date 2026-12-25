@@ -1,0 +1,64 @@
+{
+  "tag": "rf-module-conveyor",
+  "purpose": "Actual ordered set is unique, valid and complete; malformed values retain all modules",
+  "attributes": {
+    "value": "servo,optics,logic,coupler",
+    "name": "modules"
+  },
+  "initial": {
+    "value": [
+      "servo",
+      "optics",
+      "logic",
+      "coupler"
+    ]
+  },
+  "steps": [
+    {
+      "set": {
+        "value": [
+          "coupler",
+          "bad",
+          "coupler",
+          "servo"
+        ]
+      },
+      "expect": {
+        "value": [
+          "coupler",
+          "servo",
+          "optics",
+          "logic"
+        ]
+      },
+      "form": "[\"coupler\",\"servo\",\"optics\",\"logic\"]"
+    },
+    {
+      "set": {
+        "value": []
+      },
+      "expect": {
+        "value": [
+          "optics",
+          "servo",
+          "logic",
+          "coupler"
+        ]
+      },
+      "form": "[\"optics\",\"servo\",\"logic\",\"coupler\"]"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": [
+          "servo",
+          "optics",
+          "logic",
+          "coupler"
+        ]
+      },
+      "form": "[\"servo\",\"optics\",\"logic\",\"coupler\"]"
+    }
+  ],
+  "programmaticEvents": 0
+}
