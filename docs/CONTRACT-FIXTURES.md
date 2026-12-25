@@ -53,6 +53,19 @@ A fixture is a small, component-specific set of real values and expectations sto
 - [Inspection Queue](../inspection-queue/fixtures/contract.json): one-based bounded local page and alias.
 - [Calibration Comparator](../calibration-comparator/fixtures/contract.json): independent abstract samples, signed difference and named form.
 
+## Final source-specific fixtures
+
+- [Precision Split](../precision-split/fixtures/contract.json): complementary allocation and total normalization.
+- [Axis Mode Selector](../axis-mode-selector/fixtures/contract.json): actual available local option and named omission.
+- [Workbench Zoom](../workbench-zoom/fixtures/contract.json): actual magnification lattice and bounded reset.
+- [Sensor Wake](../sensor-wake/fixtures/contract.json): caller-owned indeterminate busy Boolean without invented completion.
+- [Tray Transfer](../tray-transfer/fixtures/contract.json): unique retained local set, capacity and actual complement.
+- [Blueprint Navigator](../blueprint-navigator/fixtures/contract.json): actual bounded abstract pan/zoom partial state.
+- [Rack Position](../rack-position/fixtures/contract.json): one-based positions normalized under dimensions.
+- [Mode Memory](../mode-memory/fixtures/contract.json): independent selected/remembered local preset IDs.
+- [Workcell Banner](../workcell-banner/fixtures/contract.json): app-owned literal nonmodal notice and programmatic dismissal silence.
+- [Sample Purge](../sample-purge/fixtures/contract.json): local list replacement and reset never creates stale undo.
+
 ## Fixture schema
 
 A fixture's tag must match its registry entry. The purpose explains the actual source-specific behavior rather than describing a generic test. Attributes initialize a fresh element. The initial object specifies properties read from that instance. Each step may assign documented properties, optionally call reset, and assert actual normalized properties. Form expectations are exact values from FormData; null means omitted. The formAll key checks actual ordered repeated values.
