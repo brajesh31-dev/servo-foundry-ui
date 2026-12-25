@@ -1,0 +1,28 @@
+# Data-driven component contract fixtures
+
+A fixture is a small, component-specific set of real values and expectations stored separately from the browser test. It does not assert that artwork matches a screenshot. The [fixture runner](../tools/test-contract-fixtures.cjs) mounts a new actual registered native element, sets its documented attributes and properties, reads the normalized state, calls reset when specified, and verifies named FormData and programmatic event boundaries in Chromium at desktop and narrow widths.
+
+## Initial fixture inventory
+
+- [Gear Ratio](../gear-ratio/fixtures/contract.json): literal radio state, invalid choice normalization, disabled form omission and reset.
+- [Servo Trim](../servo-trim/fixtures/contract.json): partial vector update, actual step rounding, bounded signed axes and reset.
+- [Pivot Encoder](../pivot-encoder/fixtures/contract.json): minimum-anchored lattice, effective maximum and actual bounded integer value.
+- [Service Guard](../service-guard/fixtures/contract.json): local fictional hold duration configuration, disabled state and explicit reset without claiming confirmation.
+- [Module Conveyor](../module-conveyor/fixtures/contract.json): unique valid ordered set, preservation of the complete fixed catalog, named array serialization and reset.
+- [Core Relay](../core-relay/fixtures/contract.json): explicit caller-owned status and literal message, invalid status fallback and restoration.
+
+## Fixture schema
+
+A fixture's tag must match its registry entry. The purpose explains the actual source-specific behavior rather than describing a generic test. Attributes initialize a fresh element. The initial object specifies properties read from that instance. Each step may assign documented properties, optionally call reset, and assert actual normalized properties. Form expectations are exact values from FormData; null means omitted.
+
+The programmaticEvents field is the expected number of input/change events for this particular state-only fixture. A separate user-interaction browser suite exercises native pointer and keyboard behavior. Do not rewrite a source-specific expectation merely because an implementation changed unexpectedly: inspect the actual intended contract first.
+
+Use literal synthetic values only. No secrets, personal records or production machine data belongs in a fixture. Test metadata is not an external service instruction, and the runner does not execute arbitrary script from JSON.
+
+## Running the fixture suite
+
+```sh
+node tools/test-contract-fixtures.cjs
+```
+
+The [Pages workflow](../.github/workflows/pages.yml) supplies its pinned Playwright module. A working browser test runtime is required. Source syntax or fixture JSON parsing alone does not establish a browser pass. See [TESTING.md](TESTING.md) for exact historical runs; do not claim a new fixture passed until the actual hosted test records it.
