@@ -1,0 +1,51 @@
+{
+  "name": "Servo Foundry UI",
+  "targetComponents": 50,
+  "status": "development-source-preview",
+  "components": [
+    {
+      "slug": "iris-coupler",
+      "tag": "rf-coupler",
+      "name": "Iris Coupler",
+      "function": "boolean switch",
+      "description": "Latch the central rotor; four moving jaws seat the bearing.",
+      "entry": "iris-coupler/iris-coupler.js",
+      "demo": "iris-coupler/index.html",
+      "docs": "iris-coupler/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "optic-gantry",
+      "tag": "rf-optic",
+      "name": "Optic Gantry",
+      "function": "numeric range",
+      "description": "Move the visible optical carriage directly along a threaded guide.",
+      "entry": "optic-gantry/optic-gantry.js",
+      "demo": "optic-gantry/index.html",
+      "docs": "optic-gantry/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "tool-dock",
+      "tag": "rf-dock",
+      "name": "Tool Dock",
+      "function": "multiple selection",
+      "description": "Seat and remove independent tools inside a four-slot modular robot dock.",
+      "entry": "tool-dock/tool-dock.js",
+      "demo": "tool-dock/index.html",
+      "docs": "tool-dock/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "bench-assembly",
+      "tag": "rf-assembly",
+      "name": "Bench Assembly",
+      "function": "controlled progress",
+      "description": "Robot base, arms and optics seat as real progress crosses each assembly threshold.",
+      "entry": "bench-assembly/bench-assembly.js",
+      "demo": "bench-assembly/index.html",
+      "docs": "bench-assembly/README.md",
+      "verification": "pending-hosted-browser"
+    }
+  ]
+}
