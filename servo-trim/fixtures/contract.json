@@ -1,0 +1,61 @@
+{
+  "tag": "rf-servo-trim",
+  "purpose": "Partial vector assignment, snap to step, bound and reset",
+  "attributes": {
+    "x": "15",
+    "y": "-10",
+    "limit": "100",
+    "step": "5",
+    "name": "trim"
+  },
+  "initial": {
+    "value": {
+      "x": 15,
+      "y": -10
+    },
+    "step": 5
+  },
+  "steps": [
+    {
+      "set": {
+        "value": {
+          "x": 22
+        }
+      },
+      "expect": {
+        "value": {
+          "x": 20,
+          "y": -10
+        }
+      },
+      "form": "{\"x\":20,\"y\":-10}"
+    },
+    {
+      "set": {
+        "limit": 20,
+        "value": {
+          "x": 999,
+          "y": -999
+        }
+      },
+      "expect": {
+        "value": {
+          "x": 20,
+          "y": -20
+        }
+      },
+      "form": "{\"x\":20,\"y\":-20}"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": {
+          "x": 15,
+          "y": -10
+        }
+      },
+      "form": "{\"x\":15,\"y\":-10}"
+    }
+  ],
+  "programmaticEvents": 0
+}
