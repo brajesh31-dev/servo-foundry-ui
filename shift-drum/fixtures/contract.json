@@ -1,0 +1,41 @@
+{
+  "tag": "rf-shift-drum",
+  "purpose": "Real literal Gregorian date, invalid calendar value clears rather than guessing timezone",
+  "attributes": {
+    "value": "2028-02-29",
+    "min": "2028-01-01",
+    "max": "2028-12-31",
+    "name": "date"
+  },
+  "initial": {
+    "value": "2028-02-29"
+  },
+  "steps": [
+    {
+      "set": {
+        "value": "2027-02-29"
+      },
+      "expect": {
+        "value": ""
+      },
+      "form": ""
+    },
+    {
+      "set": {
+        "value": "2029-01-01"
+      },
+      "expect": {
+        "value": "2029-01-01"
+      },
+      "form": "2029-01-01"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": "2028-02-29"
+      },
+      "form": "2028-02-29"
+    }
+  ],
+  "programmaticEvents": 0
+}
