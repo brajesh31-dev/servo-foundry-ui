@@ -47,6 +47,7 @@ jobs:
           node tools/test-ninth-consumers.cjs
           node tools/test-early-consumers.cjs
           node tools/test-tenth-consumers.cjs
+          node tools/test-eleventh-consumers.cjs
           node tools/test-contract-fixtures.cjs
       - name: Verify original TypeScript declaration contracts
         run: |
