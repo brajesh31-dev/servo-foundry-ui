@@ -51,7 +51,10 @@
     "privacy-shield",
     "tool-rack-gauge",
     "inspection-queue",
-    "calibration-comparator"
+    "calibration-comparator",
+    "precision-split",
+    "axis-mode-selector",
+    "workbench-zoom"
   ],
   "exports": {
     "./iris-coupler": "./iris-coupler/iris-coupler.js",
