@@ -1,0 +1,68 @@
+{
+  "tag": "rf-sample-purge",
+  "purpose": "Programmatic local replacement is not a user clear, restores initial list silently and has no stale undo",
+  "attributes": {
+    "name": "samples",
+    "value": "[{\"id\":\"a\",\"label\":\"Paper A\"}]"
+  },
+  "initial": {
+    "value": [
+      {
+        "id": "a",
+        "label": "Paper A"
+      }
+    ],
+    "pending": false,
+    "canUndo": false
+  },
+  "steps": [
+    {
+      "set": {
+        "value": [
+          {
+            "id": "b",
+            "label": "Paper B"
+          },
+          {
+            "id": "b",
+            "label": "duplicate"
+          }
+        ]
+      },
+      "expect": {
+        "value": [
+          {
+            "id": "b",
+            "label": "Paper B"
+          }
+        ],
+        "canUndo": false
+      },
+      "form": "[{\"id\":\"b\",\"label\":\"Paper B\"}]"
+    },
+    {
+      "set": {
+        "value": []
+      },
+      "expect": {
+        "value": [],
+        "canUndo": false
+      },
+      "form": "[]"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": [
+          {
+            "id": "a",
+            "label": "Paper A"
+          }
+        ],
+        "canUndo": false
+      },
+      "form": "[{\"id\":\"a\",\"label\":\"Paper A\"}]"
+    }
+  ],
+  "programmaticEvents": 0
+}
