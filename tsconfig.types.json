@@ -47,6 +47,16 @@
     "precision-split/types.d.ts",
     "axis-mode-selector/types.d.ts",
     "workbench-zoom/types.d.ts",
+    "service-guard/types.d.ts",
+    "module-conveyor/types.d.ts",
+    "core-relay/types.d.ts",
+    "sensor-wake/types.d.ts",
+    "tray-transfer/types.d.ts",
+    "blueprint-navigator/types.d.ts",
+    "rack-position/types.d.ts",
+    "mode-memory/types.d.ts",
+    "workcell-banner/types.d.ts",
+    "sample-purge/types.d.ts",
     "tools/types-consumer.ts"
   ]
 }
