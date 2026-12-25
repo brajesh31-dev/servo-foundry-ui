@@ -11,6 +11,15 @@ A fixture is a small, component-specific set of real values and expectations sto
 - [Module Conveyor](../module-conveyor/fixtures/contract.json): unique valid ordered set, preservation of the complete fixed catalog, named array serialization and reset.
 - [Core Relay](../core-relay/fixtures/contract.json): explicit caller-owned status and literal message, invalid status fallback and restoration.
 
+## Capacity, interval, selection and local sample fixtures
+
+- [Battery Stack](../battery-stack/fixtures/contract.json): caller-owned capacity, max clamping and fractional low threshold.
+- [Twin Tolerances](../twin-tolerances/fixtures/contract.json): ordered pair, no crossing, explicit pair sort and named interval reset.
+- [Diagnostic Rack](../diagnostic-rack/fixtures/contract.json): actual finite option ID, unknown choice omission and reset.
+- [Fault Flag](../fault-flag/fixtures/contract.json): caller-owned notice severity, literal text and visibility restoration.
+- [Optical Tray](../optical-tray/fixtures/contract.json): empty attachment and normalized byte/accept constraints without reading bytes.
+- [Precision Cradle](../precision-cradle/fixtures/contract.json): canonical set of fictional matched parts and reset.
+
 ## Fixture schema
 
 A fixture's tag must match its registry entry. The purpose explains the actual source-specific behavior rather than describing a generic test. Attributes initialize a fresh element. The initial object specifies properties read from that instance. Each step may assign documented properties, optionally call reset, and assert actual normalized properties. Form expectations are exact values from FormData; null means omitted.
