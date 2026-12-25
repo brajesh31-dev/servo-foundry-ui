@@ -12,7 +12,7 @@
       "entry": "iris-coupler/iris-coupler.js",
       "demo": "iris-coupler/index.html",
       "docs": "iris-coupler/README.md",
-      "verification": "verified-in-fourth-source-preview"
+      "verification": "verified-in-fifth-source-preview"
     },
     {
       "slug": "optic-gantry",
@@ -23,7 +23,7 @@
       "entry": "optic-gantry/optic-gantry.js",
       "demo": "optic-gantry/index.html",
       "docs": "optic-gantry/README.md",
-      "verification": "verified-in-fourth-source-preview"
+      "verification": "verified-in-fifth-source-preview"
     },
     {
       "slug": "tool-dock",
@@ -34,7 +34,7 @@
       "entry": "tool-dock/tool-dock.js",
       "demo": "tool-dock/index.html",
       "docs": "tool-dock/README.md",
-      "verification": "verified-in-fourth-source-preview"
+      "verification": "verified-in-fifth-source-preview"
     },
     {
       "slug": "bench-assembly",
@@ -45,7 +45,7 @@
       "entry": "bench-assembly/bench-assembly.js",
       "demo": "bench-assembly/index.html",
       "docs": "bench-assembly/README.md",
-      "verification": "verified-in-fourth-source-preview"
+      "verification": "verified-in-fifth-source-preview"
     },
     {
       "slug": "gear-ratio",
@@ -56,7 +56,7 @@
       "entry": "gear-ratio/gear-ratio.js",
       "demo": "gear-ratio/index.html",
       "docs": "gear-ratio/README.md",
-      "verification": "verified-in-fourth-source-preview"
+      "verification": "verified-in-fifth-source-preview"
     },
     {
       "slug": "servo-trim",
@@ -67,7 +67,7 @@
       "entry": "servo-trim/servo-trim.js",
       "demo": "servo-trim/index.html",
       "docs": "servo-trim/README.md",
-      "verification": "verified-in-fourth-source-preview"
+      "verification": "verified-in-fifth-source-preview"
     },
     {
       "slug": "pivot-encoder",
@@ -78,7 +78,7 @@
       "entry": "pivot-encoder/pivot-encoder.js",
       "demo": "pivot-encoder/index.html",
       "docs": "pivot-encoder/README.md",
-      "verification": "verified-in-fourth-source-preview"
+      "verification": "verified-in-fifth-source-preview"
     },
     {
       "slug": "service-guard",
@@ -89,7 +89,7 @@
       "entry": "service-guard/service-guard.js",
       "demo": "service-guard/index.html",
       "docs": "service-guard/README.md",
-      "verification": "verified-in-fourth-source-preview"
+      "verification": "verified-in-fifth-source-preview"
     },
     {
       "slug": "module-conveyor",
@@ -100,7 +100,7 @@
       "entry": "module-conveyor/module-conveyor.js",
       "demo": "module-conveyor/index.html",
       "docs": "module-conveyor/README.md",
-      "verification": "verified-in-fourth-source-preview"
+      "verification": "verified-in-fifth-source-preview"
     },
     {
       "slug": "core-relay",
@@ -111,7 +111,7 @@
       "entry": "core-relay/core-relay.js",
       "demo": "core-relay/index.html",
       "docs": "core-relay/README.md",
-      "verification": "verified-in-fourth-source-preview"
+      "verification": "verified-in-fifth-source-preview"
     },
     {
       "slug": "battery-stack",
@@ -122,7 +122,7 @@
       "entry": "battery-stack/battery-stack.js",
       "demo": "battery-stack/index.html",
       "docs": "battery-stack/README.md",
-      "verification": "verified-in-fourth-source-preview"
+      "verification": "verified-in-fifth-source-preview"
     },
     {
       "slug": "twin-tolerances",
@@ -133,7 +133,7 @@
       "entry": "twin-tolerances/twin-tolerances.js",
       "demo": "twin-tolerances/index.html",
       "docs": "twin-tolerances/README.md",
-      "verification": "verified-in-fourth-source-preview"
+      "verification": "verified-in-fifth-source-preview"
     },
     {
       "slug": "diagnostic-rack",
@@ -144,7 +144,7 @@
       "entry": "diagnostic-rack/diagnostic-rack.js",
       "demo": "diagnostic-rack/index.html",
       "docs": "diagnostic-rack/README.md",
-      "verification": "verified-in-fourth-source-preview"
+      "verification": "verified-in-fifth-source-preview"
     },
     {
       "slug": "fault-flag",
@@ -155,7 +155,7 @@
       "entry": "fault-flag/fault-flag.js",
       "demo": "fault-flag/index.html",
       "docs": "fault-flag/README.md",
-      "verification": "pending-hosted-browser"
+      "verification": "verified-in-fifth-source-preview"
     },
     {
       "slug": "optical-tray",
@@ -166,7 +166,7 @@
       "entry": "optical-tray/optical-tray.js",
       "demo": "optical-tray/index.html",
       "docs": "optical-tray/README.md",
-      "verification": "pending-hosted-browser"
+      "verification": "verified-in-fifth-source-preview"
     },
     {
       "slug": "precision-cradle",
@@ -177,18 +177,51 @@
       "entry": "precision-cradle/precision-cradle.js",
       "demo": "precision-cradle/index.html",
       "docs": "precision-cradle/README.md",
+      "verification": "verified-in-fifth-source-preview"
+    },
+    {
+      "slug": "service-folio",
+      "tag": "rf-service-folio",
+      "name": "Service Folio",
+      "function": "single-open slotted accordion",
+      "description": "Three physical tool-case lids disclose real application content panels; hidden panels retain their original controls and state.",
+      "entry": "service-folio/service-folio.js",
+      "demo": "service-folio/index.html",
+      "docs": "service-folio/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "workcell-selector",
+      "tag": "rf-workcell-selector",
+      "name": "Workcell Selector",
+      "function": "manually activated accessible tabs",
+      "description": "A rotary workbench indexes to the selected station, exposing its corresponding real slotted tab panel.",
+      "entry": "workcell-selector/workcell-selector.js",
+      "demo": "workcell-selector/index.html",
+      "docs": "workcell-selector/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "torque-limit",
+      "tag": "rf-torque-limit",
+      "name": "Torque Limit",
+      "function": "bounded numeric comparator input",
+      "description": "A knurled stop moves along an engraved rail; the application-supplied fictional reading stays independent of the actual numeric threshold.",
+      "entry": "torque-limit/torque-limit.js",
+      "demo": "torque-limit/index.html",
+      "docs": "torque-limit/README.md",
       "verification": "pending-hosted-browser"
     }
   ],
-  "verifiedPreviewCount": 13,
+  "verifiedPreviewCount": 16,
   "verificationEvidence": {
-    "commit": "3d8e07c3fe5d6d2ee1f4c017444d2c3384b5c86a",
-    "pagesRun": 51822467505,
+    "commit": "3383f19b9391ddb4578045237e2841ade2d36936",
+    "pagesRun": 51823929052,
     "browserWidths": [
       1280,
       390,
       320
     ],
-    "note": "Historical exact evidence for thirteen preview controls; fourteen offline code archive installations passed. New commits need their own checks."
+    "note": "Historical exact evidence for sixteen preview controls; seventeen offline code archives passed. New commits need their own checks."
   }
 }
