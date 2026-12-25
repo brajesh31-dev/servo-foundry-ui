@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-workbench-zoom",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Actual scaling magnifies one original clipped fictional printed illustration while the housing remains fixed.",
+  "license": "MIT",
+  "main": "workbench-zoom.js",
+  "files": [
+    "workbench-zoom.js",
+    "README.md",
+    "LICENSE",
+    "index.html",
+    "demo.css"
+  ]
+}
