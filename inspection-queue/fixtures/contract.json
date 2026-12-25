@@ -1,0 +1,43 @@
+{
+  "tag": "rf-inspection-queue",
+  "purpose": "Bounded one-based actual page and alias, no automatic content or form",
+  "attributes": {
+    "pages": "4",
+    "page": "2"
+  },
+  "initial": {
+    "page": 2,
+    "pages": 4,
+    "value": 2
+  },
+  "steps": [
+    {
+      "set": {
+        "value": 99
+      },
+      "expect": {
+        "page": 4,
+        "value": 4
+      }
+    },
+    {
+      "set": {
+        "pages": 1
+      },
+      "expect": {
+        "page": 1,
+        "pages": 1
+      }
+    },
+    {
+      "set": {
+        "pages": 4
+      },
+      "reset": true,
+      "expect": {
+        "page": 2
+      }
+    }
+  ],
+  "programmaticEvents": 0
+}
