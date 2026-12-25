@@ -1,0 +1,50 @@
+{
+  "tag": "rf-inspection-timer",
+  "purpose": "Idle duration is actual bounded local time; programmatic duration does not invent a start or completion",
+  "attributes": {
+    "duration": "15"
+  },
+  "initial": {
+    "duration": 15,
+    "status": "idle",
+    "value": 15,
+    "remainingMs": 15000
+  },
+  "steps": [
+    {
+      "set": {
+        "duration": 0
+      },
+      "expect": {
+        "duration": 1,
+        "status": "idle",
+        "value": 1,
+        "remainingMs": 1000
+      }
+    },
+    {
+      "set": {
+        "duration": 999999
+      },
+      "expect": {
+        "duration": 86400,
+        "status": "idle",
+        "value": 86400
+      }
+    },
+    {
+      "set": {
+        "duration": 5,
+        "disabled": true
+      },
+      "reset": true,
+      "expect": {
+        "duration": 5,
+        "status": "idle",
+        "value": 5,
+        "disabled": true
+      }
+    }
+  ],
+  "programmaticEvents": 0
+}
