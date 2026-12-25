@@ -1,6 +1,6 @@
 # Servo Foundry UI — 50-control implementation roadmap
 
-The fixed target is 50 real independent controls. Ten have verified source previews; the other forty remain proposed or under development. Do not count a proposal, theme variant, test fixture or illustration as a shipped control. Names may be refined to preserve originality, but the target stays 50.
+The fixed target is 50 real independent controls. Thirteen have verified source previews; the other thirty-seven remain proposed or under development. Do not count a proposal, theme variant, test fixture or illustration as a shipped control. Names may be refined to preserve originality, but the target stays 50.
 
 | # | Control | Actual UI function | Mechanical interaction | State |
 |--:|---|---|---|---|
@@ -14,9 +14,9 @@ The fixed target is 50 real independent controls. Ten have verified source previ
 | 8 | Service Guard | Deliberate hold-to-confirm | Raise transparent safety cover, hold latch, commit only after threshold; short hold cancels. | Verified preview |
 | 9 | Module Conveyor | Sortable list | Drag physical module between marked assembly positions, keyboard reorder, invalid drop returns. | Verified preview |
 | 10 | Core Relay | Application status | Original service robot changes eye, tool and pose with idle, working, error or ready supplied by app. | Verified preview |
-| 11 | Battery Stack | Bounded capacity meter | Industrial cells light according to real remaining capacity; no hidden auto-progress. | Proposed |
-| 12 | Twin Tolerances | Dual range | A dial caliper's two jaws represent ordered lower/upper limits. | Proposed |
-| 13 | Diagnostic Rack | Searchable combobox | Inspection sample plates slide out for matching text; select one plate by keyboard or touch. | Proposed |
+| 11 | Battery Stack | Bounded capacity meter | Industrial cells light according to real remaining capacity; no hidden auto-progress. | Verified preview |
+| 12 | Twin Tolerances | Dual range | A dial caliper's two jaws represent ordered lower/upper limits. | Verified preview |
+| 13 | Diagnostic Rack | Searchable combobox | Inspection sample plates slide out for matching text; select one plate by keyboard or touch. | Verified preview |
 | 14 | Fault Flag | Dismissible alert | A red fault pennant rises on error and retracts only on dismissal. | Proposed |
 | 15 | Optical Tray | File attachment | Local sample document enters a transparent receiving tray, actual selected file name and removal. | Proposed |
 | 16 | Precision Cradle | Drag/drop target | Transfer a sample part from an available bay to the inspection cradle; reject unsupported item. | Proposed |
