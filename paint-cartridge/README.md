@@ -1,6 +1,6 @@
 # Paint Cartridge · RF-23
 
-[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/paint-cartridge/) · [Catalogue](../README.md)
+[Live standalone demo](https://brajesh31-dev.github.io/servo-foundry-ui/paint-cartridge/) · [Catalogue](../README.md) · [Making of](MAKING-OF.md) · [Typed contract](types.d.ts) · [Consumer example](examples/consumer.html) · [Verification notes](TESTING.md)
 
 Paint Cartridge embeds a real browser-native color picker in a mechanical pigment drum. The selected value is the actual six-digit hexadecimal color. The drum fill, separate sample and readable label follow the selection rather than pretending a decorative random color is user input.
 
