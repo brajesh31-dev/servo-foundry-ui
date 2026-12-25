@@ -1,0 +1,57 @@
+{
+  "tag": "rf-axis-mode-selector",
+  "purpose": "Actual available local option ID and form omission when none enabled",
+  "attributes": {
+    "name": "mode",
+    "value": "vertical"
+  },
+  "initial": {
+    "value": "vertical"
+  },
+  "steps": [
+    {
+      "set": {
+        "value": "legacy"
+      },
+      "expect": {
+        "value": "horizontal"
+      },
+      "form": "horizontal"
+    },
+    {
+      "set": {
+        "options": [
+          {
+            "id": "off",
+            "label": "Unavailable",
+            "disabled": true
+          }
+        ]
+      },
+      "expect": {
+        "value": ""
+      },
+      "form": null
+    },
+    {
+      "set": {
+        "options": [
+          {
+            "id": "horizontal",
+            "label": "Horizontal"
+          },
+          {
+            "id": "vertical",
+            "label": "Vertical"
+          }
+        ]
+      },
+      "reset": true,
+      "expect": {
+        "value": "vertical"
+      },
+      "form": "vertical"
+    }
+  ],
+  "programmaticEvents": 0
+}
