@@ -1,0 +1,43 @@
+{
+  "tag": "rf-tool-rack-gauge",
+  "purpose": "Native rating includes explicit zero and clamped max; named form value and restoration",
+  "attributes": {
+    "value": "3",
+    "max": "5",
+    "name": "rating"
+  },
+  "initial": {
+    "value": 3,
+    "max": 5
+  },
+  "steps": [
+    {
+      "set": {
+        "value": 0
+      },
+      "expect": {
+        "value": 0
+      },
+      "form": "0"
+    },
+    {
+      "set": {
+        "value": 99,
+        "max": 4
+      },
+      "expect": {
+        "value": 4,
+        "max": 4
+      },
+      "form": "4"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": 3
+      },
+      "form": "3"
+    }
+  ],
+  "programmaticEvents": 0
+}
