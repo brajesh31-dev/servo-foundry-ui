@@ -41,3 +41,10 @@ The leap-year check validates the Gregorian day before rendering. It does not us
 Test valid leap day and invalid nonleap day, year boundaries, invalid strings, native input selection/clear, required and range constraints, actual month/day/year display, FormData/reset/disabled fieldset, independent instances, 320px layout and reduced motion. Verify the actual browser/source revision separately. No external actions, server scheduling, network, sound or hardware are connected.
 
 Original MIT software and code-authored mechanical artwork.
+
+## Detailed developer resources
+
+- [Making of](MAKING-OF.md): original mechanical design, actual geometry, lifecycle, state/event semantics and implementation tradeoffs.
+- [Testing](TESTING.md): component-specific regression matrix and exact historical hosted evidence.
+- [Standalone consumer example](examples/consumer.html): real local application integration and boundaries.
+- [TypeScript declaration](types.d.ts): strict native custom element contract and event data; compiler verification is required for changed source.
