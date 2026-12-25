@@ -1,0 +1,5 @@
+# Actual native checklist and mechanical stamping
+
+Four independent native checkboxes overlay original stamped plates. The same checked state controls the mechanical rotation, visible checkmark and status text. Keeping the native input above the art prevents decorative geometry intercepting pointer actions. The accessible names identify each fictional item, and the progress bar is based on the actual selected count.
+
+The component normalizes selected IDs into one canonical ordered set. Bulk mark and clear are real list operations, not timers or fake completion. Named ElementInternals form values are built using repeated FormData fields. Multiple instances with different form names never confuse their selected IDs. When a bulk operation reaches the boundary, the currently disabled action transfers focus to the reciprocal usable button. The consumer example includes two actual independent dockets and a disabled fieldset. No part of a fictional checked item constitutes verification of a real task.
