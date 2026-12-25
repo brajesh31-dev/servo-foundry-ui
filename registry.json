@@ -1,7 +1,7 @@
 {
   "name": "Servo Foundry UI",
   "targetComponents": 50,
-  "status": "development-preview-verified",
+  "status": "development-preview-mixed-verification",
   "components": [
     {
       "slug": "iris-coupler",
@@ -409,6 +409,39 @@
       "demo": "privacy-shield/index.html",
       "docs": "privacy-shield/README.md",
       "verification": "verified-in-twelfth-source-preview"
+    },
+    {
+      "slug": "tool-rack-gauge",
+      "tag": "rf-tool-rack-gauge",
+      "name": "Tool Rack Gauge",
+      "function": "native discrete rating",
+      "description": "Native radio selection seats the cumulative number of actual tool bays.",
+      "entry": "tool-rack-gauge/tool-rack-gauge.js",
+      "demo": "tool-rack-gauge/index.html",
+      "docs": "tool-rack-gauge/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "inspection-queue",
+      "tag": "rf-inspection-queue",
+      "name": "Inspection Queue",
+      "function": "bounded pagination",
+      "description": "A page carriage and named native buttons select a real bounded page index and local item slice.",
+      "entry": "inspection-queue/inspection-queue.js",
+      "demo": "inspection-queue/index.html",
+      "docs": "inspection-queue/README.md",
+      "verification": "pending-hosted-browser"
+    },
+    {
+      "slug": "calibration-comparator",
+      "tag": "rf-calibration-comparator",
+      "name": "Calibration Comparator",
+      "function": "independent numeric comparison",
+      "description": "Two original mechanical columns represent independent fictional values and the exact signed difference.",
+      "entry": "calibration-comparator/calibration-comparator.js",
+      "demo": "calibration-comparator/index.html",
+      "docs": "calibration-comparator/README.md",
+      "verification": "pending-hosted-browser"
     }
   ],
   "verifiedPreviewCount": 37,
