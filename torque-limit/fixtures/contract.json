@@ -1,0 +1,49 @@
+{
+  "tag": "rf-torque-limit",
+  "purpose": "Independent fictional application reading and bounded local target; reset restores target only",
+  "attributes": {
+    "min": "3",
+    "max": "18",
+    "step": "4",
+    "value": "7",
+    "reading": "20",
+    "name": "target"
+  },
+  "initial": {
+    "value": 7,
+    "reading": 20,
+    "max": 15
+  },
+  "steps": [
+    {
+      "set": {
+        "value": 17,
+        "reading": -8
+      },
+      "expect": {
+        "value": 15,
+        "reading": -8
+      },
+      "form": "15"
+    },
+    {
+      "set": {
+        "reading": 9999999
+      },
+      "expect": {
+        "value": 15,
+        "reading": 1000000
+      },
+      "form": "15"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": 7,
+        "reading": 1000000
+      },
+      "form": "7"
+    }
+  ],
+  "programmaticEvents": 0
+}
