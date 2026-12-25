@@ -1,0 +1,51 @@
+{
+  "tag": "rf-mode-memory",
+  "purpose": "Independent active and remembered fictional preset IDs; project setters do not fabricate user memory actions",
+  "attributes": {
+    "name": "preset",
+    "value": "paper",
+    "remembered": "outline"
+  },
+  "initial": {
+    "value": "paper",
+    "remembered": "outline"
+  },
+  "eventTypes": [
+    "input",
+    "change",
+    "memory-change"
+  ],
+  "steps": [
+    {
+      "set": {
+        "value": "detail",
+        "remembered": "paper"
+      },
+      "expect": {
+        "value": "detail",
+        "remembered": "paper"
+      },
+      "form": "detail"
+    },
+    {
+      "set": {
+        "value": "bad",
+        "remembered": "bad"
+      },
+      "expect": {
+        "value": "outline",
+        "remembered": ""
+      },
+      "form": "outline"
+    },
+    {
+      "reset": true,
+      "expect": {
+        "value": "paper",
+        "remembered": "outline"
+      },
+      "form": "paper"
+    }
+  ],
+  "programmaticEvents": 0
+}
