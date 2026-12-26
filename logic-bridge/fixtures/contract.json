@@ -1,0 +1,13 @@
+{
+ "tag":"rf-logic-bridge",
+ "purpose":"Truth function derivation, copy values and native form reset",
+ "attributes":{"name":"logic","a":"","mode":"xor"},
+ "initial":{"value":{"a":true,"b":false,"mode":"xor"},"output":true},
+ "steps":[
+   {"set":{"value":{"b":true}},"expect":{"value":{"a":true,"b":true,"mode":"xor"},"output":false},"form":"{\"a\":true,\"b\":true,\"mode\":\"xor\"}"},
+   {"set":{"value":{"mode":"or"}},"expect":{"value":{"a":true,"b":true,"mode":"or"},"output":true}},
+   {"set":{"disabled":true},"expect":{"disabled":true},"form":null},
+   {"set":{"disabled":false},"reset":true,"expect":{"value":{"a":true,"b":false,"mode":"xor"},"output":true},"form":"{\"a\":true,\"b\":false,\"mode\":\"xor\"}"}
+ ],
+ "programmaticEvents":0
+}
