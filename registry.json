@@ -563,9 +563,20 @@
       "demo": "punch-tape/index.html",
       "docs": "punch-tape/README.md",
       "verification": "verified-in-punch-tape-isolated-preview"
+    },
+    {
+      "slug": "stencil-aperture",
+      "tag": "rf-stencil-aperture",
+      "name": "Stencil Aperture",
+      "function": "four-edge normalized rectangular crop control",
+      "description": "Four actual moving brass blades frame a real clipped local image field; the normalized edge coordinates drive the actual visible rectangle.",
+      "entry": "stencil-aperture/stencil-aperture.js",
+      "demo": "stencil-aperture/index.html",
+      "docs": "stencil-aperture/README.md",
+      "verification": "verified-in-stencil-aperture-isolated-preview"
     }
   ],
-  "verifiedPreviewCount": 51,
+  "verifiedPreviewCount": 52,
   "verificationEvidence": {
     "commit": "db05694cbc1f69276ddb8a75c048c6f231bfb366",
     "pagesRun": 51843737341,
@@ -591,6 +602,31 @@
         320
       ],
       "note": "Standalone browser and strict declaration contract passed. Gallery count becomes live only following successful integrated Pages deployment."
+    },
+    "verifiedGallery51": {
+      "commit": "dd704889860b1193ce73d533104df48dd6966a6f",
+      "run": 51873822955,
+      "verifyJob": 160377012723,
+      "deployJob": 160377959427,
+      "documentationRun": 51873822954,
+      "browserWidths": [
+        1280,
+        390,
+        320
+      ],
+      "note": "51 actual live controls and 52 sitemap paths verified; the 52 code-only installs and strict TypeScript passed."
+    },
+    "verifiedStencilPilot": {
+      "slug": "stencil-aperture",
+      "commit": "9fc149df205bc78f01fe99f7bca7be7383e6a801",
+      "run": 51874326632,
+      "job": 160378645682,
+      "browserWidths": [
+        1280,
+        390,
+        320
+      ],
+      "note": "Actual crop clip path, pointer, bounds, native form, independent slot/instances and strict declarations verified. Integrated Pages pending."
     }
   }
 }
