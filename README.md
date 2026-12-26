@@ -1,6 +1,6 @@
 # Servo Foundry UI
 
-![Original Servo Foundry instrument workbench, showing coupling rotor, optical rail, modular dock and robot assembly](art/servo-foundry-hero.svg)
+![Original fictional service robot in a photographic-style workshop concept study](art/service-bench.webp)
 
 **The machine is the control.** Original, reusable browser-native interactive UI mechanisms by Brajesh Kumar. This collection treats an actuated physical object as the underlying usable control rather than artwork beside a normal button.
 
@@ -36,6 +36,8 @@
 The current gallery is a **verified functional development preview**, with all 50 controls; it is not a completed production package release or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
 
 ## Why this library exists
+
+The Service Bench gallery uses a photographic-style original concept illustration, graphite and olive-green materials, and a searchable workcell index. Every card links to its standalone demonstration. The index hides and shows existing custom-element instances without replacing them: an interaction state survives a search. This presentation change does not change the 50 individual control APIs or package release status.
 
 A UI switch, slider, picker or progress indicator can communicate state through a physical metaphor. Servo Foundry uses the visual language of a fictional robot service workshop: torque, joints, guide rails, inspection optics and service mechanisms. The moving physical object represents the value. A coupling opens or engages in response to a Boolean state. A carriage follows a numerical calibration. A tool latches into a socket only when it is selected. A working robot assembles only as the application-supplied progress changes.
 
