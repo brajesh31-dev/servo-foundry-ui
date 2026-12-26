@@ -46,3 +46,5 @@ const punchTape=document.querySelector("rf-punch-tape");document.querySelector("
 const stencilAperture=document.querySelector("rf-stencil-aperture");document.querySelector("#reset-all").addEventListener("click",()=>stencilAperture.reset());
 
 const balanceRail=document.querySelector("rf-balance-rail");document.querySelector("#reset-all").addEventListener("click",()=>balanceRail.reset());
+
+const logicBridge=document.querySelector("rf-logic-bridge");document.querySelector("#reset-all").addEventListener("click",()=>logicBridge.reset());
