@@ -11,7 +11,7 @@ for(const width of [1280,390,320]){
  const weight=rail.getByRole('button',{name:/Move left virtual mass/}),box=await weight.boundingBox();await page.mouse.move(box.x+box.width/2,box.y+box.height/2);await page.mouse.down();await page.mouse.move(box.x+box.width/2-20,box.y+box.height/2,{steps:5});await page.mouse.up();
  const next=await state();assert.ok(next.value.left>45);assert.equal(next.moments.left,next.value.left*4);assert.equal(next.balanced,false);assert.ok(parseFloat(await rail.locator('.stage').evaluate(e=>e.style.getPropertyValue('--tilt')))<0);assert.equal((await page.evaluate(()=>balanceEvents.filter(e=>e.type==='change'))).length,1);
  await rail.getByRole('slider',{name:'Left distance'}).press('Home');assert.equal((await state()).value.left,10);
- await rail.getByLabel('Right virtual mass').selectOption('8');assert.equal((await state()).moments.right,480);
+ await rail.getByRole('combobox',{name:'Right virtual mass',exact:true}).selectOption('8');assert.equal((await state()).moments.right,480);
  await rail.getByRole('button',{name:/Move right virtual mass/}).press('End');assert.equal((await state()).value.right,100);assert.equal((await state()).moments.right,800);
  await rail.evaluate(e=>{e.value={left:60,right:20,leftMass:1,rightMass:3};const x=e.value;x.left=99});assert.deepEqual(await state(),{value:{left:60,right:20,leftMass:1,rightMass:3},moments:{left:60,right:60},balanced:true});
  assert.deepEqual(await page.locator('form').evaluate(f=>JSON.parse(new FormData(f).get('balance'))),{left:60,right:20,leftMass:1,rightMass:3});
