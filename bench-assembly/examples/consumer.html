@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bench Assembly: independent consumer</title>
+<link rel="stylesheet" href="../demo.css">
+<script src="../bench-assembly.js" defer></script>
+<style>fieldset{min-width:0;margin:0 0 12px;padding:6px}section{margin-block:12px}.actions{display:flex;flex-wrap:wrap;gap:6px}output#result{display:block;margin-block:12px;padding:8px;overflow-wrap:anywhere;color:#172e34;background:#eef0e2}button:focus-visible{outline:3px solid #a64515;outline-offset:2px}</style>
+</head>
+<body><main>
+<a href="../index.html">Original Bench Assembly demo</a>
+<h1>Two app-owned fictional progress values</h1>
+<p>The mechanisms are read-only progress displays. Separate host-owned buttons set sample values; they do not run a task. Neither display submits a native form or emits user change.</p>
+<section><h2>Sample A</h2><rf-assembly id="first" value="25"></rf-assembly><div class="actions"><button type="button" id="next">Advance A by 25</button><button type="button" id="reset">Reset A to zero</button></div></section><section><h2>Sample B</h2><rf-assembly id="second" value="75"></rf-assembly><div class="actions"><button type="button" id="back">Decrease B by 25</button><button type="button" id="finish">Set B to 100</button></div></section>
+<output id="result" aria-live="polite">Waiting for local module registration.</output>
+<script>
+const a=document.querySelector('#first'),b=document.querySelector('#second'),out=document.querySelector('#result');
+function report(){out.textContent=JSON.stringify({sampleA:a.value,sampleB:b.value});}
+customElements.whenDefined('rf-assembly').then(()=>{document.querySelector('#next').addEventListener('click',()=>{a.value+=25;report();});document.querySelector('#reset').addEventListener('click',()=>{a.reset();report();});document.querySelector('#back').addEventListener('click',()=>{b.value-=25;report();});document.querySelector('#finish').addEventListener('click',()=>{b.value=100;report();});report();});
+</script>
+</main></body>
+</html>
