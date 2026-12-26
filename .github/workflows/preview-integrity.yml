@@ -1,0 +1,50 @@
+name: Verify Servo Foundry code-only preview archives
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: servo-preview-archive-integrity
+  cancel-in-progress: true
+jobs:
+  packages:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Validate all package scopes without publishing
+        run: |
+          set -euo pipefail
+          slugs="$(node -p '["umbrella",...require("./registry.json").components.map(c=>c.slug)].join(" ")')"
+          for variant in brajesh31/npm brajesh31-dev/npm brajesh31-dev/github; do
+            scope="${variant%/*}"; kind="${variant#*/}"
+            for slug in $slugs; do
+              work="$RUNNER_TEMP/$scope/$kind/$slug"; mkdir -p "$work"
+              node tools/assemble-preview.mjs "$GITHUB_WORKSPACE" "$work/pkg" "$scope" "$kind" "$GITHUB_SHA" "$slug" > "$work/evidence.json"
+              npm --cache "$RUNNER_TEMP/npm-cache" pack "$work/pkg" --offline --ignore-scripts --pack-destination "$work" --json > "$work/pack.json"
+              archive="$(node -p 'require(process.argv[1])[0].filename' "$work/pack.json")"
+              node tools/check-preview.mjs "$work/pkg" "$work/evidence.json" "$work/pack.json" "$work/$archive" "$GITHUB_WORKSPACE"
+            done
+            consumer="$RUNNER_TEMP/consumer-$scope-$kind"; mkdir "$consumer"
+            printf '{"private":true,"type":"module"}\n' > "$consumer/package.json"
+            npm --cache "$RUNNER_TEMP/npm-cache" install --prefix "$consumer" --offline --ignore-scripts --no-audit --no-fund "$RUNNER_TEMP/$scope/$kind"/*/*.tgz
+            (cd "$consumer"; SCOPE="$scope" SOURCE="$GITHUB_WORKSPACE" node --input-type=module - <<'JS'
+          import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import {fileURLToPath} from 'node:url';
+          const root=process.env.SOURCE,scope=process.env.SCOPE;
+          for(const c of JSON.parse(fs.readFileSync(root+'/registry.json')).components){
+            const pristine=fs.readFileSync(root+'/'+c.entry);
+            for(const spec of ['@'+scope+'/servo-foundry-ui/'+c.slug,'@'+scope+'/servo-foundry-'+c.slug]){
+              const entry=fileURLToPath(import.meta.resolve(spec));assert.ok(pristine.equals(fs.readFileSync(entry)));
+              assert.ok(fs.readFileSync(path.join(root,c.slug,'types.d.ts')).equals(fs.readFileSync(path.join(path.dirname(entry),'types.d.ts'))));
+            }
+          }
+          console.log('Verified 108 resolved entries and matching declarations:',scope);
+          JS
+            )
+          done
