@@ -1,0 +1,36 @@
+name: Verify Balance Rail isolated preview
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'balance-rail/**'
+      - 'tools/test-balance-rail.cjs'
+      - '.github/workflows/balance-rail-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: balance-rail-pilot-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify original one-file runtime
+        run: node --check balance-rail/balance-rail.js
+      - name: Install pinned browser test runtime
+        run: |
+          npm install --prefix "$RUNNER_TEMP/balance-browser" --ignore-scripts --no-audit --no-fund playwright@1.56.0
+          "$RUNNER_TEMP/balance-browser/node_modules/.bin/playwright" install --only-shell chromium
+      - name: Exercise the independent control
+        run: |
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/balance-browser/node_modules/playwright"
+          node tools/test-balance-rail.cjs
+      - name: Verify strict independent declaration contract
+        run: |
+          npm install --prefix "$RUNNER_TEMP/balance-types" --ignore-scripts --no-audit --no-fund typescript@5.9.3
+          "$RUNNER_TEMP/balance-types/node_modules/.bin/tsc" --strict --noEmit --target ES2022 --lib DOM,ES2022 balance-rail/types.d.ts
