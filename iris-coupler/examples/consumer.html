@@ -19,7 +19,7 @@ const form=document.querySelector('#sample'), out=document.querySelector('#resul
 function report(){out.textContent=JSON.stringify([...new FormData(form).entries()]);}
 form.addEventListener('submit',e=>e.preventDefault());
 form.addEventListener('change',report);
-form.addEventListener('reset',()=>queueMicrotask(report));
+form.addEventListener('reset',()=>setTimeout(report,0));
 document.querySelector('#read').addEventListener('click',report);
 document.querySelector('#disable').addEventListener('click',()=>{const second=document.querySelector('#second');second.disabled=!second.disabled;report();});
 customElements.whenDefined('rf-coupler').then(report);
