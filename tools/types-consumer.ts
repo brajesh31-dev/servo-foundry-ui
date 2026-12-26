@@ -219,3 +219,12 @@ localRelay.status="complete";
 printView.value={x:"15"};
 // @ts-expect-error sample item label is required
 clearSamples.value=[{id:"a"}];
+
+const punchedSequence = document.createElement("rf-punch-tape");
+punchedSequence.value=["inspect","label"];
+punchedSequence.moveCursor(1);
+const inserted: boolean=punchedSequence.insert("clean"); void inserted;
+punchedSequence.addEventListener("change", e=>{ const token:"inspect"|"label"|"clean"=e.detail.value[0]; void token; });
+punchedSequence.addEventListener("cursor-change", e=>{ const cursor:number=e.detail.cursor; void cursor; });
+// @ts-expect-error only supported fictional sample token IDs
+punchedSequence.value=["unsupported"];
