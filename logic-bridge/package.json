@@ -1,0 +1,11 @@
+{
+ "name":"@brajesh31-dev/servo-foundry-logic-bridge",
+ "version":"0.0.1",
+ "private":true,
+ "description":"Original single-file zero-dependency two-input Boolean expression editor",
+ "license":"MIT",
+ "main":"logic-bridge.js",
+ "types":"types.d.ts",
+ "files":["logic-bridge.js","types.d.ts","README.md","API.md","MAKING-OF.md","TESTING.md","LICENSE","examples","fixtures"],
+ "repository":{"type":"git","url":"git+https://github.com/brajesh31-dev/servo-foundry-ui.git","directory":"logic-bridge"}
+}
