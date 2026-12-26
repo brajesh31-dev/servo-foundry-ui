@@ -63,7 +63,8 @@
     "mode-memory",
     "workcell-banner",
     "sample-purge",
-    "punch-tape"
+    "punch-tape",
+    "stencil-aperture"
   ],
   "exports": {
     "./iris-coupler": "./iris-coupler/iris-coupler.js",
@@ -94,7 +95,8 @@
     "./shift-drum": "./shift-drum/shift-drum.js",
     "./maintenance-clock": "./maintenance-clock/maintenance-clock.js",
     "./inspection-timer": "./inspection-timer/inspection-timer.js",
-    "./punch-tape": "./punch-tape/punch-tape.js"
+    "./punch-tape": "./punch-tape/punch-tape.js",
+    "./stencil-aperture": "./stencil-aperture/stencil-aperture.js"
   },
   "scripts": {
     "test": "node tools/test-controls.cjs",
