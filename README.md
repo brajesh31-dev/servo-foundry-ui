@@ -14,6 +14,7 @@
 - [Design and motion language](#design-and-motion-language)
 - [Quick start](#quick-start)
 - [Package and distribution status](#package-and-distribution-status)
+- [Verified v0.0.1 preview delivery](#verified-v001-preview-delivery)
 - [Native component integration](#native-component-integration)
 - [Accessibility and interaction boundaries](#accessibility-and-interaction-boundaries)
 - [Verification](#verification)
@@ -32,7 +33,7 @@
 | Extended roadmap | **167** is a separate long-term target. New control development is paused; the current preview delivery scope is the 54 genuine existing controls. |
 | Historical closing control families | Rack Position, Mode Memory, Workcell Banner and Sample Purge are implemented and hosted-verified |
 | Hosted browser and deployment | Exact revision [db05694](https://github.com/brajesh31-dev/servo-foundry-ui/commit/db05694cbc1f69276ddb8a75c048c6f231bfb366) passed [Pages run 51843737341](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51843737341) at 1280/390/320px, fifty-one local code-archive installations, strict declaration checks, and Pages deployment. Both [CodeQL languages](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51843736530) passed. |
-| Current package release status | Development manifests remain private; a separate original-code preview delivery process is planned. No package or registry version is asserted before verification. |
+| Current package release status | Verified v0.0.1 code-only preview: 55 public GitHub Packages and 55 named GitHub prereleases, plus 110 exact hash-verified npm stage submissions (55 per scope); registry validation and separate owner approval are required before public npm availability. Development manifests remain private; the 167-control roadmap is separate. |
 
 The 54-control gallery is a **verified functional development preview**, not a completed 167-control production package release or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
 
@@ -278,6 +279,31 @@ Each current component has an actual local npm package manifest. The manifests a
 | Umbrella | `@brajesh31-dev/servo-foundry-ui` | `npm pack . --offline --ignore-scripts` |
 
 A packed tarball can be installed into a disposable offline consumer project with `npm install --offline --ignore-scripts /absolute/path/to/archive.tgz`. Check the actual archived paths and the browser entry point for the exact revision. The future publication target is code-only GitHub Packages and a GitHub release with checksums after quality gates. Public npm is not in scope; no `npm install` from an unverified registry URL is advertised. Code packages exclude the standalone hero illustration. Art and other media require separate provenance and license review even when original.
+
+## Verified v0.0.1 preview delivery
+
+All 54 existing native controls and the umbrella package have independent original-code preview archives. The verified source revision is [4f2135b1](https://github.com/brajesh31-dev/servo-foundry-ui/commit/4f2135b1c64e9df8488af64d581f0e4f6210cead); the exact [preview release workflow](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51902154134) completed all 55 publications and their evidence files.
+
+| Route | Verified result |
+| --- | --- |
+| GitHub Pages | 54 original controls; browser, type, fixture and package-install checks passed |
+| GitHub Packages | 55 public preview packages, including umbrella and 54 single controls |
+| GitHub Releases | 55 named prereleases, each with matching archive, evidence and checksum |
+| npm personal and organization | 110 exact hash-verified npm stage submissions (55 per scope); registry validation and separate owner approval are required before public npm availability |
+| GitHub-backed jsDelivr | 54 exact standalone JavaScript byte comparisons passed |
+| npm-backed jsDelivr | Requires independently approved public npm versions; verify actual versions and CDN bytes before relying on them |
+
+[Public packages](https://github.com/brajesh31-dev?tab=packages&repo_name=servo-foundry-ui) · [GitHub releases](https://github.com/brajesh31-dev/servo-foundry-ui/releases) · [Full package directory](docs/DELIVERY-MATRIX.md).
+
+Only verified public GitHub Packages are installable from the GitHub registry subject to its normal access requirements. A single package example:
+
+~~~sh
+npm install --registry=https://npm.pkg.github.com @brajesh31-dev/servo-foundry-logic-bridge@0.0.1
+~~~
+
+Use a browser application or bundler to load the control's one-file runtime with the named package. For the umbrella use the individual subpath such as @brajesh31-dev/servo-foundry-ui/logic-bridge. The [immutable Logic Bridge CDN runtime](https://cdn.jsdelivr.net/gh/brajesh31-dev/servo-foundry-ui@4f2135b1c64e9df8488af64d581f0e4f6210cead/logic-bridge/logic-bridge.js) is a direct GitHub-backed module, distinct from npm-backed delivery.
+
+Original software is MIT licensed. The separate gallery illustration does not ship in the registry or release archives. Each preview includes one-file registered component source, matching declarations, independently authored examples and documentation, and actual test fixture evidence. The full roadmap is not a production completeness claim. npm staging does not bypass the owner's separate approval process.
 
 ## Native component integration
 
