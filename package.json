@@ -64,7 +64,8 @@
     "workcell-banner",
     "sample-purge",
     "punch-tape",
-    "stencil-aperture"
+    "stencil-aperture",
+    "balance-rail"
   ],
   "exports": {
     "./iris-coupler": "./iris-coupler/iris-coupler.js",
@@ -96,7 +97,8 @@
     "./maintenance-clock": "./maintenance-clock/maintenance-clock.js",
     "./inspection-timer": "./inspection-timer/inspection-timer.js",
     "./punch-tape": "./punch-tape/punch-tape.js",
-    "./stencil-aperture": "./stencil-aperture/stencil-aperture.js"
+    "./stencil-aperture": "./stencil-aperture/stencil-aperture.js",
+    "./balance-rail": "./balance-rail/balance-rail.js"
   },
   "scripts": {
     "test": "node tools/test-controls.cjs",
