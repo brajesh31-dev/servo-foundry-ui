@@ -574,9 +574,20 @@
       "demo": "stencil-aperture/index.html",
       "docs": "stencil-aperture/README.md",
       "verification": "verified-in-stencil-aperture-isolated-preview"
+    },
+    {
+      "slug": "balance-rail",
+      "tag": "rf-balance-rail",
+      "name": "Balance Rail",
+      "function": "weighted virtual moment comparison with draggable rail positions",
+      "description": "Two independent virtual weights physically move on a balancing rail; the real products of distance and mass determine its tilt and exact equilibrium.",
+      "entry": "balance-rail/balance-rail.js",
+      "demo": "balance-rail/index.html",
+      "docs": "balance-rail/README.md",
+      "verification": "verified-in-balance-rail-isolated-preview"
     }
   ],
-  "verifiedPreviewCount": 52,
+  "verifiedPreviewCount": 53,
   "verificationEvidence": {
     "commit": "db05694cbc1f69276ddb8a75c048c6f231bfb366",
     "pagesRun": 51843737341,
@@ -627,6 +638,31 @@
         320
       ],
       "note": "Actual crop clip path, pointer, bounds, native form, independent slot/instances and strict declarations verified. Integrated Pages pending."
+    },
+    "verifiedGallery52": {
+      "commit": "98515b3ecb58719227421f09fa7da0c2ab94b7da",
+      "run": 51874627475,
+      "verifyJob": 160379577729,
+      "deployJob": 160380401256,
+      "documentationRun": 51874627453,
+      "browserWidths": [
+        1280,
+        390,
+        320
+      ],
+      "note": "52 actual live controls, 53 sitemap paths, 53 code-only installations and strict TypeScript verified."
+    },
+    "verifiedBalancePilot": {
+      "slug": "balance-rail",
+      "commit": "659943f1f6ffae654d6b93ac22181f8955cec12b",
+      "run": 51875179322,
+      "job": 160381353113,
+      "browserWidths": [
+        1280,
+        390,
+        320
+      ],
+      "note": "Actual moments, physical tilt, transport, keyboard, native forms, independent instances and strict declarations passed. Integrated Pages pending."
     }
   }
 }
