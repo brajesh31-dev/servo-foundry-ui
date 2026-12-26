@@ -29,7 +29,10 @@ const url=slug=>pathToFileURL(path.resolve(__dirname,'..',slug,'examples/consume
     await read([['couplerA','on']]);
     await page.locator('#disable').click();
     await page.getByRole('button',{name:'Restore connected values'}).click();
-    await read([['couplerA','on']]);assert.equal(await couplerB.evaluate(e=>e.checked),false);
+    assert.equal(await couplerA.evaluate(e=>e.checked),true);
+    assert.equal(await couplerB.evaluate(e=>e.checked),false);
+    assert.deepEqual(await page.locator('#sample').evaluate(f=>[...new FormData(f).entries()]),[['couplerA','on']]);
+    await read([['couplerA','on']]);
     await noOverflow();
 
     await page.goto(url('optic-gantry'));
@@ -40,7 +43,10 @@ const url=slug=>pathToFileURL(path.resolve(__dirname,'..',slug,'examples/consume
     assert.equal(await opticA.evaluate(e=>e.value),45);
     await page.locator('#disable').click();assert.equal(await opticB.getByRole('slider').isDisabled(),true);
     await read([['positionA','45']]);await page.locator('#disable').click();
-    await page.getByRole('button',{name:'Restore connected values'}).click();await read([['positionA','32'],['positionB','68']]);
+    await page.getByRole('button',{name:'Restore connected values'}).click();
+    assert.equal(await opticA.evaluate(e=>e.value),32);assert.equal(await opticB.evaluate(e=>e.value),68);
+    assert.deepEqual(await page.locator('#sample').evaluate(f=>[...new FormData(f).entries()]),[['positionA','32'],['positionB','68']]);
+    await read([['positionA','32'],['positionB','68']]);
     await noOverflow();
 
     await page.goto(url('tool-dock'));
@@ -51,7 +57,10 @@ const url=slug=>pathToFileURL(path.resolve(__dirname,'..',slug,'examples/consume
     await page.locator('#disable').click();assert.equal(await dockB.getByRole('checkbox',{name:'Brush'}).isDisabled(),true);
     await read({bankA:['SEN','PRO'],bankB:[]});
     await page.locator('#disable').click();
-    await page.getByRole('button',{name:'Restore connected selections'}).click();await read({bankA:['SEN','CLP'],bankB:['BRU']});
+    await page.getByRole('button',{name:'Restore connected selections'}).click();
+    assert.deepEqual(await dockA.evaluate(e=>e.value),['SEN','CLP']);assert.deepEqual(await dockB.evaluate(e=>e.value),['BRU']);
+    assert.deepEqual(await page.locator('#sample').evaluate(f=>{const data=new FormData(f);return {bankA:data.getAll('bankA'),bankB:data.getAll('bankB')};}),{bankA:['SEN','CLP'],bankB:['BRU']});
+    await read({bankA:['SEN','CLP'],bankB:['BRU']});
     await noOverflow();
 
     await page.goto(url('bench-assembly'));
