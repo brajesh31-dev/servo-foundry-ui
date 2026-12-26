@@ -28,8 +28,8 @@
 | --- | --- |
 | Repository | Public GitHub repository under `brajesh31-dev`, default branch `main` |
 | Scope | Historical 50 controls completed; **167 distinct controls** is the confirmed expansion target |
-| Latest verified live checkpoint | **52**, including Punch Tape and Stencil Aperture; [run 51874627475](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51874627475) passed full checks and deployment |
-| Expanded source | **53** including Balance Rail (isolated browser [run 51875179322](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51875179322) passed); integrated gallery deployment requires its own hosted evidence |
+| Latest verified live checkpoint | **53**, including Punch Tape, Stencil Aperture and Balance Rail; [run 51875448483](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51875448483) passed full checks and deployment |
+| Expanded source | **54** including Logic Bridge (isolated browser [run 51875989553](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51875989553) passed); integrated gallery deployment requires its own hosted evidence |
 | Historical closing control families | Rack Position, Mode Memory, Workcell Banner and Sample Purge are implemented and hosted-verified |
 | Hosted browser and deployment | Exact revision [db05694](https://github.com/brajesh31-dev/servo-foundry-ui/commit/db05694cbc1f69276ddb8a75c048c6f231bfb366) passed [Pages run 51843737341](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51843737341) at 1280/390/320px, fifty-one local code-archive installations, strict declaration checks, and Pages deployment. Both [CodeQL languages](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51843736530) passed. |
 | Current package release status | Development manifests are private; no public package or production release is asserted |
@@ -47,6 +47,10 @@ The original 50-control gallery is a **verified functional development preview**
 ## Balance Rail (RF-053)
 
 [Standalone source demo](balance-rail/index.html) · [API](balance-rail/API.md) · [Testing](balance-rail/TESTING.md). Drag the two virtual weights along their beam to change distance, choose a local mass, and see the actual product values and calculated physical tilt. Everything lives in a single zero-dependency native custom-element script; no real equipment is involved.
+
+## Logic Bridge (RF-054)
+
+[Standalone source demo](logic-bridge/index.html) · [API](logic-bridge/API.md) · [Testing](logic-bridge/TESTING.md). Two independent mechanical relay levers and an AND/OR/XOR rule select a real Boolean expression. The original vector signal path and physical lamp illuminate from the actual computed result. Single-file zero-dependency runtime; no hardware operation.
 
 ## Why this library exists
 
@@ -121,6 +125,7 @@ This does not mean a normal form control is removed. Native semantic controls li
 | [Punch Tape](punch-tape/index.html) | `rf-punch-tape` | Ordered sequence editor | Punch an actual sequence token at the current transport position and remove previous entries. | [Guide](punch-tape/README.md) · [Script](punch-tape/punch-tape.js) |
 | [Stencil Aperture](stencil-aperture/index.html) | `rf-stencil-aperture` | Four-edge crop editor | Move four actual blades over a real clipped local image region. | [Guide](stencil-aperture/README.md) · [Script](stencil-aperture/stencil-aperture.js) |
 | [Balance Rail](balance-rail/index.html) | `rf-balance-rail` | Weighted virtual moment comparator | Move the actual weights and compare the actual products, which drive the beam tilt. | [Guide](balance-rail/README.md) · [Script](balance-rail/balance-rail.js) |
+| [Logic Bridge](logic-bridge/index.html) | `rf-logic-bridge` | Two-input Boolean expression | Independent switches and logic rule determine the actual output trace and lamp. | [Guide](logic-bridge/README.md) · [Script](logic-bridge/logic-bridge.js) |
 
 ### Interaction examples
 
@@ -179,6 +184,7 @@ This does not mean a normal form control is removed. Native semantic controls li
 - **Punch Tape**: each punch records a canonical hole pattern and advances the actual sequence cursor. Transport repositions insertion, and removal deletes the previous token.
 - **Stencil Aperture**: four independent blades clip the actual specimen field; moving an edge preserves the minimum opening and the committed normalized crop rectangle.
 - **Balance Rail**: changing either virtual weight position or mass updates the actual moments, beam angle and exact balanced status.
+- **Logic Bridge**: independent input levers and the selected AND/OR/XOR rule compute the actual output, with corresponding trace and lamp states.
 
 The [167-control expansion roadmap](docs/ROADMAP.md) records all implemented and historically verified functional mechanisms. Developer contracts and distribution verification are tracked separately.
 
@@ -268,6 +274,7 @@ Each current component has an actual local npm package manifest. The manifests a
 | Punch Tape | `@brajesh31-dev/servo-foundry-punch-tape` | `npm pack ./punch-tape --offline --ignore-scripts` |
 | Stencil Aperture | `@brajesh31-dev/servo-foundry-stencil-aperture` | `npm pack ./stencil-aperture --offline --ignore-scripts` |
 | Balance Rail | `@brajesh31-dev/servo-foundry-balance-rail` | `npm pack ./balance-rail --offline --ignore-scripts` |
+| Logic Bridge | `@brajesh31-dev/servo-foundry-logic-bridge` | `npm pack ./logic-bridge --offline --ignore-scripts` |
 | Umbrella | `@brajesh31-dev/servo-foundry-ui` | `npm pack . --offline --ignore-scripts` |
 
 A packed tarball can be installed into a disposable offline consumer project with `npm install --offline --ignore-scripts /absolute/path/to/archive.tgz`. Check the actual archived paths and the browser entry point for the exact revision. The future publication target is code-only GitHub Packages and a GitHub release with checksums after quality gates. Public npm is not in scope; no `npm install` from an unverified registry URL is advertised. Code packages exclude the standalone hero illustration. Art and other media require separate provenance and license review even when original.
