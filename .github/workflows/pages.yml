@@ -27,6 +27,7 @@ jobs:
         run: |
           export PLAYWRIGHT_MODULE="$RUNNER_TEMP/servo-browser/node_modules/playwright"
           node tools/test-controls.cjs
+          node tools/test-original-consumers.cjs
           node tools/test-gallery-identity.cjs
           node tools/test-punch-tape.cjs
           node tools/test-stencil-aperture.cjs
