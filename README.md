@@ -28,13 +28,13 @@
 | --- | --- |
 | Repository | Public GitHub repository under `brajesh31-dev`, default branch `main` |
 | Scope | Historical 50 controls completed; **167 distinct controls** is the confirmed expansion target |
-| Latest verified live checkpoint | **53**, including Punch Tape, Stencil Aperture and Balance Rail; [run 51875448483](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51875448483) passed full checks and deployment |
-| Expanded source | **54** including Logic Bridge (isolated browser [run 51875989553](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51875989553) passed); integrated gallery deployment requires its own hosted evidence |
+| Latest verified live checkpoint | **54** existing controls, including Logic Bridge; [Pages run 51877165899](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51877165899) passed on exact [source revision dc0ecdc](https://github.com/brajesh31-dev/servo-foundry-ui/commit/dc0ecdcedd0b0a89a9dea8043156cfa66d178942). |
+| Extended roadmap | **167** is a separate long-term target. New control development is paused; the current preview delivery scope is the 54 genuine existing controls. |
 | Historical closing control families | Rack Position, Mode Memory, Workcell Banner and Sample Purge are implemented and hosted-verified |
 | Hosted browser and deployment | Exact revision [db05694](https://github.com/brajesh31-dev/servo-foundry-ui/commit/db05694cbc1f69276ddb8a75c048c6f231bfb366) passed [Pages run 51843737341](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51843737341) at 1280/390/320px, fifty-one local code-archive installations, strict declaration checks, and Pages deployment. Both [CodeQL languages](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51843736530) passed. |
-| Current package release status | Development manifests are private; no public package or production release is asserted |
+| Current package release status | Development manifests remain private; a separate original-code preview delivery process is planned. No package or registry version is asserted before verification. |
 
-The original 50-control gallery is a **verified functional development preview**; the expansion adds individually validated mechanisms, and it is not a completed production package release or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
+The 54-control gallery is a **verified functional development preview**, not a completed 167-control production package release or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
 
 ## Punch Tape (RF-051)
 
