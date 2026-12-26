@@ -1,0 +1,12 @@
+{
+  "tag":"rf-stencil-aperture",
+  "purpose":"Normalized crop and independent native form value",
+  "attributes":{"name":"crop","left":"10","top":"20","right":"90","bottom":"80"},
+  "initial":{"value":{"left":10,"top":20,"right":90,"bottom":80},"disabled":false},
+  "steps":[
+    {"set":{"value":{"left":-12,"top":95,"right":150,"bottom":2}},"expect":{"value":{"left":0,"top":90,"right":100,"bottom":100}},"form":"{\"left\":0,\"top\":90,\"right\":100,\"bottom\":100}"},
+    {"set":{"disabled":true},"expect":{"disabled":true},"form":null},
+    {"set":{"disabled":false},"reset":true,"expect":{"value":{"left":10,"top":20,"right":90,"bottom":80}},"form":"{\"left\":10,\"top\":20,\"right\":90,\"bottom\":80}"}
+  ],
+  "programmaticEvents":0
+}
