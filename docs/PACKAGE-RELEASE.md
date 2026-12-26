@@ -60,7 +60,7 @@ The public gallery contains 54 actual registered controls. The historical produc
 | jsDelivr (GitHub-backed) | 54 pinned runtime module links | Direct byte comparison against the exact Git commit |
 | npm-backed CDN | Only after owner-approved public npm versions exist | Separate public registry and CDN verification |
 
-The exact package names derive from the verified development manifests. Scope changes for preview archives must take place in isolated output directories; the committed manifests stay private. The no-dependency standalone JavaScript entry and its declaration are checked against source bytes. Package documentation should identify the actual scoped name and exact preview version, with no assumption that a prepared archive is public.
+The exact package names derive from the verified development manifests. See the [preview delivery matrix](DELIVERY-MATRIX.md) for the full package and release directory. Scope changes for preview archives must take place in isolated output directories; the committed manifests stay private. The no-dependency standalone JavaScript entry and its declaration are checked against source bytes. Package documentation should identify the actual scoped name and exact preview version, with no assumption that a prepared archive is public.
 
 ~~~mermaid
 flowchart TD
@@ -76,3 +76,8 @@ flowchart TD
 ~~~
 
 Only authored software and relevant documentation belong in registry packages. Servo Foundry's original graphics are procedural vector rendering in the runtime, rather than separate copied illustrations or external media. The gallery's independent artwork is deliberately excluded under the [source and media notice](../NOTICE.md). No audio files, external images, gallery files, caches or credentials are allowed. A staged registry record is not a live public npm version: the maintainer must independently approve it according to npm's ordinary authentication and stage review requirements. No direct public npm publishing or registry-security change is in scope.
+
+
+## Verified preview delivery checkpoint
+
+The independently verified code-only preview v0.0.1 uses exact source 4f2135b1c64e9df8488af64d581f0e4f6210cead. The [successful preview workflow](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51902154134) published one umbrella plus 54 independent GitHub Packages, and created 55 versioned prereleases. All package names were confirmed in the public visibility-filtered [registry inventory](https://github.com/brajesh31-dev?tab=packages&repo_name=servo-foundry-ui) and each release archive and evidence digest matched the independent local rebuild. 165 package variants and 324 installed module resolutions passed, including declarations. Each runtime file matched a pinned GitHub-backed jsDelivr resource. 110 exact hash-verified npm stage submissions (55 per scope); registry validation and separate owner approval are required before public npm availability. Direct npm publication and owner approval are intentionally outside this workflow. The historical production gate remains separate and the 167-control roadmap is unchanged.
