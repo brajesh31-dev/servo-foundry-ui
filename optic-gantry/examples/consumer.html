@@ -17,7 +17,7 @@
 <script>
 const form=document.querySelector('#sample'),out=document.querySelector('#result');
 function report(){out.textContent=JSON.stringify([...new FormData(form).entries()]);}
-form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('change',report);form.addEventListener('reset',()=>queueMicrotask(report));
+form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('change',report);form.addEventListener('reset',()=>setTimeout(report,0));
 document.querySelector('#read').addEventListener('click',report);
 document.querySelector('#set').addEventListener('click',()=>{form.querySelector('rf-optic').value=45;report();});
 document.querySelector('#disable').addEventListener('click',()=>{const fieldset=document.querySelector('#second');fieldset.disabled=!fieldset.disabled;report();});
