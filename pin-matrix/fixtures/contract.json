@@ -1,0 +1,13 @@
+{
+ "tag":"rf-pin-matrix",
+ "purpose":"Matrix shape, Boolean normalization and native form behavior",
+ "attributes":{"name":"mask","rows":"2","cols":"3","value":"[[true,false,true],[false,true,false]]"},
+ "initial":{"rows":2,"cols":3,"value":[[true,false,true],[false,true,false]],"selectedCount":3},
+ "steps":[
+   {"set":{"value":[[true,1,false],[false,true]]},"expect":{"value":[[true,false,false],[false,true,false]],"selectedCount":2},"form":"[[true,false,false],[false,true,false]]"},
+   {"set":{"cols":2},"expect":{"cols":2,"value":[[true,false],[false,true]],"selectedCount":2},"form":"[[true,false],[false,true]]"},
+   {"set":{"disabled":true},"expect":{"disabled":true},"form":null},
+   {"set":{"disabled":false,"cols":3},"reset":true,"expect":{"value":[[true,false,true],[false,true,false]],"selectedCount":3},"form":"[[true,false,true],[false,true,false]]"}
+ ],
+ "programmaticEvents":0
+}
