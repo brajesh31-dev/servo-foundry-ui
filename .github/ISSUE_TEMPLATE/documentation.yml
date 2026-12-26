@@ -1,0 +1,39 @@
+name: Documentation or integration correction
+description: Report an inaccurate API, install command, example, accessibility note or developer guide.
+title: "[Docs]: "
+body:
+  - type: input
+    id: subject
+    attributes:
+      label: Exact component or repository guide
+      description: Include the component name, folder or documentation URL and source revision if available.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What did the guide say and what did you observe?
+      description: Provide a small reproducible example using fictional data. Avoid confidential information or credentials.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Suggested correction
+      description: Explain the actual behavior, install route or public contract that the guide should describe. Distinguish a staged package from a public version.
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: Browser, viewport, runtime or package version
+      description: Provide only information relevant to reproducing the issue.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Reporting checklist
+      options:
+        - label: I removed sensitive values and did not include private credentials.
+          required: true
+        - label: This is a documentation issue, rather than a vulnerability requiring private reporting.
+          required: true
