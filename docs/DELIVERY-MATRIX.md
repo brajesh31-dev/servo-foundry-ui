@@ -1,6 +1,6 @@
 # Servo Foundry UI preview package directory
 
-The current preview delivery inventory comprises the 54 verified existing mechanisms, not the separate 167-control roadmap. Each independent package registers its own browser-native element; the umbrella exposes separate component subpaths. A registry name, private development manifest or stage record is not an installable public npm version. The following target names and tags are **planned identifiers** until verified on the actual registry and release list.
+The current preview delivery inventory comprises the 54 verified existing mechanisms, not the separate 167-control roadmap. Each independent package registers its own browser-native element; the umbrella exposes separate component subpaths. A registry name, private development manifest or stage record is not an installable public npm version. All 55 GitHub registry names and tags are verified at v0.0.1. The 110 npm stage submissions were checked against the exact scoped names and archive hashes; 110 exact hash-verified npm stage submissions (55 per scope); registry validation and separate owner approval are required before public npm availability. The public npm registry has a separate owner-approval step.
 
 | Control | Tag | Personal npm target | Organization npm / GitHub Packages target | GitHub preview tag |
 |---|---|---|---|---|
@@ -68,7 +68,7 @@ Install the exact individually verified GitHub package via the GitHub Packages r
 npm install --registry=https://npm.pkg.github.com @brajesh31-dev/servo-foundry-logic-bridge@0.0.1
 ~~~
 
-This is a planned installation command, not a claim the package exists before verification. In a browser bundler, import the named package as a side-effect to register its custom element. For the umbrella, import the specific subpath (for example @brajesh31-dev/servo-foundry-ui/logic-bridge). The source is a one-file classic browser script, dependency free and designed to run in a DOM rather than in a server-side Node process. The package also includes the matching declaration, manual integration example and component-specific source documentation.
+This exact GitHub Packages preview has been verified publicly visible. Consumer access remains subject to normal GitHub Packages registry requirements. In a browser bundler, import the named package as a side-effect to register its custom element. For the umbrella, import the specific subpath (for example @brajesh31-dev/servo-foundry-ui/logic-bridge). The source is a one-file classic browser script, dependency free and designed to run in a DOM rather than in a server-side Node process. The package also includes the matching declaration, manual integration example and component-specific source documentation.
 
 ## Artwork, provenance, and security
 
@@ -77,3 +77,10 @@ The code-only archive contains original software and approved developer document
 ## Verification
 
 Every published preview should link its exact successful source revision, release evidence and SHA-256. Package visibility must be confirmed using the actual package registry. A staged npm version must show an actual stage ID and corresponding SHA-1 package shasum with matching scope/version and access/tag; it becomes a public npm version only after separate owner approval. Immutable GitHub-backed CDN links are independent from the npm-backed CDN. Read [release process](PACKAGE-RELEASE.md) for the complete gate and failure behavior.
+
+
+## Release evidence — 2026-12-26
+
+[Verified GitHub publication workflow](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51902154134) completed all 55 archive and registry jobs. The [release list](https://github.com/brajesh31-dev/servo-foundry-ui/releases) contains one umbrella and 54 single-control names; independent SHA-256 comparison confirmed the archive, evidence inventory and checksum for every release. The source revision is 4f2135b1c64e9df8488af64d581f0e4f6210cead, and the final Pages, archive, document and CodeQL checks at that revision passed. Each of the 54 one-file modules also matched its immutable GitHub-backed CDN bytes. The shared source and gallery remain unchanged by distribution.
+
+The personal and existing organization scope staging records were independently matched to the package tarball shasum, exact version and stage identifiers. 110 exact hash-verified npm stage submissions (55 per scope); registry validation and separate owner approval are required before public npm availability. No owner approval has been performed by this repository workflow. Public npm versions and npm-backed CDN URLs can be verified after independent approval.
