@@ -235,3 +235,10 @@ const cropWidth:number=cropAperture.value.right-cropAperture.value.left;void cro
 cropAperture.addEventListener("change", e=>{const edge:number=e.detail.value.top;void edge;});
 // @ts-expect-error normalized edges are numeric
 cropAperture.value={left:"20"};
+
+const momentBalance=document.createElement("rf-balance-rail");
+momentBalance.value={left:50,leftMass:4};
+const leftMoment:number=momentBalance.moments.left;void leftMoment;
+momentBalance.addEventListener("change",e=>{const level:boolean=e.detail.balanced;void level;});
+// @ts-expect-error distance is a number
+momentBalance.value={right:"30"};
