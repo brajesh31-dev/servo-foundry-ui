@@ -242,3 +242,10 @@ const leftMoment:number=momentBalance.moments.left;void leftMoment;
 momentBalance.addEventListener("change",e=>{const level:boolean=e.detail.balanced;void level;});
 // @ts-expect-error distance is a number
 momentBalance.value={right:"30"};
+
+const booleanBridge=document.createElement("rf-logic-bridge");
+booleanBridge.value={a:true,mode:"xor"};
+const booleanOutput:boolean=booleanBridge.output;void booleanOutput;
+booleanBridge.addEventListener("change",e=>{const output:boolean=e.detail.output;void output;});
+// @ts-expect-error only the three specified Boolean rules
+booleanBridge.value={mode:"invalid"};
