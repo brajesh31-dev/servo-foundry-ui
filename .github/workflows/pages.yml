@@ -30,6 +30,7 @@ jobs:
           node tools/test-gallery-identity.cjs
           node tools/test-punch-tape.cjs
           node tools/test-stencil-aperture.cjs
+          node tools/test-balance-rail.cjs
           node tools/test-next-controls.cjs
           node tools/test-third-controls.cjs
           node tools/test-fourth-controls.cjs
