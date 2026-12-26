@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tool Dock: independent consumer</title>
+<link rel="stylesheet" href="../demo.css">
+<script src="../tool-dock.js" defer></script>
+<style>fieldset{min-width:0;margin:0 0 12px;padding:6px}section{margin-block:12px}.actions{display:flex;flex-wrap:wrap;gap:6px}output#result{display:block;margin-block:12px;padding:8px;overflow-wrap:anywhere;color:#172e34;background:#eef0e2}button:focus-visible{outline:3px solid #a64515;outline-offset:2px}</style>
+</head>
+<body><main>
+<a href="../index.html">Original Tool Dock demo</a>
+<h1>Independent banks with repeated native form fields</h1>
+<p>Select any workshop module. Each named bank contributes one entry per seated ID. Use getAll for a bank rather than get. Both names are set before connection.</p>
+<form id="sample"><fieldset><legend>Bank A</legend><rf-dock name="bankA" value="SEN,CLP"></rf-dock></fieldset><fieldset id="second"><legend>Bank B</legend><rf-dock name="bankB" value="BRU"></rf-dock></fieldset><div class="actions"><button type="button" id="read">Read local entries</button><button type="button" id="set">Set A to Sensor and Probe</button><button type="reset">Restore connected selections</button><button type="button" id="disable">Toggle second fieldset disabled</button></div></form>
+<output id="result" aria-live="polite">Waiting for local module registration.</output>
+<script>
+const form=document.querySelector('#sample'),out=document.querySelector('#result');
+function report(){const data=new FormData(form);out.textContent=JSON.stringify({bankA:data.getAll('bankA'),bankB:data.getAll('bankB')});}
+form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('change',report);form.addEventListener('reset',()=>queueMicrotask(report));
+document.querySelector('#read').addEventListener('click',report);document.querySelector('#set').addEventListener('click',()=>{form.querySelector('rf-dock').value=['SEN','PRO'];report();});
+document.querySelector('#disable').addEventListener('click',()=>{const fieldset=document.querySelector('#second');fieldset.disabled=!fieldset.disabled;report();});
+customElements.whenDefined('rf-dock').then(report);
+</script>
+</main></body>
+</html>
