@@ -1,0 +1,25 @@
+{
+  "name": "@brajesh31-dev/servo-foundry-punch-tape",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Original zero-dependency mechanical punch-tape ordered sequence editor",
+  "license": "MIT",
+  "main": "punch-tape.js",
+  "types": "types.d.ts",
+  "files": [
+    "punch-tape.js",
+    "types.d.ts",
+    "README.md",
+    "API.md",
+    "MAKING-OF.md",
+    "TESTING.md",
+    "LICENSE",
+    "examples",
+    "fixtures"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/servo-foundry-ui.git",
+    "directory": "punch-tape"
+  }
+}
