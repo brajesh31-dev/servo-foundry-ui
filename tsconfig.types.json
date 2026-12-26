@@ -60,6 +60,7 @@
     "punch-tape/types.d.ts",
     "stencil-aperture/types.d.ts",
     "balance-rail/types.d.ts",
+    "logic-bridge/types.d.ts",
     "tools/types-consumer.ts"
   ]
 }
