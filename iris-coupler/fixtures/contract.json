@@ -1,0 +1,58 @@
+{
+  "tag": "rf-coupler",
+  "purpose": "Boolean aliases, named native checkbox-style submission and reset",
+  "attributes": {
+    "checked": "",
+    "name": "coupler"
+  },
+  "initial": {
+    "checked": true,
+    "value": true,
+    "disabled": false
+  },
+  "steps": [
+    {
+      "set": {
+        "value": false
+      },
+      "expect": {
+        "checked": false,
+        "value": false
+      },
+      "form": null
+    },
+    {
+      "set": {
+        "checked": true
+      },
+      "expect": {
+        "checked": true,
+        "value": true
+      },
+      "form": "on"
+    },
+    {
+      "set": {
+        "disabled": true
+      },
+      "expect": {
+        "disabled": true
+      },
+      "form": null
+    },
+    {
+      "set": {
+        "disabled": false,
+        "value": false
+      },
+      "reset": true,
+      "expect": {
+        "checked": true,
+        "value": true,
+        "disabled": false
+      },
+      "form": "on"
+    }
+  ],
+  "programmaticEvents": 0
+}
