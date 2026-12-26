@@ -1,0 +1,12 @@
+{
+ "tag":"rf-balance-rail",
+ "purpose":"Virtual moment comparison and native form reset",
+ "attributes":{"name":"balance","left":"60","right":"20","left-mass":"1","right-mass":"3"},
+ "initial":{"value":{"left":60,"right":20,"leftMass":1,"rightMass":3},"moments":{"left":60,"right":60},"balanced":true},
+ "steps":[
+   {"set":{"value":{"left":-1,"right":120,"leftMass":12,"rightMass":0}},"expect":{"value":{"left":10,"right":100,"leftMass":8,"rightMass":1},"moments":{"left":80,"right":100},"balanced":false},"form":"{\"left\":10,\"right\":100,\"leftMass\":8,\"rightMass\":1}"},
+   {"set":{"disabled":true},"expect":{"disabled":true},"form":null},
+   {"set":{"disabled":false},"reset":true,"expect":{"value":{"left":60,"right":20,"leftMass":1,"rightMass":3},"moments":{"left":60,"right":60},"balanced":true},"form":"{\"left\":60,\"right\":20,\"leftMass\":1,\"rightMass\":3}"}
+ ],
+ "programmaticEvents":0
+}
