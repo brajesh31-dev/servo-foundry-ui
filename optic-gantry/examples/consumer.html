@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Optic Gantry: independent consumer</title>
+<link rel="stylesheet" href="../demo.css">
+<script src="../optic-gantry.js" defer></script>
+<style>fieldset{min-width:0;margin:0 0 12px;padding:6px}section{margin-block:12px}.actions{display:flex;flex-wrap:wrap;gap:6px}output#result{display:block;margin-block:12px;padding:8px;overflow-wrap:anywhere;color:#172e34;background:#eef0e2}button:focus-visible{outline:3px solid #a64515;outline-offset:2px}</style>
+</head>
+<body><main>
+<a href="../index.html">Original Optic Gantry demo</a>
+<h1>Two independent optical position preferences</h1>
+<p>Move either native range with a pointer or keyboard. Read the actual named integer values; this fixture represents fictional positions only.</p>
+<form id="sample"><fieldset><legend>Sample A</legend><rf-optic name="positionA" value="32"></rf-optic></fieldset><fieldset id="second"><legend>Sample B</legend><rf-optic name="positionB" value="68"></rf-optic></fieldset><div class="actions"><button type="button" id="read">Read local form</button><button type="button" id="set">Set A to 45</button><button type="reset">Restore connected values</button><button type="button" id="disable">Toggle second fieldset disabled</button></div></form>
+<output id="result" aria-live="polite">Waiting for local module registration.</output>
+<script>
+const form=document.querySelector('#sample'),out=document.querySelector('#result');
+function report(){out.textContent=JSON.stringify([...new FormData(form).entries()]);}
+form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('change',report);form.addEventListener('reset',()=>queueMicrotask(report));
+document.querySelector('#read').addEventListener('click',report);
+document.querySelector('#set').addEventListener('click',()=>{form.querySelector('rf-optic').value=45;report();});
+document.querySelector('#disable').addEventListener('click',()=>{const fieldset=document.querySelector('#second');fieldset.disabled=!fieldset.disabled;report();});
+customElements.whenDefined('rf-optic').then(report);
+</script>
+</main></body>
+</html>
