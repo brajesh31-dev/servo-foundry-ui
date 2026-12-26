@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iris Coupler: independent consumer</title>
+<link rel="stylesheet" href="../demo.css">
+<script src="../iris-coupler.js" defer></script>
+<style>fieldset{min-width:0;margin:0 0 12px;padding:6px}section{margin-block:12px}.actions{display:flex;flex-wrap:wrap;gap:6px}output#result{display:block;margin-block:12px;padding:8px;overflow-wrap:anywhere;color:#172e34;background:#eef0e2}button:focus-visible{outline:3px solid #a64515;outline-offset:2px}</style>
+</head>
+<body><main>
+<a href="../index.html">Original Iris Coupler demo</a>
+<h1>Two independent fictional couplers</h1>
+<p>Toggle either switch. An enabled engaged named switch submits on; released contributes nothing. The local form displays the actual entries without sending them.</p>
+<form id="sample"><fieldset><legend>Sample A</legend><rf-coupler name="couplerA" checked></rf-coupler></fieldset><fieldset id="second"><legend>Sample B</legend><rf-coupler name="couplerB"></rf-coupler></fieldset><div class="actions"><button type="button" id="read">Read local form</button><button type="reset">Restore connected values</button><button type="button" id="disable">Toggle second fieldset disabled</button></div></form>
+<output id="result" aria-live="polite">Waiting for local module registration.</output>
+<script>
+const form=document.querySelector('#sample'), out=document.querySelector('#result');
+function report(){out.textContent=JSON.stringify([...new FormData(form).entries()]);}
+form.addEventListener('submit',e=>e.preventDefault());
+form.addEventListener('change',report);
+form.addEventListener('reset',()=>queueMicrotask(report));
+document.querySelector('#read').addEventListener('click',report);
+document.querySelector('#disable').addEventListener('click',()=>{const second=document.querySelector('#second');second.disabled=!second.disabled;report();});
+customElements.whenDefined('rf-coupler').then(report);
+</script>
+</main></body>
+</html>
