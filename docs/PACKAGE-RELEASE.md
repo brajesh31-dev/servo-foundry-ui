@@ -1,6 +1,6 @@
 # Package and release process
 
-Servo Foundry distributes original browser code and original documentation. Development source previews are public on GitHub Pages, but that does not establish a public package or a production release. The plan is a code-only GitHub Packages release after the target library, required documentation and actual verification pass. Do not publish to the public npm registry.
+Servo Foundry distributes original browser code and original documentation. Development source previews are public on GitHub Pages, but that does not establish a public package or a production release. The original production plan remains gated by the complete target library, required documentation and actual verification. The currently authorized delivery scope is a separately labelled code-only preview of the 54 existing controls. npm staging is permitted for the two existing scopes; direct npm publication and owner-stage approval are not part of the preview delivery process.
 
 ## Package content
 
@@ -40,8 +40,39 @@ GitHub's [npm registry documentation](https://docs.github.com/en/packages/workin
 
 ## Guarded GitHub Packages and GitHub release publication
 
-After the actual 50 controls, developer contracts and meaningful file target are complete, the manually dispatched [package publication workflow](../.github/workflows/package-publication.yml) requires an exact verified main SHA, an explicit version, and an affirmative code-only input. It uses the GitHub workflow token only inside the registry job. The [publisher](../tools/publish-release-archives.cjs) uses only https://npm.pkg.github.com, verifies each archive against its receipt, checks existing version integrity instead of automatically republishing, installs each exact version through the authorized GitHub registry, and records incremental results. If a lookup or publication result is uncertain, the operation stops rather than switching registries or blindly retrying. It does not claim public visibility from a successful authenticated installation.
+The historical 50-control production workflow predates the revised 167-control roadmap and still fails closed when checking the different current inventory. It is not a valid shortcut for a preview. For a future complete production release, the manually dispatched [package publication workflow](../.github/workflows/package-publication.yml) requires an exact verified main SHA, an explicit version, and an affirmative code-only input. It uses the GitHub workflow token only inside the registry job. The [publisher](../tools/publish-release-archives.cjs) uses only https://npm.pkg.github.com, verifies each archive against its receipt, checks existing version integrity instead of automatically republishing, installs each exact version through the authorized GitHub registry, and records incremental results. If a lookup or publication result is uncertain, the operation stops rather than switching registries or blindly retrying. It does not claim public visibility from a successful authenticated installation.
 
 The manually dispatched [GitHub release workflow](../.github/workflows/github-release.yml) separately requires the exact successful package-publication workflow receipt, an identical rebuilt archive set and the repository's actual public package visibility metadata. The [visibility verifier](../tools/verify-public-release.cjs) will not create the release receipt unless all 51 package names (50 components plus umbrella) are public and the recorded installed integrity and SHA-256 match the rebuilt exact archive. The resulting versioned GitHub release links the exact source and test history, and includes the code-only archive checksums and public-visibility proof. It stops if a release lookup is uncertain or a release already exists.
 
 GitHub's [package visibility documentation](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry) states that visibility and linked-repository access can differ; [the package metadata API](https://docs.github.com/en/rest/packages/packages) provides visibility information. Verify public visibility rather than asserting it. Both publication workflows remain unrun while any required source, documentation, verification or visibility is incomplete.
+
+
+## Independent 54-control preview delivery scope
+
+The public gallery contains 54 actual registered controls. The historical production workflows remain separate from preview work; none should be dispatched merely because the gallery is live. The 167-control roadmap remains unchanged. An independently tested preview may be built only after every currently included control has meaningful developer documentation and verified runtime behavior. The approved distribution request is for the original existing code, not for creating more controls.
+
+| Delivery surface | Planned preview result | Required evidence |
+| --- | --- | --- |
+| GitHub Packages | One umbrella plus 54 independent packages | Exact archive inventory, verified code, public visibility |
+| GitHub Releases | One named umbrella preview and 54 named individual component previews | Exact tag revision, actual archive, evidence, SHA-256 |
+| npm personal | 55 stages in the existing personal scope | Matching staged version, archive hash, registry validation |
+| npm organization | 55 stages in the existing organization scope | Matching stage IDs, archive hash, registry validation |
+| jsDelivr (GitHub-backed) | 54 pinned runtime module links | Direct byte comparison against the exact Git commit |
+| npm-backed CDN | Only after owner-approved public npm versions exist | Separate public registry and CDN verification |
+
+The exact package names derive from the verified development manifests. Scope changes for preview archives must take place in isolated output directories; the committed manifests stay private. The no-dependency standalone JavaScript entry and its declaration are checked against source bytes. Package documentation should identify the actual scoped name and exact preview version, with no assumption that a prepared archive is public.
+
+~~~mermaid
+flowchart TD
+    A[Exact 54-control source] --> B[Runtime and browser verification]
+    A --> C[Documentation and type verification]
+    B --> D[Verified Pages]
+    C --> E[Code-only archive inventory and offline consumers]
+    D --> E
+    E --> F[GitHub Packages and named prereleases]
+    E --> G[Personal and organization npm stages]
+    G --> H[Owner approval required for public npm]
+    A --> I[Immutable GitHub CDN byte checks]
+~~~
+
+Only authored software and relevant documentation belong in registry packages. Servo Foundry's original graphics are procedural vector rendering in the runtime, rather than separate copied illustrations or external media. The gallery's independent artwork is deliberately excluded under the [source and media notice](../NOTICE.md). No audio files, external images, gallery files, caches or credentials are allowed. A staged registry record is not a live public npm version: the maintainer must independently approve it according to npm's ordinary authentication and stage review requirements. No direct public npm publishing or registry-security change is in scope.
