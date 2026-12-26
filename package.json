@@ -65,7 +65,8 @@
     "sample-purge",
     "punch-tape",
     "stencil-aperture",
-    "balance-rail"
+    "balance-rail",
+    "logic-bridge"
   ],
   "exports": {
     "./iris-coupler": "./iris-coupler/iris-coupler.js",
@@ -98,7 +99,8 @@
     "./inspection-timer": "./inspection-timer/inspection-timer.js",
     "./punch-tape": "./punch-tape/punch-tape.js",
     "./stencil-aperture": "./stencil-aperture/stencil-aperture.js",
-    "./balance-rail": "./balance-rail/balance-rail.js"
+    "./balance-rail": "./balance-rail/balance-rail.js",
+    "./logic-bridge": "./logic-bridge/logic-bridge.js"
   },
   "scripts": {
     "test": "node tools/test-controls.cjs",
