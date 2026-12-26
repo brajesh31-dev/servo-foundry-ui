@@ -42,3 +42,5 @@ const showInstruments=()=>{const query=instrumentSearch.value.trim().toLocaleLow
 instrumentSearch.addEventListener('input',showInstruments);clearInstrumentSearch.addEventListener('click',()=>{instrumentSearch.value='';showInstruments();instrumentSearch.focus()});showInstruments();
 
 const punchTape=document.querySelector("rf-punch-tape");document.querySelector("#reset-all").addEventListener("click",()=>punchTape.reset());
+
+const stencilAperture=document.querySelector("rf-stencil-aperture");document.querySelector("#reset-all").addEventListener("click",()=>stencilAperture.reset());
