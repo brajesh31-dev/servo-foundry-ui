@@ -1,0 +1,13 @@
+{
+  "tag": "rf-punch-tape",
+  "purpose": "Ordered boundary, independent cursor and native form value",
+  "attributes": {"name":"steps","value":"inspect,clean","maxlength":"4"},
+  "initial": {"value":["inspect","clean"],"cursor":2,"maxLength":4,"disabled":false},
+  "steps": [
+    {"set":{"value":["label","invalid","clean","label","inspect","clean"]},"expect":{"value":["label","clean","label","inspect"],"cursor":4},"form":"[\"label\",\"clean\",\"label\",\"inspect\"]"},
+    {"set":{"maxLength":2},"expect":{"maxLength":2,"cursor":2,"value":["label","clean"]},"form":"[\"label\",\"clean\"]"},
+    {"set":{"disabled":true},"expect":{"disabled":true},"form":null},
+    {"set":{"disabled":false,"maxLength":4},"reset":true,"expect":{"value":["inspect","clean"],"cursor":2,"disabled":false},"form":"[\"inspect\",\"clean\"]"}
+  ],
+  "programmaticEvents": 0
+}
