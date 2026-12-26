@@ -585,9 +585,20 @@
       "demo": "balance-rail/index.html",
       "docs": "balance-rail/README.md",
       "verification": "verified-in-balance-rail-isolated-preview"
+    },
+    {
+      "slug": "logic-bridge",
+      "tag": "rf-logic-bridge",
+      "name": "Logic Bridge",
+      "function": "two-input Boolean expression selector and derived output",
+      "description": "Independent mechanical switches and AND/OR/XOR selectors determine exact logic output; the animated trace and lamp reflect the actual truth expression.",
+      "entry": "logic-bridge/logic-bridge.js",
+      "demo": "logic-bridge/index.html",
+      "docs": "logic-bridge/README.md",
+      "verification": "verified-in-logic-bridge-isolated-preview"
     }
   ],
-  "verifiedPreviewCount": 53,
+  "verifiedPreviewCount": 54,
   "verificationEvidence": {
     "commit": "db05694cbc1f69276ddb8a75c048c6f231bfb366",
     "pagesRun": 51843737341,
@@ -663,6 +674,32 @@
         320
       ],
       "note": "Actual moments, physical tilt, transport, keyboard, native forms, independent instances and strict declarations passed. Integrated Pages pending."
+    },
+    "verifiedGallery53": {
+      "commit": "cd88b4834883d3f01b964ccf111cd78097ebdfe8",
+      "run": 51875448483,
+      "verifyJob": 160382213394,
+      "deployJob": 160383126957,
+      "documentationRun": 51875448462,
+      "codeQLRun": 51875448078,
+      "browserWidths": [
+        1280,
+        390,
+        320
+      ],
+      "note": "53 actual live controls, 54 sitemap paths, 54 code-only installations, 98 contract-width cases, strict TypeScript and both CodeQL jobs verified."
+    },
+    "verifiedLogicPilot": {
+      "slug": "logic-bridge",
+      "commit": "7e8c4efc2a10fa76faf18cf63680653ebab56ecf",
+      "run": 51875989553,
+      "job": 160383945243,
+      "browserWidths": [
+        1280,
+        390,
+        320
+      ],
+      "note": "All 12 truth combinations, actual switch/rule/output trace/lamp, events, form, independent instances and strict TypeScript passed. Integrated Pages pending."
     }
   }
 }
