@@ -1,0 +1,51 @@
+{
+  "tag": "rf-assembly",
+  "purpose": "Application-owned progress normalization, no native form and explicit zero reset",
+  "attributes": {
+    "value": "25",
+    "name": "progress"
+  },
+  "initial": {
+    "value": 25
+  },
+  "steps": [
+    {
+      "set": {
+        "value": 74.6
+      },
+      "expect": {
+        "value": 75
+      },
+      "form": null
+    },
+    {
+      "set": {
+        "value": 999
+      },
+      "expect": {
+        "value": 100
+      },
+      "form": null
+    },
+    {
+      "set": {
+        "value": -10
+      },
+      "expect": {
+        "value": 0
+      },
+      "form": null
+    },
+    {
+      "set": {
+        "value": 50
+      },
+      "reset": true,
+      "expect": {
+        "value": 0
+      },
+      "form": null
+    }
+  ],
+  "programmaticEvents": 0
+}
