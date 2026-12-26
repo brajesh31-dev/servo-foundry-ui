@@ -4,7 +4,7 @@
 
 **The machine is the control.** Original, reusable browser-native interactive UI mechanisms by Brajesh Kumar. This collection treats an actuated physical object as the underlying usable control rather than artwork beside a normal button.
 
-[Try the live gallery](https://brajesh31-dev.github.io/servo-foundry-ui/) · [Design and architecture](DESIGN.md) · [167-control expansion roadmap](docs/ROADMAP.md) · [Making of](making-of/README.md) · [Testing](docs/TESTING.md) · [Release process](docs/PACKAGE-RELEASE.md) · [Changelog](CHANGELOG.md) · [Maintainer checklist](docs/MAINTAINER-CHECKLIST.md) · [GitHub](https://github.com/brajesh31-dev/servo-foundry-ui)
+[Try the live gallery](https://brajesh31-dev.github.io/servo-foundry-ui/) · [Design and architecture](DESIGN.md) · [167-control expansion roadmap](docs/ROADMAP.md) · [Making of](making-of/README.md) · [Testing](docs/TESTING.md) · [Release process](docs/PACKAGE-RELEASE.md) · [Preview package directory](docs/DELIVERY-MATRIX.md) · [Changelog](CHANGELOG.md) · [Maintainer checklist](docs/MAINTAINER-CHECKLIST.md) · [GitHub](https://github.com/brajesh31-dev/servo-foundry-ui)
 
 ## Contents
 
