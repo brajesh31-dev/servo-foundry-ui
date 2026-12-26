@@ -11,6 +11,10 @@
     "types": []
   },
   "files": [
+    "iris-coupler/types.d.ts",
+    "optic-gantry/types.d.ts",
+    "tool-dock/types.d.ts",
+    "bench-assembly/types.d.ts",
     "battery-stack/types.d.ts",
     "twin-tolerances/types.d.ts",
     "diagnostic-rack/types.d.ts",
