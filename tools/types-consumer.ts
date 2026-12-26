@@ -249,3 +249,33 @@ const booleanOutput:boolean=booleanBridge.output;void booleanOutput;
 booleanBridge.addEventListener("change",e=>{const output:boolean=e.detail.output;void output;});
 // @ts-expect-error only the three specified Boolean rules
 booleanBridge.value={mode:"invalid"};
+
+// Original first four mechanisms: precise approved declarations.
+const originalCoupler = document.createElement('rf-coupler');
+originalCoupler.checked = true;
+originalCoupler.value = false;
+originalCoupler.reset();
+originalCoupler.addEventListener('change', e => {const engaged:boolean=e.detail.value;void engaged;});
+// @ts-expect-error Boolean preference is not a string
+originalCoupler.value = 'on';
+
+const originalOptic = document.createElement('rf-optic');
+originalOptic.value = 32;
+originalOptic.disabled = true;
+originalOptic.addEventListener('input', e => {const position:number=e.detail.value;void position;});
+// @ts-expect-error property contract is numeric
+originalOptic.value = '32';
+
+const originalDock = document.createElement('rf-dock');
+originalDock.value = ['SEN','BRU'];
+originalDock.addEventListener('change', e => {const tools:ServoFoundryDockTool[]=e.detail.value;void tools;});
+// @ts-expect-error unknown identifiers are not supported
+originalDock.value = ['UNKNOWN'];
+
+const originalAssembly = document.createElement('rf-assembly');
+originalAssembly.value = 25;
+originalAssembly.reset();
+// @ts-expect-error application progress is a number
+originalAssembly.value = '25';
+// @ts-expect-error display-only assembly has no disabled property
+originalAssembly.disabled = true;
