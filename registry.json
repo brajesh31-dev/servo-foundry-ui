@@ -1,6 +1,6 @@
 {
   "name": "Servo Foundry UI",
-  "targetComponents": 50,
+  "targetComponents": 167,
   "status": "development-preview-verified",
   "components": [
     {
@@ -552,9 +552,20 @@
       "demo": "sample-purge/index.html",
       "docs": "sample-purge/README.md",
       "verification": "verified-in-sixteenth-source-preview"
+    },
+    {
+      "slug": "punch-tape",
+      "tag": "rf-punch-tape",
+      "name": "Punch Tape",
+      "function": "ordered sequence insertion and deletion with transport cursor",
+      "description": "An original one-file mechanical punch tape: die records actual local token patterns; paper transport positions the insertion point.",
+      "entry": "punch-tape/punch-tape.js",
+      "demo": "punch-tape/index.html",
+      "docs": "punch-tape/README.md",
+      "verification": "verified-in-punch-tape-isolated-preview"
     }
   ],
-  "verifiedPreviewCount": 50,
+  "verifiedPreviewCount": 51,
   "verificationEvidence": {
     "commit": "db05694cbc1f69276ddb8a75c048c6f231bfb366",
     "pagesRun": 51843737341,
@@ -564,5 +575,22 @@
       320
     ],
     "note": "Historical exact evidence for all fifty preview controls; fifty-one offline code archive installations passed. New commits need their own checks."
+  },
+  "expansion": {
+    "baselineVerified": 50,
+    "targetComponents": 167,
+    "note": "Expanded target selected once from 51\u2013300; distinct controls only. New component counts require actual browser/deployment evidence.",
+    "verifiedPilot": {
+      "slug": "punch-tape",
+      "commit": "ec542041e72b2a03934bf848929f26fde793478b",
+      "run": 51873524628,
+      "job": 160376055814,
+      "browserWidths": [
+        1280,
+        390,
+        320
+      ],
+      "note": "Standalone browser and strict declaration contract passed. Gallery count becomes live only following successful integrated Pages deployment."
+    }
   }
 }
