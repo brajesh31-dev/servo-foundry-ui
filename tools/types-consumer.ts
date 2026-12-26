@@ -228,3 +228,10 @@ punchedSequence.addEventListener("change", e=>{ const token:"inspect"|"label"|"c
 punchedSequence.addEventListener("cursor-change", e=>{ const cursor:number=e.detail.cursor; void cursor; });
 // @ts-expect-error only supported fictional sample token IDs
 punchedSequence.value=["unsupported"];
+
+const cropAperture = document.createElement("rf-stencil-aperture");
+cropAperture.value={left:20, right:80};
+const cropWidth:number=cropAperture.value.right-cropAperture.value.left;void cropWidth;
+cropAperture.addEventListener("change", e=>{const edge:number=e.detail.value.top;void edge;});
+// @ts-expect-error normalized edges are numeric
+cropAperture.value={left:"20"};
