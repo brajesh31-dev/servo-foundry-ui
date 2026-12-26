@@ -1,0 +1,64 @@
+{
+  "tag": "rf-optic",
+  "purpose": "Integer clamping and named form reset under native range semantics",
+  "attributes": {
+    "value": "32",
+    "name": "position"
+  },
+  "initial": {
+    "value": 32,
+    "disabled": false
+  },
+  "steps": [
+    {
+      "set": {
+        "value": 64.8
+      },
+      "expect": {
+        "value": 65
+      },
+      "form": "65"
+    },
+    {
+      "set": {
+        "value": 999
+      },
+      "expect": {
+        "value": 100
+      },
+      "form": "100"
+    },
+    {
+      "set": {
+        "value": -99
+      },
+      "expect": {
+        "value": 0
+      },
+      "form": "0"
+    },
+    {
+      "set": {
+        "value": 45,
+        "disabled": true
+      },
+      "expect": {
+        "value": 45,
+        "disabled": true
+      },
+      "form": null
+    },
+    {
+      "set": {
+        "disabled": false
+      },
+      "reset": true,
+      "expect": {
+        "value": 32,
+        "disabled": false
+      },
+      "form": "32"
+    }
+  ],
+  "programmaticEvents": 0
+}
