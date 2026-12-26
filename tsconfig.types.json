@@ -59,6 +59,7 @@
     "sample-purge/types.d.ts",
     "punch-tape/types.d.ts",
     "stencil-aperture/types.d.ts",
+    "balance-rail/types.d.ts",
     "tools/types-consumer.ts"
   ]
 }
