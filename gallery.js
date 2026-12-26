@@ -44,3 +44,5 @@ instrumentSearch.addEventListener('input',showInstruments);clearInstrumentSearch
 const punchTape=document.querySelector("rf-punch-tape");document.querySelector("#reset-all").addEventListener("click",()=>punchTape.reset());
 
 const stencilAperture=document.querySelector("rf-stencil-aperture");document.querySelector("#reset-all").addEventListener("click",()=>stencilAperture.reset());
+
+const balanceRail=document.querySelector("rf-balance-rail");document.querySelector("#reset-all").addEventListener("click",()=>balanceRail.reset());
