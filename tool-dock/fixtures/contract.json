@@ -1,0 +1,79 @@
+{
+  "tag": "rf-dock",
+  "purpose": "Canonical selected IDs, repeated form fields and reset",
+  "attributes": {
+    "value": "SEN,CLP",
+    "name": "tool"
+  },
+  "initial": {
+    "value": [
+      "SEN",
+      "CLP"
+    ],
+    "disabled": false
+  },
+  "steps": [
+    {
+      "set": {
+        "value": [
+          "BRU",
+          "SEN",
+          "SEN",
+          "unknown"
+        ]
+      },
+      "expect": {
+        "value": [
+          "SEN",
+          "BRU"
+        ]
+      },
+      "formAll": [
+        "SEN",
+        "BRU"
+      ]
+    },
+    {
+      "set": {
+        "value": []
+      },
+      "expect": {
+        "value": []
+      },
+      "formAll": []
+    },
+    {
+      "set": {
+        "value": [
+          "CLP"
+        ],
+        "disabled": true
+      },
+      "expect": {
+        "value": [
+          "CLP"
+        ],
+        "disabled": true
+      },
+      "formAll": []
+    },
+    {
+      "set": {
+        "disabled": false
+      },
+      "reset": true,
+      "expect": {
+        "value": [
+          "SEN",
+          "CLP"
+        ],
+        "disabled": false
+      },
+      "formAll": [
+        "SEN",
+        "CLP"
+      ]
+    }
+  ],
+  "programmaticEvents": 0
+}
