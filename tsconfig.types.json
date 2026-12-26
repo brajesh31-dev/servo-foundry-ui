@@ -57,6 +57,7 @@
     "mode-memory/types.d.ts",
     "workcell-banner/types.d.ts",
     "sample-purge/types.d.ts",
+    "punch-tape/types.d.ts",
     "tools/types-consumer.ts"
   ]
 }
