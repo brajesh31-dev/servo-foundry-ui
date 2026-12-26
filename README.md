@@ -4,7 +4,7 @@
 
 **The machine is the control.** Original, reusable browser-native interactive UI mechanisms by Brajesh Kumar. This collection treats an actuated physical object as the underlying usable control rather than artwork beside a normal button.
 
-[Try the live gallery](https://brajesh31-dev.github.io/servo-foundry-ui/) · [Design and architecture](DESIGN.md) · [50-control roadmap](docs/ROADMAP.md) · [Making of](making-of/README.md) · [Testing](docs/TESTING.md) · [Release process](docs/PACKAGE-RELEASE.md) · [Changelog](CHANGELOG.md) · [Maintainer checklist](docs/MAINTAINER-CHECKLIST.md) · [GitHub](https://github.com/brajesh31-dev/servo-foundry-ui)
+[Try the live gallery](https://brajesh31-dev.github.io/servo-foundry-ui/) · [Design and architecture](DESIGN.md) · [167-control expansion roadmap](docs/ROADMAP.md) · [Making of](making-of/README.md) · [Testing](docs/TESTING.md) · [Release process](docs/PACKAGE-RELEASE.md) · [Changelog](CHANGELOG.md) · [Maintainer checklist](docs/MAINTAINER-CHECKLIST.md) · [GitHub](https://github.com/brajesh31-dev/servo-foundry-ui)
 
 ## Contents
 
@@ -27,17 +27,22 @@
 | Milestone | Verified state |
 | --- | --- |
 | Repository | Public GitHub repository under `brajesh31-dev`, default branch `main` |
-| Scope | **50 independently useful controls**, fixed once from requested 30–300 range |
-| Current verified live preview | **50 of 50**, all original and individually functional |
-| Final control families | Rack Position, Mode Memory, Workcell Banner and Sample Purge are implemented and hosted-verified |
+| Scope | Historical 50 controls completed; **167 distinct controls** is the confirmed expansion target |
+| Historical verified live baseline | **50**, all original and individually functional; Service Bench gallery deployed in [run 51873026571](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51873026571) |
+| Expanded source | **51** including Punch Tape (isolated browser test [run 51873524628](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51873524628) passed); the integrated source revision requires its own hosted deployment evidence |
+| Historical closing control families | Rack Position, Mode Memory, Workcell Banner and Sample Purge are implemented and hosted-verified |
 | Hosted browser and deployment | Exact revision [db05694](https://github.com/brajesh31-dev/servo-foundry-ui/commit/db05694cbc1f69276ddb8a75c048c6f231bfb366) passed [Pages run 51843737341](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51843737341) at 1280/390/320px, fifty-one local code-archive installations, strict declaration checks, and Pages deployment. Both [CodeQL languages](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51843736530) passed. |
 | Current package release status | Development manifests are private; no public package or production release is asserted |
 
-The current gallery is a **verified functional development preview**, with all 50 controls; it is not a completed production package release or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
+The original 50-control gallery is a **verified functional development preview**; the expansion adds individually validated mechanisms, and it is not a completed production package release or claim of exhaustive accessibility certification. Future source changes require the current revision's own successful test and deployment evidence. A roadmap entry, art layer, design variant, README, or prepared candidate is never counted as a shipped component.
+
+## Punch Tape (RF-051)
+
+[Standalone source demo](punch-tape/index.html) · [API](punch-tape/API.md) · [Testing](punch-tape/TESTING.md). This native form-aware one-file ordered sequence control translates the physical paper strip under a die and records the exact selected token. Transport moves the insertion point, and removal deletes the previous token. Its runtime has embedded CSS, original programmatic graphics, and no dependencies.
 
 ## Why this library exists
 
-The Service Bench gallery uses a photographic-style original concept illustration, graphite and olive-green materials, and a searchable workcell index. Every card links to its standalone demonstration. The index hides and shows existing custom-element instances without replacing them: an interaction state survives a search. This presentation change does not change the 50 individual control APIs or package release status.
+The Service Bench gallery uses a photographic-style original concept illustration, graphite and olive-green materials, and a searchable workcell index. Every card links to its standalone demonstration. The index hides and shows existing custom-element instances without replacing them: an interaction state survives a search. This presentation change preserves the existing 50 individual APIs, and expansion preserves the same isolation and private package status.
 
 A UI switch, slider, picker or progress indicator can communicate state through a physical metaphor. Servo Foundry uses the visual language of a fictional robot service workshop: torque, joints, guide rails, inspection optics and service mechanisms. The moving physical object represents the value. A coupling opens or engages in response to a Boolean state. A carriage follows a numerical calibration. A tool latches into a socket only when it is selected. A working robot assembles only as the application-supplied progress changes.
 
@@ -105,6 +110,7 @@ This does not mean a normal form control is removed. Native semantic controls li
 | [Mode Memory](mode-memory/index.html) | `rf-mode-memory` | Local preset memory | Active and remembered IDs are separate, with actual explicit remember and recall. | [Guide](mode-memory/README.md) · [Script](mode-memory/mode-memory.js) |
 | [Workcell Banner](workcell-banner/index.html) | `rf-workcell-banner` | Nonmodal app notice | The mechanical flag follows literal application state and explicit dismissal. | [Guide](workcell-banner/README.md) · [Script](workcell-banner/workcell-banner.js) |
 | [Sample Purge](sample-purge/index.html) | `rf-sample-purge` | Reversible local clear | An explicit local confirmation clears fictional items; Undo restores their exact prior list. | [Guide](sample-purge/README.md) · [Script](sample-purge/sample-purge.js) |
+| [Punch Tape](punch-tape/index.html) | `rf-punch-tape` | Ordered sequence editor | Punch an actual sequence token at the current transport position and remove previous entries. | [Guide](punch-tape/README.md) · [Script](punch-tape/punch-tape.js) |
 
 ### Interaction examples
 
@@ -160,8 +166,9 @@ This does not mean a normal form control is removed. Native semantic controls li
 - **Mode Memory**: assign active mode, remember explicitly, change mode and recall actual in-instance memory. Nothing is persisted remotely.
 - **Workcell Banner**: show an app-owned literal message, then dismiss it if allowed; persistent notices do not expose a dismissal control.
 - **Sample Purge**: request and cancel before commitment, or confirm to clear an invented local list; Undo restores its exact prior contents.
+- **Punch Tape**: each punch records a canonical hole pattern and advances the actual sequence cursor. Transport repositions insertion, and removal deletes the previous token.
 
-The [50-control roadmap](docs/ROADMAP.md) records all implemented and historically verified functional mechanisms. Developer contracts and distribution verification are tracked separately.
+The [167-control expansion roadmap](docs/ROADMAP.md) records all implemented and historically verified functional mechanisms. Developer contracts and distribution verification are tracked separately.
 
 ## Design and motion language
 
@@ -246,6 +253,7 @@ Each current component has an actual local npm package manifest. The manifests a
 | Mode Memory | `@brajesh31-dev/servo-foundry-mode-memory` | `npm pack ./mode-memory --offline --ignore-scripts` |
 | Workcell Banner | `@brajesh31-dev/servo-foundry-workcell-banner` | `npm pack ./workcell-banner --offline --ignore-scripts` |
 | Sample Purge | `@brajesh31-dev/servo-foundry-sample-purge` | `npm pack ./sample-purge --offline --ignore-scripts` |
+| Punch Tape | `@brajesh31-dev/servo-foundry-punch-tape` | `npm pack ./punch-tape --offline --ignore-scripts` |
 | Umbrella | `@brajesh31-dev/servo-foundry-ui` | `npm pack . --offline --ignore-scripts` |
 
 A packed tarball can be installed into a disposable offline consumer project with `npm install --offline --ignore-scripts /absolute/path/to/archive.tgz`. Check the actual archived paths and the browser entry point for the exact revision. The future publication target is code-only GitHub Packages and a GitHub release with checksums after quality gates. Public npm is not in scope; no `npm install` from an unverified registry URL is advertised. Code packages exclude the standalone hero illustration. Art and other media require separate provenance and license review even when original.
