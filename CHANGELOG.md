@@ -2,6 +2,18 @@
 
 This record distinguishes public development previews, source-only changes and actual production releases. A named version or proposed package coordinate is not evidence of publication.
 
+## v0.0.1 — Verified 54-control original-code preview — 2026-12-26
+
+- Published 55 public GitHub Packages and 55 named GitHub prereleases, one umbrella and 54 independent controls. Every release contains a matching source-verified archive, evidence file and SHA-256 checksum.
+- 110 exact hash-verified npm stage submissions (55 per scope); registry validation and separate owner approval are required before public npm availability. No direct public npm publish or owner-side approval occurs in the repository workflow.
+- Verified all 54 immutable GitHub-backed jsDelivr files byte-for-byte; verified the corresponding npm-backed CDN only after actual owner-approved public versions are available.
+- Completed 27 missing API guides, nine additional testing guides and all four foundational control documentation bundles. Every control now has an actual typed contract, integration example and fixture.
+- Corrected local form-reporting order after native reset in three sample consumers and added regression assertions at two widths. No original runtime, procedural art, gallery illustrations or control inventory were changed.
+- Verified 108 fixture checks (54 at each of two widths), independent browser consumers, strict declarations, 55 isolated source archives, 165 distribution archives and 324 local module resolutions.
+- Repository documentation, issue form, About and 16 topics, Discussions, automatic merged-branch cleanup, security review and verified Pages deployment are complete for this existing preview.
+- The original MIT software is the registry distribution content; the separate gallery artwork is excluded. Development manifests remain private, and the separate 167-control roadmap is not represented as complete.
+- Exact publication source: 4f2135b1c64e9df8488af64d581f0e4f6210cead; [release workflow](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51902154134), [Pages workflow](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51901748462), [all releases](https://github.com/brajesh31-dev/servo-foundry-ui/releases).
+
 ## Unreleased 0.1.0 candidate
 
 - Target is fifty independently useful original robot-workshop UI mechanisms, chosen once from the owner's requested component range.
