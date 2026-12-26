@@ -1,6 +1,6 @@
-# Servo Foundry UI — 50-control implementation roadmap
+# Servo Foundry UI — implementation roadmap · expanded target 167
 
-The fixed target is 50 real independent controls. All fifty have verified hosted source previews. Developer documentation and public package distribution are separately gated. Do not count a proposal, theme variant, test fixture or illustration as a shipped control. Names may be refined to preserve originality, but the target stays 50.
+The first fixed target of 50 real independent controls was completed and verified live. The expansion target is 167, selected once from 51–300. The source phase is explicitly separated from deployed evidence. Developer documentation and public package distribution are separately gated. Do not count a proposal, theme variant, test fixture or illustration as a shipped control.
 
 | # | Control | Actual UI function | Mechanical interaction | State |
 |--:|---|---|---|---|
@@ -54,5 +54,6 @@ The fixed target is 50 real independent controls. All fifty have verified hosted
 | 48 | Mode Memory | Preset selector | Slide numbered preset blocks into a selector, preserve actual selected preset ID. | Verified preview |
 | 49 | Workcell Banner | Non-modal toast | A mechanical status flag pops from a slot on supplied notice and can be dismissed. | Verified preview |
 | 50 | Sample Purge | Reversible clear | Empty a local sample tray only on an explicit deliberate gesture, offer actual undo of cleared items. | Verified preview |
+| 51 | Punch Tape | Ordered sequence editor | A moving paper strip commits the actual punched token; transport sets insertion point and removal changes the ordered array. | Isolated browser and declaration verification passed ([run 51873524628](https://github.com/brajesh31-dev/servo-foundry-ui/actions/runs/51873524628)); integrated deployment pending |
 
 The appearance is original vector mechanics first, with a later selective registered-render pass only if valuable. Each control requires distinct semantic functionality, testable state, independent instances, an accessible hit target, documented events and attributes, reduced-motion behavior, relevant touch/keyboard scenarios and real hosted checks. Confirmations are browser-local prototypes; never connect these controls to real machinery or sensitive operations without an actual safe application integration.
