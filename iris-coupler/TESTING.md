@@ -22,3 +22,10 @@ A named enabled engaged control contributes `on`; released contributes no value,
 ## Reduced motion and visual review
 
 Native button role=switch, aria-label Coupler engagement, aria-checked mirrors Boolean, focus-visible outline and textual ON/OFF/readout. Check the label alone without color or artwork. Reduced motion disables interpolation and keeps the final state. A 500×245 original SVG plate frames the rotor at (250,123). Checked selects the `.on` button state; horizontal jaws translate 21px inward, vertical jaws 18px inward, rotor rotates45°, contact lights and pin shifts −4px. Distinct metal gradients and screws remain stationary; the whole native switch hit target operates the actual setting. Check 320px with reduced motion emulated as well as desktop. Do not require a particular animation-frame count; inspect final pose and actual numeric or Boolean state. Check console and overflow; do not use real private application data. Actual hosted workflow, not this guide, establishes latest test/deployment outcome.
+
+## Native reset reporting order
+
+The reset event is dispatched before the form's default reset action and associated custom-element reset callbacks finish. A consumer that reads FormData synchronously inside that event, or in a microtask queued by a browser-generated event, can display the pre-reset selection even when the mechanism correctly resets. Defer the read to a later task, as the [independent consumer](examples/consumer.html) does. The same distinction applies to [Optic Gantry](../optic-gantry/examples/consumer.html) and [Tool Dock](../tool-dock/examples/consumer.html).
+
+The original-consumer browser regression first asserts both actual element properties and the form's native post-reset entries, then independently checks the displayed report. An outdated report is a consumer bug, not grounds to change an otherwise correct runtime or to skip a state assertion. Check the actual hosted workflow after a correction; do not claim that a source-only change has deployed.
+
